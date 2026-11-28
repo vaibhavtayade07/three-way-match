@@ -1,0 +1,99 @@
+{
+  "invoice_file": "073_tax_split_error.pdf",
+  "scenario": "tax_split_error",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000007",
+  "expected_extracted": {
+    "invoice_number": "MS0304",
+    "invoice_date": "2026-11-16",
+    "supplier_gstin": "29UWRCH5313Y1ZI",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1085",
+    "irn": "524e98be0c50b7a2c6f49ada332145163f631cf81b7206f2e1bdb1812926337c",
+    "bank_account_number": "36151384443819",
+    "bank_ifsc": "HDFC0240174",
+    "subtotal_taxable": "156241.60",
+    "cgst_total": "14061.75",
+    "sgst_total": "14061.75",
+    "igst_total": "0.00",
+    "round_off": "-0.10",
+    "grand_total": "184365.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "OSL-4562",
+        "description": "Oil Seal 45x62x8",
+        "hsn_code": "84842000",
+        "qty": "1880",
+        "uom": "NOS",
+        "unit_price": "38.38",
+        "taxable_value": "72154.40",
+        "gst_rate": "18",
+        "cgst_amount": "6493.90",
+        "sgst_amount": "6493.90",
+        "igst_amount": "0.00",
+        "line_total": "85142.20"
+      },
+      {
+        "line_no": 2,
+        "item_code": "ORS-0320",
+        "description": "Nitrile O Ring 32x2",
+        "hsn_code": "40169320",
+        "qty": "580",
+        "uom": "NOS",
+        "unit_price": "4.64",
+        "taxable_value": "2691.20",
+        "gst_rate": "18",
+        "cgst_amount": "242.21",
+        "sgst_amount": "242.21",
+        "igst_amount": "0.00",
+        "line_total": "3175.62"
+      },
+      {
+        "line_no": 3,
+        "item_code": "RBH-1225",
+        "description": "Rubber Radiator Hose 25mm",
+        "hsn_code": "40093100",
+        "qty": "570",
+        "uom": "MTR",
+        "unit_price": "142.80",
+        "taxable_value": "81396.00",
+        "gst_rate": "18",
+        "cgst_amount": "7325.64",
+        "sgst_amount": "7325.64",
+        "igst_amount": "0.00",
+        "line_total": "96047.28"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_SPLIT_ERROR"
+  ],
+  "expected_exception_severities": {
+    "TAX_SPLIT_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

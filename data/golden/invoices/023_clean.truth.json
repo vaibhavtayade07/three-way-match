@@ -1,0 +1,65 @@
+{
+  "invoice_file": "023_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000018",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-05",
+    "supplier_gstin": "06VPGCR2167X1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1035",
+    "irn": null,
+    "bank_account_number": "273601446861817",
+    "bank_ifsc": "KKBK0604201",
+    "subtotal_taxable": "13574.40",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "1628.93",
+    "round_off": "-0.33",
+    "grand_total": "15203.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "GLV-NT01",
+        "description": "Nitrile Coated Safety Gloves",
+        "hsn_code": "61161000",
+        "qty": "280",
+        "uom": "SET",
+        "unit_price": "48.48",
+        "taxable_value": "13574.40",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1628.93",
+        "line_total": "15203.33"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

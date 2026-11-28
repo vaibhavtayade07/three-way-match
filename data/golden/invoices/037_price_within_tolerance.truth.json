@@ -1,0 +1,69 @@
+{
+  "invoice_file": "037_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000022",
+  "expected_extracted": {
+    "invoice_number": "SB0303",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "09GMBCF6209A1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1049",
+    "irn": null,
+    "bank_account_number": "882797262417359",
+    "bank_ifsc": "UTIB0278085",
+    "subtotal_taxable": "17946.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3230.28",
+    "round_off": "-0.28",
+    "grand_total": "21176.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BSH-2530",
+        "description": "Bronze Bush 25x30x20",
+        "hsn_code": "84833000",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "89.73",
+        "taxable_value": "17946.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "3230.28",
+        "line_total": "21176.28"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

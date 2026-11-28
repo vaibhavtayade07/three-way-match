@@ -1,0 +1,65 @@
+{
+  "invoice_file": "025_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000015",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "24RFICQ9938N1ZT",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1037",
+    "irn": "eca5ffb82d2d59a32a99ed5ebe1bd812cb504e1427bbc14ebbe24bca87305fc3",
+    "bank_account_number": "850364301259515",
+    "bank_ifsc": "ICIC0974036",
+    "subtotal_taxable": "307705.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "55386.90",
+    "round_off": "0.10",
+    "grand_total": "363092.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BRG-3020",
+        "description": "Taper Roller Bearing 30206",
+        "hsn_code": "84822011",
+        "qty": "790",
+        "uom": "NOS",
+        "unit_price": "389.50",
+        "taxable_value": "307705.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "55386.90",
+        "line_total": "363091.90"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

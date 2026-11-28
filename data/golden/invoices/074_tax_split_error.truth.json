@@ -1,0 +1,99 @@
+{
+  "invoice_file": "074_tax_split_error.pdf",
+  "scenario": "tax_split_error",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000002",
+  "expected_extracted": {
+    "invoice_number": "PB/26-27/0304",
+    "invoice_date": "2026-11-17",
+    "supplier_gstin": "27ARGCW8928N1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1086",
+    "irn": "355ca5ebaabdda76c8beec0190490976a08431eb448b77892c62af5f391c21ab",
+    "bank_account_number": "313227315904940",
+    "bank_ifsc": "ICIC0471029",
+    "subtotal_taxable": "307452.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "86086.56",
+    "round_off": "0.44",
+    "grand_total": "393539.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "24",
+        "uom": "SET",
+        "unit_price": "546.00",
+        "taxable_value": "13104.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "3669.12",
+        "line_total": "16773.12"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Disc Rotor 280mm",
+        "hsn_code": "87083000",
+        "qty": "190",
+        "uom": "NOS",
+        "unit_price": "1450.00",
+        "taxable_value": "275500.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "77140.00",
+        "line_total": "352640.00"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "31",
+        "uom": "SET",
+        "unit_price": "608.00",
+        "taxable_value": "18848.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5277.44",
+        "line_total": "24125.44"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_SPLIT_ERROR"
+  ],
+  "expected_exception_severities": {
+    "TAX_SPLIT_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

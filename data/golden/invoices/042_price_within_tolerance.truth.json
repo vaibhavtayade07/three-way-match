@@ -1,0 +1,99 @@
+{
+  "invoice_file": "042_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000002",
+  "expected_extracted": {
+    "invoice_number": "PB/26-27/0302",
+    "invoice_date": "2026-11-02",
+    "supplier_gstin": "27ARGCW8928N1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1054",
+    "irn": "e7c55dc06edc0668235ba6e38facc3bbe5924a37935b4cd4cd5f55f945ae1b0f",
+    "bank_account_number": "313227315904940",
+    "bank_ifsc": "ICIC0471029",
+    "subtotal_taxable": "387662.20",
+    "cgst_total": "54272.71",
+    "sgst_total": "54272.71",
+    "igst_total": "0.00",
+    "round_off": "0.38",
+    "grand_total": "496208.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "110",
+        "uom": "SET",
+        "unit_price": "617.12",
+        "taxable_value": "67883.20",
+        "gst_rate": "28",
+        "cgst_amount": "9503.65",
+        "sgst_amount": "9503.65",
+        "igst_amount": "0.00",
+        "line_total": "86890.50"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "915",
+        "uom": "NOS",
+        "unit_price": "328.60",
+        "taxable_value": "300669.00",
+        "gst_rate": "28",
+        "cgst_amount": "42093.66",
+        "sgst_amount": "42093.66",
+        "igst_amount": "0.00",
+        "line_total": "384856.32"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "35",
+        "uom": "SET",
+        "unit_price": "546.00",
+        "taxable_value": "19110.00",
+        "gst_rate": "28",
+        "cgst_amount": "2675.40",
+        "sgst_amount": "2675.40",
+        "igst_amount": "0.00",
+        "line_total": "24460.80"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

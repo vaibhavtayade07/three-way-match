@@ -1,0 +1,99 @@
+{
+  "invoice_file": "044_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000024",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "07BSPCQ8701F1Z5",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1056",
+    "irn": "a9a4fa113e035ee0d649582b82b51c97d2306f247e00a3d4f27c233ab94c4420",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "534385.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "96189.30",
+    "round_off": "-0.30",
+    "grand_total": "630574.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "215",
+        "uom": "NOS",
+        "unit_price": "442.62",
+        "taxable_value": "95163.30",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "17129.39",
+        "line_total": "112292.69"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Aluminium Gearbox Housing",
+        "hsn_code": "76169990",
+        "qty": "235",
+        "uom": "NOS",
+        "unit_price": "1831.50",
+        "taxable_value": "430402.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "77472.45",
+        "line_total": "507874.95"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "32",
+        "uom": "NOS",
+        "unit_price": "275.60",
+        "taxable_value": "8819.20",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1587.46",
+        "line_total": "10406.66"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

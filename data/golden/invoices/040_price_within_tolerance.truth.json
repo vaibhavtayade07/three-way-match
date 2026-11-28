@@ -1,0 +1,99 @@
+{
+  "invoice_file": "040_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000005",
+  "expected_extracted": {
+    "invoice_number": "RA/26-27/0302",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "27VHYCJ1307H1ZC",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1052",
+    "irn": "9eb83425ded302b2ac09dc275c54898f425d8d9f2b87f6e3490cacaead49a6fa",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "487518.70",
+    "cgst_total": "43876.68",
+    "sgst_total": "43876.68",
+    "igst_total": "0.00",
+    "round_off": "-0.06",
+    "grand_total": "575272.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "PVC INSULATED CABLE 2.5 SQ MM",
+        "hsn_code": "85444999",
+        "qty": "200",
+        "uom": "MTR",
+        "unit_price": "17.84",
+        "taxable_value": "3568.00",
+        "gst_rate": "18",
+        "cgst_amount": "321.12",
+        "sgst_amount": "321.12",
+        "igst_amount": "0.00",
+        "line_total": "4210.24"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Tail Lamp Wiring Harness",
+        "hsn_code": "85443000",
+        "qty": "780",
+        "uom": "NOS",
+        "unit_price": "614.40",
+        "taxable_value": "479232.00",
+        "gst_rate": "18",
+        "cgst_amount": "43130.88",
+        "sgst_amount": "43130.88",
+        "igst_amount": "0.00",
+        "line_total": "565493.76"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "1070",
+        "uom": "NOS",
+        "unit_price": "4.41",
+        "taxable_value": "4718.70",
+        "gst_rate": "18",
+        "cgst_amount": "424.68",
+        "sgst_amount": "424.68",
+        "igst_amount": "0.00",
+        "line_total": "5568.06"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

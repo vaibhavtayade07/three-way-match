@@ -1,0 +1,69 @@
+{
+  "invoice_file": "053_qty_over_billed.pdf",
+  "scenario": "qty_over_billed",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000023",
+  "expected_extracted": {
+    "invoice_number": "NB/26-27/0303",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "07VWPCE3111J1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1065",
+    "irn": "67768d00f4507898dcbe86e9c30b993f2a8a8896471ca40f98dcc16a7fb95593",
+    "bank_account_number": "828378534972608",
+    "bank_ifsc": "ICIC0061324",
+    "subtotal_taxable": "347130.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "97196.40",
+    "round_off": "-0.40",
+    "grand_total": "444326.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BDS-2800",
+        "description": "Brake Disc Rotor 280mm OEM",
+        "hsn_code": "87083000",
+        "qty": "252",
+        "uom": "NOS",
+        "unit_price": "1377.50",
+        "taxable_value": "347130.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "97196.40",
+        "line_total": "444326.40"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

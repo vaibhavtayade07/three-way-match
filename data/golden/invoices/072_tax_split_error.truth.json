@@ -1,0 +1,84 @@
+{
+  "invoice_file": "072_tax_split_error.pdf",
+  "scenario": "tax_split_error",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000010",
+  "expected_extracted": {
+    "invoice_number": "NC0304",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "29EUFCZ6916T1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1084",
+    "irn": "8c037ce716e36fc9a5138f96b1637da0583c701f4b275f2a11b434f7abe60cb4",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "235708.00",
+    "cgst_total": "21213.72",
+    "sgst_total": "21213.72",
+    "igst_total": "0.00",
+    "round_off": "-0.44",
+    "grand_total": "278135.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "300",
+        "uom": "NOS",
+        "unit_price": "402.80",
+        "taxable_value": "120840.00",
+        "gst_rate": "18",
+        "cgst_amount": "10875.60",
+        "sgst_amount": "10875.60",
+        "igst_amount": "0.00",
+        "line_total": "142591.20"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting Premium",
+        "hsn_code": "73259910",
+        "qty": "470",
+        "uom": "NOS",
+        "unit_price": "244.40",
+        "taxable_value": "114868.00",
+        "gst_rate": "18",
+        "cgst_amount": "10338.12",
+        "sgst_amount": "10338.12",
+        "igst_amount": "0.00",
+        "line_total": "135544.24"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_SPLIT_ERROR"
+  ],
+  "expected_exception_severities": {
+    "TAX_SPLIT_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

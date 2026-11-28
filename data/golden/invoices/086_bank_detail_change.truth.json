@@ -1,0 +1,99 @@
+{
+  "invoice_file": "086_bank_detail_change.pdf",
+  "scenario": "bank_detail_change",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000011",
+  "expected_extracted": {
+    "invoice_number": "BI/26-27/0305",
+    "invoice_date": "2026-11-08",
+    "supplier_gstin": "33VXDCV8797Y1ZW",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1093",
+    "irn": "752f3ea3e59c23caf1264044e9ce66a99db20c491b10b3907dcacccd65f46cbd",
+    "bank_account_number": "324796089496508",
+    "bank_ifsc": "SBIN0805934",
+    "subtotal_taxable": "196070.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "22924.78",
+    "round_off": "0.22",
+    "grand_total": "218995.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Cotton Waste White",
+        "hsn_code": "52029900",
+        "qty": "1080",
+        "uom": "KG",
+        "unit_price": "61.75",
+        "taxable_value": "66690.00",
+        "gst_rate": "5",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "3334.50",
+        "line_total": "70024.50"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "CRCA Steel Sheet 1.2mm",
+        "hsn_code": "72091710",
+        "qty": "970",
+        "uom": "KG",
+        "unit_price": "69.84",
+        "taxable_value": "67744.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "12194.06",
+        "line_total": "79938.86"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Five Ply Corrugated Carton",
+        "hsn_code": "48191010",
+        "qty": "1870",
+        "uom": "NOS",
+        "unit_price": "32.96",
+        "taxable_value": "61635.20",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "7396.22",
+        "line_total": "69031.42"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "BANK_DETAIL_CHANGE"
+  ],
+  "expected_exception_severities": {
+    "BANK_DETAIL_CHANGE": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "invoice_file": "047_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000007",
+  "expected_extracted": {
+    "invoice_number": "MS0303",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "29UWRCH5313Y1ZI",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1059",
+    "irn": "b0a0c9367df148217dbe234c21d4798acaae872643435eead3b6e9e8325916a4",
+    "bank_account_number": "36151384443819",
+    "bank_ifsc": "HDFC0240174",
+    "subtotal_taxable": "101606.40",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "18289.15",
+    "round_off": "0.45",
+    "grand_total": "119896.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "RBH-1225",
+        "description": "Rubber Radiator Hose 25mm",
+        "hsn_code": "40093100",
+        "qty": "720",
+        "uom": "MTR",
+        "unit_price": "141.12",
+        "taxable_value": "101606.40",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "18289.15",
+        "line_total": "119895.55"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

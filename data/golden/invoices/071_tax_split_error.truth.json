@@ -1,0 +1,69 @@
+{
+  "invoice_file": "071_tax_split_error.pdf",
+  "scenario": "tax_split_error",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000009",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00304",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "29IXSCN9560M1ZS",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1083",
+    "irn": "04b9f0ff90d970b6ddc75cc782d7898d625493ee8f6a041053984e07240f6ad9",
+    "bank_account_number": "573685080889732",
+    "bank_ifsc": "SBIN0229974",
+    "subtotal_taxable": "270072.00",
+    "cgst_total": "37810.08",
+    "sgst_total": "37810.08",
+    "igst_total": "0.00",
+    "round_off": "-0.16",
+    "grand_total": "345692.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BHS-0450",
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "880",
+        "uom": "NOS",
+        "unit_price": "306.90",
+        "taxable_value": "270072.00",
+        "gst_rate": "28",
+        "cgst_amount": "37810.08",
+        "sgst_amount": "37810.08",
+        "igst_amount": "0.00",
+        "line_total": "345692.16"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_SPLIT_ERROR"
+  ],
+  "expected_exception_severities": {
+    "TAX_SPLIT_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "invoice_file": "010_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000025",
+  "expected_extracted": {
+    "invoice_number": "SI0302",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "19MDSCH9485T1ZE",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1022",
+    "irn": null,
+    "bank_account_number": "472014373044564",
+    "bank_ifsc": "HDFC0649468",
+    "subtotal_taxable": "93700.80",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "16231.10",
+    "round_off": "0.10",
+    "grand_total": "109932.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Nitrile Coated Safety Gloves",
+        "hsn_code": "61161000",
+        "qty": "210",
+        "uom": "SET",
+        "unit_price": "50.40",
+        "taxable_value": "10584.00",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1270.08",
+        "line_total": "11854.08"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "CRCA Steel Sheet 1.2mm",
+        "hsn_code": "72091710",
+        "qty": "1110",
+        "uom": "KG",
+        "unit_price": "74.88",
+        "taxable_value": "83116.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "14961.02",
+        "line_total": "98077.82"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

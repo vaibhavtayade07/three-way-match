@@ -1,0 +1,99 @@
+{
+  "invoice_file": "063_rejected_goods_billed.pdf",
+  "scenario": "rejected_goods_billed",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000008",
+  "expected_extracted": {
+    "invoice_number": "GB/26-27/0304",
+    "invoice_date": "2026-11-19",
+    "supplier_gstin": "29SWKCG8179M1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1075",
+    "irn": "86351e292836fab473926afea94bad50a77d8b4afeeb9f35284682200c618f4b",
+    "bank_account_number": "298235962793859",
+    "bank_ifsc": "BARB0481141",
+    "subtotal_taxable": "401903.25",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "72342.59",
+    "round_off": "0.16",
+    "grand_total": "474246.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BRG-NU20",
+        "description": "Cylindrical Roller Bearing NU206",
+        "hsn_code": "84825000",
+        "qty": "315",
+        "uom": "NOS",
+        "unit_price": "546.00",
+        "taxable_value": "171990.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "30958.20",
+        "line_total": "202948.20"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BRG-6205",
+        "description": "Ball Bearing 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "995",
+        "uom": "NOS",
+        "unit_price": "152.25",
+        "taxable_value": "151488.75",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "27267.98",
+        "line_total": "178756.73"
+      },
+      {
+        "line_no": 3,
+        "item_code": "BRG-6304",
+        "description": "Ball Bearing 6304 ZZ Grade A",
+        "hsn_code": "84821011",
+        "qty": "490",
+        "uom": "NOS",
+        "unit_price": "160.05",
+        "taxable_value": "78424.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "14116.41",
+        "line_total": "92540.91"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "REJECTED_GOODS_BILLED"
+  ],
+  "expected_exception_severities": {
+    "REJECTED_GOODS_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

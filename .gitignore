@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*_private.pem
+data/keys/*private*
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# node
+node_modules/
+.next/
+web/test-results/
+web/playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+
+# generated data (only data/golden is committed)
+data/generated/
+data/invoices/
+data/eval/*.tmp.json
+
+# misc
+.DS_Store
+Thumbs.db
+graphify-out/

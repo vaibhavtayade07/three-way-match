@@ -1,0 +1,95 @@
+{
+  "invoice_file": "021_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000021",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "09OZRCD0828U1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1033",
+    "irn": null,
+    "bank_account_number": "955557560553264",
+    "bank_ifsc": "KKBK0876638",
+    "subtotal_taxable": "594030.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "106925.40",
+    "round_off": "-0.40",
+    "grand_total": "700955.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "GSK-CH01",
+        "description": "Cylinder Head Gasket 4 Cyl",
+        "hsn_code": "84841010",
+        "qty": "310",
+        "uom": "NOS",
+        "unit_price": "826.80",
+        "taxable_value": "256308.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "46135.44",
+        "line_total": "302443.44"
+      },
+      {
+        "line_no": 2,
+        "item_code": "RBH-1225",
+        "description": "Rubber Radiator Hose 25mm Grade A",
+        "hsn_code": "40093100",
+        "qty": "510",
+        "uom": "MTR",
+        "unit_price": "137.20",
+        "taxable_value": "69972.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "12594.96",
+        "line_total": "82566.96"
+      },
+      {
+        "line_no": 3,
+        "item_code": "GSK-EX02",
+        "description": "Exhaust Manifold Gasket",
+        "hsn_code": "84841090",
+        "qty": "1250",
+        "uom": "NOS",
+        "unit_price": "214.20",
+        "taxable_value": "267750.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "48195.00",
+        "line_total": "315945.00"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

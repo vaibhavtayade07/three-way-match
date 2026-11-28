@@ -1,0 +1,99 @@
+{
+  "invoice_file": "076_arithmetic_error.pdf",
+  "scenario": "arithmetic_error",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000001",
+  "expected_extracted": {
+    "invoice_number": "KB0305",
+    "invoice_date": "2026-11-11",
+    "supplier_gstin": "27EXDCV8935C1ZR",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1088",
+    "irn": "40c18519681e02c8b309c7c3af256e0179afc50bbb97818c0874ac42c7d74d9a",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "443072.50",
+    "cgst_total": "39876.53",
+    "sgst_total": "39876.53",
+    "igst_total": "0.00",
+    "round_off": "0.44",
+    "grand_total": "522826.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "BALL BEARING 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "650",
+        "uom": "NOS",
+        "unit_price": "136.30",
+        "taxable_value": "88695.00",
+        "gst_rate": "18",
+        "cgst_amount": "7982.55",
+        "sgst_amount": "7982.55",
+        "igst_amount": "0.00",
+        "line_total": "104660.10"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Taper Roller Bearing 30206",
+        "hsn_code": "84822011",
+        "qty": "470",
+        "uom": "NOS",
+        "unit_price": "397.70",
+        "taxable_value": "186919.00",
+        "gst_rate": "18",
+        "cgst_amount": "16822.71",
+        "sgst_amount": "16822.71",
+        "igst_amount": "0.00",
+        "line_total": "220564.42"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Ball Bearing 6304 ZZ",
+        "hsn_code": "84821011",
+        "qty": "995",
+        "uom": "NOS",
+        "unit_price": "168.30",
+        "taxable_value": "167458.50",
+        "gst_rate": "18",
+        "cgst_amount": "15071.27",
+        "sgst_amount": "15071.27",
+        "igst_amount": "0.00",
+        "line_total": "197601.04"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "ARITHMETIC_ERROR"
+  ],
+  "expected_exception_severities": {
+    "ARITHMETIC_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

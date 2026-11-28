@@ -1,0 +1,80 @@
+{
+  "invoice_file": "022_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000007",
+  "expected_extracted": {
+    "invoice_number": "MS0302",
+    "invoice_date": "2026-11-02",
+    "supplier_gstin": "29UWRCH5313Y1ZI",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1034",
+    "irn": null,
+    "bank_account_number": "36151384443819",
+    "bank_ifsc": "HDFC0240174",
+    "subtotal_taxable": "99338.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "17880.84",
+    "round_off": "0.16",
+    "grand_total": "117219.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Rubber Radiator Hose 25mm OEM",
+        "hsn_code": "40093100",
+        "qty": "700",
+        "uom": "MTR",
+        "unit_price": "140.00",
+        "taxable_value": "98000.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "17640.00",
+        "line_total": "115640.00"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Nitrile O Ring 32x2",
+        "hsn_code": "40169320",
+        "qty": "300",
+        "uom": "NOS",
+        "unit_price": "4.46",
+        "taxable_value": "1338.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "240.84",
+        "line_total": "1578.84"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

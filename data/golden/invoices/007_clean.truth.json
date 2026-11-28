@@ -1,0 +1,65 @@
+{
+  "invoice_file": "007_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000017",
+  "expected_extracted": {
+    "invoice_number": "JC/26-27/0301",
+    "invoice_date": "2026-11-07",
+    "supplier_gstin": "24SHACC0964H1Z3",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1019",
+    "irn": "93697b590481194f309ffea518f32cf21449273d7cee9d9136682575250def91",
+    "bank_account_number": "967872425136635",
+    "bank_ifsc": "HDFC0949401",
+    "subtotal_taxable": "441000.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "79380.00",
+    "round_off": "0.00",
+    "grand_total": "520380.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-FW04",
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "2205.00",
+        "taxable_value": "441000.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "79380.00",
+        "line_total": "520380.00"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

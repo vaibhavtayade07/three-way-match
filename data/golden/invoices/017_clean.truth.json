@@ -1,0 +1,80 @@
+{
+  "invoice_file": "017_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000002",
+  "expected_extracted": {
+    "invoice_number": "PB/26-27/0301",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "27ARGCW8928N1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1029",
+    "irn": null,
+    "bank_account_number": "313227315904940",
+    "bank_ifsc": "ICIC0471029",
+    "subtotal_taxable": "319010.00",
+    "cgst_total": "44661.40",
+    "sgst_total": "44661.40",
+    "igst_total": "0.00",
+    "round_off": "0.20",
+    "grand_total": "408333.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BDS-2800",
+        "description": "BRAKE DISC ROTOR 280MM",
+        "hsn_code": "87083000",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "1363.00",
+        "taxable_value": "272600.00",
+        "gst_rate": "28",
+        "cgst_amount": "38164.00",
+        "sgst_amount": "38164.00",
+        "igst_amount": "0.00",
+        "line_total": "348928.00"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BPD-R210",
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "85",
+        "uom": "SET",
+        "unit_price": "546.00",
+        "taxable_value": "46410.00",
+        "gst_rate": "28",
+        "cgst_amount": "6497.40",
+        "sgst_amount": "6497.40",
+        "igst_amount": "0.00",
+        "line_total": "59404.80"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

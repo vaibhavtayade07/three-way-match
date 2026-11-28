@@ -1,0 +1,99 @@
+{
+  "invoice_file": "061_partial_delivery.pdf",
+  "scenario": "partial_delivery",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000011",
+  "expected_extracted": {
+    "invoice_number": "BI/26-27/0304",
+    "invoice_date": "2026-11-07",
+    "supplier_gstin": "33VXDCV8797Y1ZW",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1073",
+    "irn": null,
+    "bank_account_number": "383012166563475",
+    "bank_ifsc": "SBIN0805934",
+    "subtotal_taxable": "129212.28",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "16299.30",
+    "round_off": "0.42",
+    "grand_total": "145512.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "GLV-NT01",
+        "description": "Nitrile Coated Safety Gloves Std Pack",
+        "hsn_code": "61161000",
+        "qty": "66",
+        "uom": "SET",
+        "unit_price": "46.56",
+        "taxable_value": "3072.96",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "368.76",
+        "line_total": "3441.72"
+      },
+      {
+        "line_no": 2,
+        "item_code": "STL-CR12",
+        "description": "CRCA Steel Sheet 1.2mm",
+        "hsn_code": "72091710",
+        "qty": "1008",
+        "uom": "KG",
+        "unit_price": "73.44",
+        "taxable_value": "74027.52",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "13324.95",
+        "line_total": "87352.47"
+      },
+      {
+        "line_no": 3,
+        "item_code": "CTW-0001",
+        "description": "Cotton Waste White",
+        "hsn_code": "52029900",
+        "qty": "786",
+        "uom": "KG",
+        "unit_price": "66.30",
+        "taxable_value": "52111.80",
+        "gst_rate": "5",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "2605.59",
+        "line_total": "54717.39"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PARTIAL_DELIVERY"
+  ],
+  "expected_exception_severities": {
+    "PARTIAL_DELIVERY": "info"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

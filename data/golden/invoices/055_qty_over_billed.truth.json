@@ -1,0 +1,99 @@
+{
+  "invoice_file": "055_qty_over_billed.pdf",
+  "scenario": "qty_over_billed",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000020",
+  "expected_extracted": {
+    "invoice_number": "PF/26-27/0303",
+    "invoice_date": "2026-11-14",
+    "supplier_gstin": "06ZDHCG3116R1ZG",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1067",
+    "irn": "53b1c8113013dec38f4609d384d33933f6686bd951f6fa70023f422387e98e13",
+    "bank_account_number": "206599738905441",
+    "bank_ifsc": "UTIB0146991",
+    "subtotal_taxable": "14071.30",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "2532.83",
+    "round_off": "-0.13",
+    "grand_total": "16604.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BLT-1050",
+        "description": "HEX BOLT M10X50 HT 8.8",
+        "hsn_code": "73181500",
+        "qty": "1020",
+        "uom": "NOS",
+        "unit_price": "11.87",
+        "taxable_value": "12107.40",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "2179.33",
+        "line_total": "14286.73"
+      },
+      {
+        "line_no": 2,
+        "item_code": "NUT-0800",
+        "description": "Hex Nut M8 Grade 8",
+        "hsn_code": "73181600",
+        "qty": "580",
+        "uom": "NOS",
+        "unit_price": "1.73",
+        "taxable_value": "1003.40",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "180.61",
+        "line_total": "1184.01"
+      },
+      {
+        "line_no": 3,
+        "item_code": "WSH-0800",
+        "description": "PLAIN WASHER M8",
+        "hsn_code": "73182200",
+        "qty": "1130",
+        "uom": "NOS",
+        "unit_price": "0.85",
+        "taxable_value": "960.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "172.89",
+        "line_total": "1133.39"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

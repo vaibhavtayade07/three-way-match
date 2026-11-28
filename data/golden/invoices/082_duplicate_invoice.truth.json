@@ -1,0 +1,86 @@
+{
+  "invoice_file": "082_duplicate_invoice.pdf",
+  "scenario": "duplicate_invoice",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000015",
+  "expected_extracted": {
+    "invoice_number": "INV/2026/102",
+    "invoice_date": "2026-11-15",
+    "supplier_gstin": "24RFICQ9938N1ZT",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1003",
+    "irn": null,
+    "bank_account_number": "850364301259515",
+    "bank_ifsc": "ICIC0974036",
+    "subtotal_taxable": "231109.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "41599.62",
+    "round_off": "0.38",
+    "grand_total": "272709.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Ball Bearing 6205 2RS Grade A",
+        "hsn_code": "84821011",
+        "qty": "1040",
+        "uom": "NOS",
+        "unit_price": "142.10",
+        "taxable_value": "147784.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "26601.12",
+        "line_total": "174385.12"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Ball Bearing 6304 ZZ",
+        "hsn_code": "84821011",
+        "qty": "500",
+        "uom": "NOS",
+        "unit_price": "166.65",
+        "taxable_value": "83325.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "14998.50",
+        "line_total": "98323.50"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "DUPLICATE_INVOICE",
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "DUPLICATE_INVOICE": "critical",
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

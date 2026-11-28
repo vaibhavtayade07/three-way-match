@@ -1,0 +1,99 @@
+{
+  "invoice_file": "046_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000021",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-20",
+    "supplier_gstin": "09OZRCD0828U1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1058",
+    "irn": "85b4830ad8282feb1f5b5833701071fbc451d7a7da82b31571c2e99a2e0b6997",
+    "bank_account_number": "955557560553264",
+    "bank_ifsc": "KKBK0876638",
+    "subtotal_taxable": "442021.16",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "79563.80",
+    "round_off": "0.04",
+    "grand_total": "521585.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Cylinder Head Gasket 4 Cyl OEM",
+        "hsn_code": "84841010",
+        "qty": "498",
+        "uom": "NOS",
+        "unit_price": "876.10",
+        "taxable_value": "436297.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "78533.60",
+        "line_total": "514831.40"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "NITRILE O RING 32X2",
+        "hsn_code": "40169320",
+        "qty": "498",
+        "uom": "NOS",
+        "unit_price": "4.32",
+        "taxable_value": "2151.36",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "387.24",
+        "line_total": "2538.60"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Oil Seal 45x62x8",
+        "hsn_code": "84842000",
+        "qty": "100",
+        "uom": "NOS",
+        "unit_price": "35.72",
+        "taxable_value": "3572.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "642.96",
+        "line_total": "4214.96"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "invoice_file": "050_qty_over_billed.pdf",
+  "scenario": "qty_over_billed",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000015",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-16",
+    "supplier_gstin": "24RFICQ9938N1ZT",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1062",
+    "irn": "2ae08672b8301ced5dfcbc3f75e2190a832a5c522af0d5d513a66d899731cf41",
+    "bank_account_number": "850364301259515",
+    "bank_ifsc": "ICIC0974036",
+    "subtotal_taxable": "123287.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "22191.66",
+    "round_off": "0.34",
+    "grand_total": "145479.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Taper Roller Bearing 30206",
+        "hsn_code": "84822011",
+        "qty": "310",
+        "uom": "NOS",
+        "unit_price": "397.70",
+        "taxable_value": "123287.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "22191.66",
+        "line_total": "145478.66"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

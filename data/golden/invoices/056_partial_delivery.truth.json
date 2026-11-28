@@ -1,0 +1,99 @@
+{
+  "invoice_file": "056_partial_delivery.pdf",
+  "scenario": "partial_delivery",
+  "layout": "D",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000006",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "27GVICW1169T1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1068",
+    "irn": null,
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "2321.94",
+    "cgst_total": "208.98",
+    "sgst_total": "208.98",
+    "igst_total": "0.00",
+    "round_off": "0.10",
+    "grand_total": "2740.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "HEX NUT M8 GRADE 8",
+        "hsn_code": "73181600",
+        "qty": "204",
+        "uom": "NOS",
+        "unit_price": "1.91",
+        "taxable_value": "389.64",
+        "gst_rate": "18",
+        "cgst_amount": "35.07",
+        "sgst_amount": "35.07",
+        "igst_amount": "0.00",
+        "line_total": "459.78"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Plain Washer M8",
+        "hsn_code": "73182200",
+        "qty": "126",
+        "uom": "NOS",
+        "unit_price": "0.85",
+        "taxable_value": "107.10",
+        "gst_rate": "18",
+        "cgst_amount": "9.64",
+        "sgst_amount": "9.64",
+        "igst_amount": "0.00",
+        "line_total": "126.38"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Hex Bolt M8x40 Zinc Plated",
+        "hsn_code": "73181500",
+        "qty": "270",
+        "uom": "NOS",
+        "unit_price": "6.76",
+        "taxable_value": "1825.20",
+        "gst_rate": "18",
+        "cgst_amount": "164.27",
+        "sgst_amount": "164.27",
+        "igst_amount": "0.00",
+        "line_total": "2153.74"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PARTIAL_DELIVERY"
+  ],
+  "expected_exception_severities": {
+    "PARTIAL_DELIVERY": "info"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

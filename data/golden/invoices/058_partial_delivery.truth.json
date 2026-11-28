@@ -1,0 +1,99 @@
+{
+  "invoice_file": "058_partial_delivery.pdf",
+  "scenario": "partial_delivery",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00304",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1070",
+    "irn": "be3370ab9b315f4d38663c6e6a3d13ee4f01df5543cacd78ca9e44d9a6669b45",
+    "bank_account_number": "404184017816471",
+    "bank_ifsc": "HDFC0398382",
+    "subtotal_taxable": "238270.60",
+    "cgst_total": "21444.35",
+    "sgst_total": "21444.35",
+    "igst_total": "0.00",
+    "round_off": "-0.30",
+    "grand_total": "281159.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Aluminium Gearbox Housing",
+        "hsn_code": "76169990",
+        "qty": "66",
+        "uom": "NOS",
+        "unit_price": "1924.00",
+        "taxable_value": "126984.00",
+        "gst_rate": "18",
+        "cgst_amount": "11428.56",
+        "sgst_amount": "11428.56",
+        "igst_amount": "0.00",
+        "line_total": "149841.12"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "47",
+        "uom": "NOS",
+        "unit_price": "2079.00",
+        "taxable_value": "97713.00",
+        "gst_rate": "18",
+        "cgst_amount": "8794.17",
+        "sgst_amount": "8794.17",
+        "igst_amount": "0.00",
+        "line_total": "115301.34"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "38",
+        "uom": "NOS",
+        "unit_price": "357.20",
+        "taxable_value": "13573.60",
+        "gst_rate": "18",
+        "cgst_amount": "1221.62",
+        "sgst_amount": "1221.62",
+        "igst_amount": "0.00",
+        "line_total": "16016.84"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PARTIAL_DELIVERY"
+  ],
+  "expected_exception_severities": {
+    "PARTIAL_DELIVERY": "info"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

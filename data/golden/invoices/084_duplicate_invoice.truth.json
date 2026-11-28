@@ -1,0 +1,71 @@
+{
+  "invoice_file": "084_duplicate_invoice.pdf",
+  "scenario": "duplicate_invoice",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000004",
+  "expected_extracted": {
+    "invoice_number": "II0304",
+    "invoice_date": "2026-11-01",
+    "supplier_gstin": "27RDMCC9044J1ZK",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1005",
+    "irn": "06ab2480ac5c539a18d2f7be96953b162e0f46af9a43461ec30912ae139096a6",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "5438.40",
+    "cgst_total": "326.30",
+    "sgst_total": "326.30",
+    "igst_total": "0.00",
+    "round_off": "0.00",
+    "grand_total": "6091.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Nitrile Coated Safety Gloves",
+        "hsn_code": "61161000",
+        "qty": "110",
+        "uom": "SET",
+        "unit_price": "49.44",
+        "taxable_value": "5438.40",
+        "gst_rate": "12",
+        "cgst_amount": "326.30",
+        "sgst_amount": "326.30",
+        "igst_amount": "0.00",
+        "line_total": "6091.00"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "DUPLICATE_INVOICE",
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "DUPLICATE_INVOICE": "critical",
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

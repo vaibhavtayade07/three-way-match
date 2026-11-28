@@ -1,0 +1,69 @@
+{
+  "invoice_file": "036_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000011",
+  "expected_extracted": {
+    "invoice_number": "BI/26-27/0303",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "33VXDCV8797Y1ZW",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1048",
+    "irn": "a90663f76c7a9ceb98bfe3fa6bad17408d946a7c7fa8ffe5b54f511210d47240",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "15200.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "2736.00",
+    "round_off": "0.00",
+    "grand_total": "17936.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "CRCA STEEL SHEET 1.2MM",
+        "hsn_code": "72091710",
+        "qty": "200",
+        "uom": "KG",
+        "unit_price": "76.00",
+        "taxable_value": "15200.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "2736.00",
+        "line_total": "17936.00"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

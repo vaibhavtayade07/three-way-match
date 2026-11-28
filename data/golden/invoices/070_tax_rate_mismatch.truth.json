@@ -1,0 +1,99 @@
+{
+  "invoice_file": "070_tax_rate_mismatch.pdf",
+  "scenario": "tax_rate_mismatch",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000010",
+  "expected_extracted": {
+    "invoice_number": "NC0303",
+    "invoice_date": "2026-11-19",
+    "supplier_gstin": "29EUFCZ6916T1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1082",
+    "irn": "5adc225a7aa98c8ebed550478265c332f10c23842c9779e44501bafe8e45ed9b",
+    "bank_account_number": "670919890415906",
+    "bank_ifsc": "HDFC0403457",
+    "subtotal_taxable": "434025.20",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "79692.86",
+    "round_off": "-0.06",
+    "grand_total": "513718.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "58",
+        "uom": "NOS",
+        "unit_price": "270.40",
+        "taxable_value": "15683.20",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "4391.30",
+        "line_total": "20074.50"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "88",
+        "uom": "NOS",
+        "unit_price": "2121.00",
+        "taxable_value": "186648.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "33596.64",
+        "line_total": "220244.64"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Aluminium Gearbox Housing",
+        "hsn_code": "76169990",
+        "qty": "124",
+        "uom": "NOS",
+        "unit_price": "1868.50",
+        "taxable_value": "231694.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "41704.92",
+        "line_total": "273398.92"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_RATE_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "TAX_RATE_MISMATCH": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

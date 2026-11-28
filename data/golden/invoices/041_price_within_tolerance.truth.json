@@ -1,0 +1,84 @@
+{
+  "invoice_file": "041_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000016",
+  "expected_extracted": {
+    "invoice_number": "MB0302",
+    "invoice_date": "2026-11-11",
+    "supplier_gstin": "24VULCO8479O1ZP",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1053",
+    "irn": "50e6e92df49784dc2efcd1b237b51cad303877ebce4b0f39d234b9ae6fbf3eea",
+    "bank_account_number": "72097696163791",
+    "bank_ifsc": "HDFC0259947",
+    "subtotal_taxable": "432635.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "121137.80",
+    "round_off": "0.20",
+    "grand_total": "553773.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BHS-0450",
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "180",
+        "uom": "NOS",
+        "unit_price": "311.50",
+        "taxable_value": "56070.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "15699.60",
+        "line_total": "71769.60"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BDS-2800",
+        "description": "Brake Disc Rotor 280mm",
+        "hsn_code": "87083000",
+        "qty": "265",
+        "uom": "NOS",
+        "unit_price": "1421.00",
+        "taxable_value": "376565.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "105438.20",
+        "line_total": "482003.20"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

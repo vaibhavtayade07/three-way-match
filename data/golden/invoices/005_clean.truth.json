@@ -1,0 +1,95 @@
+{
+  "invoice_file": "005_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000020",
+  "expected_extracted": {
+    "invoice_number": "PF/26-27/0301",
+    "invoice_date": "2026-11-06",
+    "supplier_gstin": "06ZDHCG3116R1ZG",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1017",
+    "irn": "73931bdb2a0df3dbe4d58fed8a728e7eca0fa5f6b8a880627df7ffe0297c79bf",
+    "bank_account_number": "206599738905441",
+    "bank_ifsc": "UTIB0146991",
+    "subtotal_taxable": "22799.10",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "4103.84",
+    "round_off": "0.06",
+    "grand_total": "26903.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "SCR-0516",
+        "description": "Socket Head Cap Screw M5x16",
+        "hsn_code": "73181500",
+        "qty": "890",
+        "uom": "NOS",
+        "unit_price": "3.23",
+        "taxable_value": "2874.70",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "517.45",
+        "line_total": "3392.15"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BLT-0840",
+        "description": "Hex Bolt M8x40 Zinc Plated",
+        "hsn_code": "73181500",
+        "qty": "1580",
+        "uom": "NOS",
+        "unit_price": "6.11",
+        "taxable_value": "9653.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1737.68",
+        "line_total": "11391.48"
+      },
+      {
+        "line_no": 3,
+        "item_code": "BLT-1050",
+        "description": "Hex Bolt M10x50 HT 8.8",
+        "hsn_code": "73181500",
+        "qty": "890",
+        "uom": "NOS",
+        "unit_price": "11.54",
+        "taxable_value": "10270.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1848.71",
+        "line_total": "12119.31"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

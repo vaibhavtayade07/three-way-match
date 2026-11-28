@@ -1,0 +1,65 @@
+{
+  "invoice_file": "031_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000006",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-22",
+    "supplier_gstin": "27GVICW1169T1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1043",
+    "irn": null,
+    "bank_account_number": "820935163201543",
+    "bank_ifsc": "BARB0179451",
+    "subtotal_taxable": "1399.20",
+    "cgst_total": "125.93",
+    "sgst_total": "125.93",
+    "igst_total": "0.00",
+    "round_off": "-0.06",
+    "grand_total": "1651.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "WSH-0800",
+        "description": "Plain Washer M8",
+        "hsn_code": "73182200",
+        "qty": "1590",
+        "uom": "NOS",
+        "unit_price": "0.88",
+        "taxable_value": "1399.20",
+        "gst_rate": "18",
+        "cgst_amount": "125.93",
+        "sgst_amount": "125.93",
+        "igst_amount": "0.00",
+        "line_total": "1651.06"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

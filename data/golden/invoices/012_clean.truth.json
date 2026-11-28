@@ -1,0 +1,65 @@
+{
+  "invoice_file": "012_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000022",
+  "expected_extracted": {
+    "invoice_number": "SB0302",
+    "invoice_date": "2026-11-24",
+    "supplier_gstin": "09GMBCF6209A1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1024",
+    "irn": "b858f9a3e247cb2c083eb8cb37f0a72e9d34119f3374cebd4d3fd81b6ee7b3bb",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "122017.50",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "21963.15",
+    "round_off": "0.35",
+    "grand_total": "143981.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Ball Bearing 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "850",
+        "uom": "NOS",
+        "unit_price": "143.55",
+        "taxable_value": "122017.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "21963.15",
+        "line_total": "143980.65"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

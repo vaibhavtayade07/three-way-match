@@ -1,0 +1,69 @@
+{
+  "invoice_file": "091_vendor_gstin_mismatch.pdf",
+  "scenario": "vendor_gstin_mismatch",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000016",
+  "expected_extracted": {
+    "invoice_number": "MB0304",
+    "invoice_date": "2026-11-05",
+    "supplier_gstin": "24APCCA0118F1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1098",
+    "irn": "9fe01a1a1c36e47214f0f17405193e5233f726daca34a615a2384d5b5e7143c5",
+    "bank_account_number": "72097696163791",
+    "bank_ifsc": "HDFC0259947",
+    "subtotal_taxable": "10920.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3057.60",
+    "round_off": "0.40",
+    "grand_total": "13978.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BPD-R210",
+        "description": "REAR BRAKE SHOE SET",
+        "hsn_code": "87083000",
+        "qty": "20",
+        "uom": "SET",
+        "unit_price": "546.00",
+        "taxable_value": "10920.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "3057.60",
+        "line_total": "13977.60"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "VENDOR_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "VENDOR_MISMATCH": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

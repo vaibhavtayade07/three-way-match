@@ -1,0 +1,84 @@
+{
+  "invoice_file": "093_missing_po.pdf",
+  "scenario": "missing_po",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000013",
+  "expected_extracted": {
+    "invoice_number": "SF0304",
+    "invoice_date": "2026-11-16",
+    "supplier_gstin": "33TGECL2646R1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": null,
+    "irn": "e5cb4e6b86a411843eed5a795572df6fe80d77ad740d11f1dcf3ef720d64b972",
+    "bank_account_number": "674358522633937",
+    "bank_ifsc": "KKBK0963110",
+    "subtotal_taxable": "194246.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "34964.28",
+    "round_off": "-0.28",
+    "grand_total": "229210.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "FUS-1015",
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "230",
+        "uom": "NOS",
+        "unit_price": "4.20",
+        "taxable_value": "966.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "173.88",
+        "line_total": "1139.88"
+      },
+      {
+        "line_no": 2,
+        "item_code": "WHN-TL02",
+        "description": "Tail Lamp Wiring Harness",
+        "hsn_code": "85443000",
+        "qty": "302",
+        "uom": "NOS",
+        "unit_price": "640.00",
+        "taxable_value": "193280.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "34790.40",
+        "line_total": "228070.40"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "MISSING_PO"
+  ],
+  "expected_exception_severities": {
+    "MISSING_PO": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

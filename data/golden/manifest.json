@@ -1,0 +1,929 @@
+[
+  {
+    "file": "001_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1001",
+    "expected_exceptions": []
+  },
+  {
+    "file": "002_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1012",
+    "expected_exceptions": []
+  },
+  {
+    "file": "003_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1023",
+    "expected_exceptions": []
+  },
+  {
+    "file": "004_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": false,
+    "vendor_code": "V-1009",
+    "expected_exceptions": []
+  },
+  {
+    "file": "005_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1020",
+    "expected_exceptions": []
+  },
+  {
+    "file": "006_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1006",
+    "expected_exceptions": []
+  },
+  {
+    "file": "007_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1017",
+    "expected_exceptions": []
+  },
+  {
+    "file": "008_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1003",
+    "expected_exceptions": []
+  },
+  {
+    "file": "009_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1014",
+    "expected_exceptions": []
+  },
+  {
+    "file": "010_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1025",
+    "expected_exceptions": []
+  },
+  {
+    "file": "011_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1011",
+    "expected_exceptions": []
+  },
+  {
+    "file": "012_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1022",
+    "expected_exceptions": []
+  },
+  {
+    "file": "013_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1008",
+    "expected_exceptions": []
+  },
+  {
+    "file": "014_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1019",
+    "expected_exceptions": []
+  },
+  {
+    "file": "015_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1005",
+    "expected_exceptions": []
+  },
+  {
+    "file": "016_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1016",
+    "expected_exceptions": []
+  },
+  {
+    "file": "017_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1002",
+    "expected_exceptions": []
+  },
+  {
+    "file": "018_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1013",
+    "expected_exceptions": []
+  },
+  {
+    "file": "019_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1024",
+    "expected_exceptions": []
+  },
+  {
+    "file": "020_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1010",
+    "expected_exceptions": []
+  },
+  {
+    "file": "021_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1021",
+    "expected_exceptions": []
+  },
+  {
+    "file": "022_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1007",
+    "expected_exceptions": []
+  },
+  {
+    "file": "023_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": false,
+    "vendor_code": "V-1018",
+    "expected_exceptions": []
+  },
+  {
+    "file": "024_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1004",
+    "expected_exceptions": []
+  },
+  {
+    "file": "025_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1015",
+    "expected_exceptions": []
+  },
+  {
+    "file": "026_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1001",
+    "expected_exceptions": []
+  },
+  {
+    "file": "027_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1012",
+    "expected_exceptions": []
+  },
+  {
+    "file": "028_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": false,
+    "vendor_code": "V-1023",
+    "expected_exceptions": []
+  },
+  {
+    "file": "029_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1009",
+    "expected_exceptions": []
+  },
+  {
+    "file": "030_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1020",
+    "expected_exceptions": []
+  },
+  {
+    "file": "031_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": false,
+    "vendor_code": "V-1006",
+    "expected_exceptions": []
+  },
+  {
+    "file": "032_clean.pdf",
+    "scenario": "clean",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1017",
+    "expected_exceptions": []
+  },
+  {
+    "file": "033_clean.pdf",
+    "scenario": "clean",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1003",
+    "expected_exceptions": []
+  },
+  {
+    "file": "034_clean.pdf",
+    "scenario": "clean",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1014",
+    "expected_exceptions": []
+  },
+  {
+    "file": "035_clean.pdf",
+    "scenario": "clean",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1025",
+    "expected_exceptions": []
+  },
+  {
+    "file": "036_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1011",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "037_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1022",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "038_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1008",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "039_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1019",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "040_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1005",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "041_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1016",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "042_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1002",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "043_price_within_tolerance.pdf",
+    "scenario": "price_within_tolerance",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1013",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "044_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1024",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "045_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1010",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "046_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1021",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "047_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1007",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "048_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1018",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "049_price_above_tolerance.pdf",
+    "scenario": "price_above_tolerance",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1004",
+    "expected_exceptions": [
+      "PRICE_VARIANCE"
+    ]
+  },
+  {
+    "file": "050_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1015",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "051_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1001",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "052_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1012",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "053_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1023",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "054_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1009",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "055_qty_over_billed.pdf",
+    "scenario": "qty_over_billed",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1020",
+    "expected_exceptions": [
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "056_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "D",
+    "has_qr": false,
+    "vendor_code": "V-1006",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "057_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1017",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "058_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1003",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "059_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "C",
+    "has_qr": false,
+    "vendor_code": "V-1014",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "060_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1025",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "061_partial_delivery.pdf",
+    "scenario": "partial_delivery",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1011",
+    "expected_exceptions": [
+      "PARTIAL_DELIVERY"
+    ]
+  },
+  {
+    "file": "062_rejected_goods_billed.pdf",
+    "scenario": "rejected_goods_billed",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1022",
+    "expected_exceptions": [
+      "REJECTED_GOODS_BILLED"
+    ]
+  },
+  {
+    "file": "063_rejected_goods_billed.pdf",
+    "scenario": "rejected_goods_billed",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1008",
+    "expected_exceptions": [
+      "REJECTED_GOODS_BILLED"
+    ]
+  },
+  {
+    "file": "064_rejected_goods_billed.pdf",
+    "scenario": "rejected_goods_billed",
+    "layout": "D",
+    "has_qr": false,
+    "vendor_code": "V-1019",
+    "expected_exceptions": [
+      "REJECTED_GOODS_BILLED"
+    ]
+  },
+  {
+    "file": "065_rejected_goods_billed.pdf",
+    "scenario": "rejected_goods_billed",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1005",
+    "expected_exceptions": [
+      "REJECTED_GOODS_BILLED"
+    ]
+  },
+  {
+    "file": "066_tax_rate_mismatch.pdf",
+    "scenario": "tax_rate_mismatch",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1016",
+    "expected_exceptions": [
+      "TAX_RATE_MISMATCH"
+    ]
+  },
+  {
+    "file": "067_tax_rate_mismatch.pdf",
+    "scenario": "tax_rate_mismatch",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1002",
+    "expected_exceptions": [
+      "TAX_RATE_MISMATCH"
+    ]
+  },
+  {
+    "file": "068_tax_rate_mismatch.pdf",
+    "scenario": "tax_rate_mismatch",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1013",
+    "expected_exceptions": [
+      "TAX_RATE_MISMATCH"
+    ]
+  },
+  {
+    "file": "069_tax_rate_mismatch.pdf",
+    "scenario": "tax_rate_mismatch",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1024",
+    "expected_exceptions": [
+      "TAX_RATE_MISMATCH"
+    ]
+  },
+  {
+    "file": "070_tax_rate_mismatch.pdf",
+    "scenario": "tax_rate_mismatch",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1010",
+    "expected_exceptions": [
+      "TAX_RATE_MISMATCH"
+    ]
+  },
+  {
+    "file": "071_tax_split_error.pdf",
+    "scenario": "tax_split_error",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1009",
+    "expected_exceptions": [
+      "TAX_SPLIT_ERROR"
+    ]
+  },
+  {
+    "file": "072_tax_split_error.pdf",
+    "scenario": "tax_split_error",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1010",
+    "expected_exceptions": [
+      "TAX_SPLIT_ERROR"
+    ]
+  },
+  {
+    "file": "073_tax_split_error.pdf",
+    "scenario": "tax_split_error",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1007",
+    "expected_exceptions": [
+      "TAX_SPLIT_ERROR"
+    ]
+  },
+  {
+    "file": "074_tax_split_error.pdf",
+    "scenario": "tax_split_error",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1002",
+    "expected_exceptions": [
+      "TAX_SPLIT_ERROR"
+    ]
+  },
+  {
+    "file": "075_tax_split_error.pdf",
+    "scenario": "tax_split_error",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1003",
+    "expected_exceptions": [
+      "TAX_SPLIT_ERROR"
+    ]
+  },
+  {
+    "file": "076_arithmetic_error.pdf",
+    "scenario": "arithmetic_error",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1001",
+    "expected_exceptions": [
+      "ARITHMETIC_ERROR"
+    ]
+  },
+  {
+    "file": "077_arithmetic_error.pdf",
+    "scenario": "arithmetic_error",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1012",
+    "expected_exceptions": [
+      "ARITHMETIC_ERROR"
+    ]
+  },
+  {
+    "file": "078_arithmetic_error.pdf",
+    "scenario": "arithmetic_error",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1023",
+    "expected_exceptions": [
+      "ARITHMETIC_ERROR"
+    ]
+  },
+  {
+    "file": "079_arithmetic_error.pdf",
+    "scenario": "arithmetic_error",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1009",
+    "expected_exceptions": [
+      "ARITHMETIC_ERROR"
+    ]
+  },
+  {
+    "file": "080_duplicate_invoice.pdf",
+    "scenario": "duplicate_invoice",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1001",
+    "expected_exceptions": [
+      "DUPLICATE_INVOICE",
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "081_duplicate_invoice.pdf",
+    "scenario": "duplicate_invoice",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1008",
+    "expected_exceptions": [
+      "DUPLICATE_INVOICE",
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "082_duplicate_invoice.pdf",
+    "scenario": "duplicate_invoice",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1015",
+    "expected_exceptions": [
+      "DUPLICATE_INVOICE",
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "083_duplicate_invoice.pdf",
+    "scenario": "duplicate_invoice",
+    "layout": "C",
+    "has_qr": false,
+    "vendor_code": "V-1022",
+    "expected_exceptions": [
+      "DUPLICATE_INVOICE",
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "084_duplicate_invoice.pdf",
+    "scenario": "duplicate_invoice",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1004",
+    "expected_exceptions": [
+      "DUPLICATE_INVOICE",
+      "QTY_OVER_BILLED"
+    ]
+  },
+  {
+    "file": "085_bank_detail_change.pdf",
+    "scenario": "bank_detail_change",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1025",
+    "expected_exceptions": [
+      "BANK_DETAIL_CHANGE"
+    ]
+  },
+  {
+    "file": "086_bank_detail_change.pdf",
+    "scenario": "bank_detail_change",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1011",
+    "expected_exceptions": [
+      "BANK_DETAIL_CHANGE"
+    ]
+  },
+  {
+    "file": "087_bank_detail_change.pdf",
+    "scenario": "bank_detail_change",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1022",
+    "expected_exceptions": [
+      "BANK_DETAIL_CHANGE"
+    ]
+  },
+  {
+    "file": "088_bank_detail_change.pdf",
+    "scenario": "bank_detail_change",
+    "layout": "A",
+    "has_qr": false,
+    "vendor_code": "V-1008",
+    "expected_exceptions": [
+      "BANK_DETAIL_CHANGE"
+    ]
+  },
+  {
+    "file": "089_vendor_gstin_mismatch.pdf",
+    "scenario": "vendor_gstin_mismatch",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1019",
+    "expected_exceptions": [
+      "VENDOR_MISMATCH"
+    ]
+  },
+  {
+    "file": "090_vendor_gstin_mismatch.pdf",
+    "scenario": "vendor_gstin_mismatch",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1005",
+    "expected_exceptions": [
+      "VENDOR_MISMATCH"
+    ]
+  },
+  {
+    "file": "091_vendor_gstin_mismatch.pdf",
+    "scenario": "vendor_gstin_mismatch",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1016",
+    "expected_exceptions": [
+      "VENDOR_MISMATCH"
+    ]
+  },
+  {
+    "file": "092_missing_po.pdf",
+    "scenario": "missing_po",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1002",
+    "expected_exceptions": [
+      "MISSING_PO"
+    ]
+  },
+  {
+    "file": "093_missing_po.pdf",
+    "scenario": "missing_po",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1013",
+    "expected_exceptions": [
+      "MISSING_PO"
+    ]
+  },
+  {
+    "file": "094_missing_po.pdf",
+    "scenario": "missing_po",
+    "layout": "B",
+    "has_qr": false,
+    "vendor_code": "V-1024",
+    "expected_exceptions": [
+      "MISSING_PO"
+    ]
+  },
+  {
+    "file": "095_missing_po_reference.pdf",
+    "scenario": "missing_po_reference",
+    "layout": "C",
+    "has_qr": true,
+    "vendor_code": "V-1022",
+    "expected_exceptions": []
+  },
+  {
+    "file": "096_missing_po_reference.pdf",
+    "scenario": "missing_po_reference",
+    "layout": "D",
+    "has_qr": true,
+    "vendor_code": "V-1003",
+    "expected_exceptions": []
+  },
+  {
+    "file": "097_missing_po_reference.pdf",
+    "scenario": "missing_po_reference",
+    "layout": "A",
+    "has_qr": true,
+    "vendor_code": "V-1006",
+    "expected_exceptions": []
+  },
+  {
+    "file": "098_missing_po_reference.pdf",
+    "scenario": "missing_po_reference",
+    "layout": "B",
+    "has_qr": true,
+    "vendor_code": "V-1013",
+    "expected_exceptions": []
+  },
+  {
+    "file": "099_amount_above_cap.pdf",
+    "scenario": "amount_above_cap",
+    "layout": "C",
+    "has_qr": false,
+    "vendor_code": "V-1003",
+    "expected_exceptions": [
+      "AMOUNT_ABOVE_CAP"
+    ]
+  },
+  {
+    "file": "100_amount_above_cap.pdf",
+    "scenario": "amount_above_cap",
+    "layout": "D",
+    "has_qr": false,
+    "vendor_code": "V-1003",
+    "expected_exceptions": [
+      "AMOUNT_ABOVE_CAP"
+    ]
+  }
+]

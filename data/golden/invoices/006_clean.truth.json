@@ -1,0 +1,95 @@
+{
+  "invoice_file": "006_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000006",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00301",
+    "invoice_date": "2026-11-14",
+    "supplier_gstin": "27GVICW1169T1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1018",
+    "irn": null,
+    "bank_account_number": "820935163201543",
+    "bank_ifsc": "BARB0179451",
+    "subtotal_taxable": "25100.30",
+    "cgst_total": "2259.03",
+    "sgst_total": "2259.03",
+    "igst_total": "0.00",
+    "round_off": "-0.36",
+    "grand_total": "29618.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Socket Head Cap Screw M5x16",
+        "hsn_code": "73181500",
+        "qty": "1890",
+        "uom": "NOS",
+        "unit_price": "3.43",
+        "taxable_value": "6482.70",
+        "gst_rate": "18",
+        "cgst_amount": "583.44",
+        "sgst_amount": "583.44",
+        "igst_amount": "0.00",
+        "line_total": "7649.58"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Hex Nut M8 Grade 8",
+        "hsn_code": "73181600",
+        "qty": "790",
+        "uom": "NOS",
+        "unit_price": "1.76",
+        "taxable_value": "1390.40",
+        "gst_rate": "18",
+        "cgst_amount": "125.14",
+        "sgst_amount": "125.14",
+        "igst_amount": "0.00",
+        "line_total": "1640.68"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Wheel Stud M12x60",
+        "hsn_code": "73181900",
+        "qty": "740",
+        "uom": "NOS",
+        "unit_price": "23.28",
+        "taxable_value": "17227.20",
+        "gst_rate": "18",
+        "cgst_amount": "1550.45",
+        "sgst_amount": "1550.45",
+        "igst_amount": "0.00",
+        "line_total": "20328.10"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

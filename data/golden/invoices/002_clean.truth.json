@@ -1,0 +1,80 @@
+{
+  "invoice_file": "002_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000012",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00301",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "33AXXCI8201Y1Z3",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1014",
+    "irn": "946dc59c0996daeee6f529a279764017f2ed6cfc7403d75e173e4eaede5fe878",
+    "bank_account_number": "119817737461359",
+    "bank_ifsc": "ICIC0532342",
+    "subtotal_taxable": "596327.43",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "107338.94",
+    "round_off": "-0.37",
+    "grand_total": "703666.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Main Wiring Harness LHD",
+        "hsn_code": "85443000",
+        "qty": "211",
+        "uom": "NOS",
+        "unit_price": "2821.50",
+        "taxable_value": "595336.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "107160.57",
+        "line_total": "702497.07"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "PVC Insulated Cable 2.5 sq mm",
+        "hsn_code": "85444999",
+        "qty": "51",
+        "uom": "MTR",
+        "unit_price": "19.43",
+        "taxable_value": "990.93",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "178.37",
+        "line_total": "1169.30"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "invoice_file": "092_missing_po.pdf",
+  "scenario": "missing_po",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000002",
+  "expected_extracted": {
+    "invoice_number": "PB/26-27/0305",
+    "invoice_date": "2026-11-14",
+    "supplier_gstin": "27ARGCW8928N1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-9091",
+    "irn": "48ed7515f29bd07633b7e681634ff5511b96d8ae131550f327ead6a73a737d6c",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "292100.00",
+    "cgst_total": "26289.00",
+    "sgst_total": "26289.00",
+    "igst_total": "0.00",
+    "round_off": "0.00",
+    "grand_total": "344678.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "655",
+        "uom": "NOS",
+        "unit_price": "260.00",
+        "taxable_value": "170300.00",
+        "gst_rate": "18",
+        "cgst_amount": "15327.00",
+        "sgst_amount": "15327.00",
+        "igst_amount": "0.00",
+        "line_total": "200954.00"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "58",
+        "uom": "NOS",
+        "unit_price": "2100.00",
+        "taxable_value": "121800.00",
+        "gst_rate": "18",
+        "cgst_amount": "10962.00",
+        "sgst_amount": "10962.00",
+        "igst_amount": "0.00",
+        "line_total": "143724.00"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "MISSING_PO"
+  ],
+  "expected_exception_severities": {
+    "MISSING_PO": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

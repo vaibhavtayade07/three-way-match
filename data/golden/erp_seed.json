@@ -1,0 +1,7049 @@
+{
+  "buyer": {
+    "name": "Sahyadri Auto Components Pvt Ltd",
+    "gstin": "27UDACX4506H1ZO",
+    "state_code": "27"
+  },
+  "vendors": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "code": "V-1001",
+      "legal_name": "Kulkarni Bearings Industries",
+      "gstin": "27EXDCV8935C1ZR",
+      "state_code": "27",
+      "pan": "EXDCV8935C",
+      "bank_account_number": "33558126054643",
+      "bank_ifsc": "KKBK0442417",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "code": "V-1002",
+      "legal_name": "Patil Brake Systems Components LLP",
+      "gstin": "27ARGCW8928N1ZF",
+      "state_code": "27",
+      "pan": "ARGCW8928N",
+      "bank_account_number": "313227315904940",
+      "bank_ifsc": "ICIC0471029",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "code": "V-1003",
+      "legal_name": "Deshmukh Castings Engineering Works",
+      "gstin": "27IEGCY5514D1ZX",
+      "state_code": "27",
+      "pan": "IEGCY5514D",
+      "bank_account_number": "404184017816471",
+      "bank_ifsc": "HDFC0398382",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "code": "V-1004",
+      "legal_name": "Iyer Industrial Supplies Enterprises",
+      "gstin": "27RDMCC9044J1ZK",
+      "state_code": "27",
+      "pan": "RDMCC9044J",
+      "bank_account_number": "970208260447023",
+      "bank_ifsc": "BARB0648564",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "code": "V-1005",
+      "legal_name": "Reddy Auto Electricals Pvt Ltd",
+      "gstin": "27VHYCJ1307H1ZC",
+      "state_code": "27",
+      "pan": "VHYCJ1307H",
+      "bank_account_number": "510502416755513",
+      "bank_ifsc": "HDFC0398591",
+      "payment_terms_days": 60,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "code": "V-1006",
+      "legal_name": "Shah Fasteners Engineering Works",
+      "gstin": "27GVICW1169T1Z0",
+      "state_code": "27",
+      "pan": "GVICW1169T",
+      "bank_account_number": "820935163201543",
+      "bank_ifsc": "BARB0179451",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "code": "V-1007",
+      "legal_name": "Mehta Seals and Gaskets Engineering Works",
+      "gstin": "29UWRCH5313Y1ZI",
+      "state_code": "29",
+      "pan": "UWRCH5313Y",
+      "bank_account_number": "36151384443819",
+      "bank_ifsc": "HDFC0240174",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "code": "V-1008",
+      "legal_name": "Gupta Bearings Industries",
+      "gstin": "29SWKCG8179M1ZU",
+      "state_code": "29",
+      "pan": "SWKCG8179M",
+      "bank_account_number": "298235962793859",
+      "bank_ifsc": "BARB0481141",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "code": "V-1009",
+      "legal_name": "Agarwal Brake Systems Components LLP",
+      "gstin": "29IXSCN9560M1ZS",
+      "state_code": "29",
+      "pan": "IXSCN9560M",
+      "bank_account_number": "573685080889732",
+      "bank_ifsc": "SBIN0229974",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "code": "V-1010",
+      "legal_name": "Nair Castings Pvt Ltd",
+      "gstin": "29EUFCZ6916T1ZV",
+      "state_code": "29",
+      "pan": "EUFCZ6916T",
+      "bank_account_number": "670919890415906",
+      "bank_ifsc": "HDFC0403457",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "code": "V-1011",
+      "legal_name": "Bose Industrial Supplies Pvt Ltd",
+      "gstin": "33VXDCV8797Y1ZW",
+      "state_code": "33",
+      "pan": "VXDCV8797Y",
+      "bank_account_number": "383012166563475",
+      "bank_ifsc": "SBIN0805934",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "code": "V-1012",
+      "legal_name": "Chatterjee Auto Electricals Enterprises",
+      "gstin": "33AXXCI8201Y1Z3",
+      "state_code": "33",
+      "pan": "AXXCI8201Y",
+      "bank_account_number": "119817737461359",
+      "bank_ifsc": "ICIC0532342",
+      "payment_terms_days": 60,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "code": "V-1013",
+      "legal_name": "Singh Fasteners Components LLP",
+      "gstin": "33TGECL2646R1Z8",
+      "state_code": "33",
+      "pan": "TGECL2646R",
+      "bank_account_number": "674358522633937",
+      "bank_ifsc": "KKBK0963110",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "code": "V-1014",
+      "legal_name": "Joshi Seals and Gaskets Engineering Works",
+      "gstin": "33ZJHCB3946S1ZV",
+      "state_code": "33",
+      "pan": "ZJHCB3946S",
+      "bank_account_number": "547187682062287",
+      "bank_ifsc": "HDFC0089814",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "code": "V-1015",
+      "legal_name": "Rao Bearings Enterprises",
+      "gstin": "24RFICQ9938N1ZT",
+      "state_code": "24",
+      "pan": "RFICQ9938N",
+      "bank_account_number": "850364301259515",
+      "bank_ifsc": "ICIC0974036",
+      "payment_terms_days": 60,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "code": "V-1016",
+      "legal_name": "Menon Brake Systems Enterprises",
+      "gstin": "24VULCO8479O1ZP",
+      "state_code": "24",
+      "pan": "VULCO8479O",
+      "bank_account_number": "72097696163791",
+      "bank_ifsc": "HDFC0259947",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "code": "V-1017",
+      "legal_name": "Jain Castings Industries",
+      "gstin": "24SHACC0964H1Z3",
+      "state_code": "24",
+      "pan": "SHACC0964H",
+      "bank_account_number": "967872425136635",
+      "bank_ifsc": "HDFC0949401",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "code": "V-1018",
+      "legal_name": "Bhatia Industrial Supplies Engineering Works",
+      "gstin": "06VPGCR2167X1Z0",
+      "state_code": "06",
+      "pan": "VPGCR2167X",
+      "bank_account_number": "273601446861817",
+      "bank_ifsc": "KKBK0604201",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "code": "V-1019",
+      "legal_name": "Malhotra Auto Electricals Pvt Ltd",
+      "gstin": "06VNLCN6735O1ZF",
+      "state_code": "06",
+      "pan": "VNLCN6735O",
+      "bank_account_number": "735736494916195",
+      "bank_ifsc": "BARB0056802",
+      "payment_terms_days": 60,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "code": "V-1020",
+      "legal_name": "Pillai Fasteners Engineering Works",
+      "gstin": "06ZDHCG3116R1ZG",
+      "state_code": "06",
+      "pan": "ZDHCG3116R",
+      "bank_account_number": "206599738905441",
+      "bank_ifsc": "UTIB0146991",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000021",
+      "code": "V-1021",
+      "legal_name": "Kapoor Seals and Gaskets Pvt Ltd",
+      "gstin": "09OZRCD0828U1ZU",
+      "state_code": "09",
+      "pan": "OZRCD0828U",
+      "bank_account_number": "955557560553264",
+      "bank_ifsc": "KKBK0876638",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "code": "V-1022",
+      "legal_name": "Sinha Bearings Enterprises",
+      "gstin": "09GMBCF6209A1Z8",
+      "state_code": "09",
+      "pan": "GMBCF6209A",
+      "bank_account_number": "882797262417359",
+      "bank_ifsc": "UTIB0278085",
+      "payment_terms_days": 45,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "code": "V-1023",
+      "legal_name": "Naidu Brake Systems Components LLP",
+      "gstin": "07VWPCE3111J1ZU",
+      "state_code": "07",
+      "pan": "VWPCE3111J",
+      "bank_account_number": "828378534972608",
+      "bank_ifsc": "ICIC0061324",
+      "payment_terms_days": 60,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000024",
+      "code": "V-1024",
+      "legal_name": "Thakur Castings Pvt Ltd",
+      "gstin": "07BSPCQ8701F1Z5",
+      "state_code": "07",
+      "pan": "BSPCQ8701F",
+      "bank_account_number": "958535375393619",
+      "bank_ifsc": "HDFC0532496",
+      "payment_terms_days": 30,
+      "is_active": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000025",
+      "code": "V-1025",
+      "legal_name": "Saxena Industrial Supplies Industries",
+      "gstin": "19MDSCH9485T1ZE",
+      "state_code": "19",
+      "pan": "MDSCH9485T",
+      "bank_account_number": "472014373044564",
+      "bank_ifsc": "HDFC0649468",
+      "payment_terms_days": 60,
+      "is_active": true
+    }
+  ],
+  "purchase_orders": [
+    {
+      "po_number": "PO-2026-1001",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-07-21",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "1110",
+          "unit_price": "393.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1002",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-07-05",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "845",
+          "unit_price": "535.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1003",
+      "vendor_id": "00000000-0000-4000-8000-000000000015",
+      "po_date": "2026-07-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1040",
+          "unit_price": "142.10",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "500",
+          "unit_price": "166.65",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1004",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-08-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BSH-2530",
+          "description": "Bronze Bush 25x30x20",
+          "hsn_code": "84833000",
+          "uom": "NOS",
+          "qty_ordered": "860",
+          "unit_price": "88.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1005",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "po_date": "2026-08-05",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "110",
+          "unit_price": "49.44",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1006",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-08-10",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "740",
+          "unit_price": "67.68",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "330",
+          "unit_price": "33.28",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1007",
+      "vendor_id": "00000000-0000-4000-8000-000000000018",
+      "po_date": "2026-07-17",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "1510",
+          "unit_price": "33.60",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1008",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-08-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "200",
+          "unit_price": "48.96",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1009",
+      "vendor_id": "00000000-0000-4000-8000-000000000007",
+      "po_date": "2026-07-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-EX02",
+          "description": "Exhaust Manifold Gasket",
+          "hsn_code": "84841090",
+          "uom": "NOS",
+          "qty_ordered": "1800",
+          "unit_price": "199.50",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "1000",
+          "unit_price": "148.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1010",
+      "vendor_id": "00000000-0000-4000-8000-000000000014",
+      "po_date": "2026-07-11",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "OSL-4562",
+          "description": "Oil Seal 45x62x8",
+          "hsn_code": "84842000",
+          "uom": "NOS",
+          "qty_ordered": "160",
+          "unit_price": "36.48",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1011",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "po_date": "2026-07-07",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-CH01",
+          "description": "Cylinder Head Gasket 4 Cyl",
+          "hsn_code": "84841010",
+          "uom": "NOS",
+          "qty_ordered": "660",
+          "unit_price": "756.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "OSL-4562",
+          "description": "Oil Seal 45x62x8",
+          "hsn_code": "84842000",
+          "uom": "NOS",
+          "qty_ordered": "1270",
+          "unit_price": "37.62",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1012",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-07-18",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "closed",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "248",
+          "unit_price": "1924.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1013",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-08-08",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "405",
+          "unit_price": "410.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "245",
+          "unit_price": "152.25",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "225",
+          "unit_price": "520.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1014",
+      "vendor_id": "00000000-0000-4000-8000-000000000012",
+      "po_date": "2026-08-01",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-MN01",
+          "description": "Main Wiring Harness LHD",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "211",
+          "unit_price": "2821.50",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "51",
+          "unit_price": "19.43",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1015",
+      "vendor_id": "00000000-0000-4000-8000-000000000023",
+      "po_date": "2026-09-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "305",
+          "unit_price": "1377.50",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1016",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-08-15",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "20",
+          "unit_price": "601.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "422",
+          "unit_price": "297.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "178",
+          "unit_price": "1392.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1017",
+      "vendor_id": "00000000-0000-4000-8000-000000000020",
+      "po_date": "2026-09-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "SCR-0516",
+          "description": "Socket Head Cap Screw M5x16",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "890",
+          "unit_price": "3.23",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BLT-0840",
+          "description": "Hex Bolt M8x40 Zinc Plated",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1580",
+          "unit_price": "6.11",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BLT-1050",
+          "description": "Hex Bolt M10x50 HT 8.8",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "890",
+          "unit_price": "11.54",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1018",
+      "vendor_id": "00000000-0000-4000-8000-000000000006",
+      "po_date": "2026-09-05",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "SCR-0516",
+          "description": "Socket Head Cap Screw M5x16",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1890",
+          "unit_price": "3.43",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "790",
+          "unit_price": "1.76",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "STD-1260",
+          "description": "Wheel Stud M12x60",
+          "hsn_code": "73181900",
+          "uom": "NOS",
+          "qty_ordered": "740",
+          "unit_price": "23.28",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1019",
+      "vendor_id": "00000000-0000-4000-8000-000000000017",
+      "po_date": "2026-09-14",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "2205.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1020",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-08-15",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "231",
+          "unit_price": "2037.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "96",
+          "unit_price": "402.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1021",
+      "vendor_id": "00000000-0000-4000-8000-000000000014",
+      "po_date": "2026-09-10",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-EX02",
+          "description": "Exhaust Manifold Gasket",
+          "hsn_code": "84841090",
+          "uom": "NOS",
+          "qty_ordered": "780",
+          "unit_price": "214.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1022",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-08-27",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "210",
+          "unit_price": "50.40",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 2,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1110",
+          "unit_price": "74.88",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1023",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-08-25",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "270",
+          "unit_price": "31.04",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 2,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "450",
+          "unit_price": "218.40",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "110",
+          "unit_price": "46.56",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1024",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-08-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "850",
+          "unit_price": "143.55",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1025",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-08-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1260",
+          "unit_price": "137.75",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1026",
+      "vendor_id": "00000000-0000-4000-8000-000000000019",
+      "po_date": "2026-08-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "770",
+          "unit_price": "620.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "135",
+          "unit_price": "4.45",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1027",
+      "vendor_id": "00000000-0000-4000-8000-000000000005",
+      "po_date": "2026-08-22",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-MN01",
+          "description": "Main Wiring Harness LHD",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "108",
+          "unit_price": "2907.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "185",
+          "unit_price": "19.61",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "135",
+          "unit_price": "3.99",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1028",
+      "vendor_id": "00000000-0000-4000-8000-000000000016",
+      "po_date": "2026-08-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "288",
+          "unit_price": "1435.50",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "450",
+          "unit_price": "328.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "38",
+          "unit_price": "672.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1029",
+      "vendor_id": "00000000-0000-4000-8000-000000000002",
+      "po_date": "2026-08-14",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "1363.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "85",
+          "unit_price": "546.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1030",
+      "vendor_id": "00000000-0000-4000-8000-000000000013",
+      "po_date": "2026-09-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STD-1260",
+          "description": "Wheel Stud M12x60",
+          "hsn_code": "73181900",
+          "uom": "NOS",
+          "qty_ordered": "1210",
+          "unit_price": "22.56",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BLT-0840",
+          "description": "Hex Bolt M8x40 Zinc Plated",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1270",
+          "unit_price": "6.18",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1031",
+      "vendor_id": "00000000-0000-4000-8000-000000000024",
+      "po_date": "2026-08-27",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "265",
+          "unit_price": "402.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "840",
+          "unit_price": "262.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1032",
+      "vendor_id": "00000000-0000-4000-8000-000000000010",
+      "po_date": "2026-08-29",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "142",
+          "unit_price": "1961.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "120",
+          "unit_price": "270.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1033",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "po_date": "2026-08-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-CH01",
+          "description": "Cylinder Head Gasket 4 Cyl",
+          "hsn_code": "84841010",
+          "uom": "NOS",
+          "qty_ordered": "310",
+          "unit_price": "826.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "510",
+          "unit_price": "137.20",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "GSK-EX02",
+          "description": "Exhaust Manifold Gasket",
+          "hsn_code": "84841090",
+          "uom": "NOS",
+          "qty_ordered": "1250",
+          "unit_price": "214.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1034",
+      "vendor_id": "00000000-0000-4000-8000-000000000007",
+      "po_date": "2026-08-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "700",
+          "unit_price": "140.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "300",
+          "unit_price": "4.46",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1035",
+      "vendor_id": "00000000-0000-4000-8000-000000000018",
+      "po_date": "2026-09-20",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "280",
+          "unit_price": "48.48",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1036",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "po_date": "2026-08-31",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "60",
+          "unit_price": "205.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1037",
+      "vendor_id": "00000000-0000-4000-8000-000000000015",
+      "po_date": "2026-08-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "790",
+          "unit_price": "389.50",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1038",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-08-17",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1870",
+          "unit_price": "166.65",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "610",
+          "unit_price": "389.50",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1039",
+      "vendor_id": "00000000-0000-4000-8000-000000000012",
+      "po_date": "2026-08-29",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "260",
+          "unit_price": "18.87",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "1480",
+          "unit_price": "4.12",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "RLY-1240",
+          "description": "Automotive Relay 12V 40A",
+          "hsn_code": "85364900",
+          "uom": "NOS",
+          "qty_ordered": "860",
+          "unit_price": "91.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1040",
+      "vendor_id": "00000000-0000-4000-8000-000000000023",
+      "po_date": "2026-08-20",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "150",
+          "unit_price": "646.40",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "1280",
+          "unit_price": "300.70",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "120",
+          "unit_price": "535.60",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1041",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-08-26",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "90",
+          "unit_price": "646.40",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "50",
+          "unit_price": "509.60",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1042",
+      "vendor_id": "00000000-0000-4000-8000-000000000020",
+      "po_date": "2026-09-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "1570",
+          "unit_price": "1.89",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1043",
+      "vendor_id": "00000000-0000-4000-8000-000000000006",
+      "po_date": "2026-08-24",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WSH-0800",
+          "description": "Plain Washer M8",
+          "hsn_code": "73182200",
+          "uom": "NOS",
+          "qty_ordered": "1590",
+          "unit_price": "0.88",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1044",
+      "vendor_id": "00000000-0000-4000-8000-000000000017",
+      "po_date": "2026-09-08",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "398",
+          "unit_price": "262.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "132",
+          "unit_price": "1887.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "428",
+          "unit_price": "399.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1045",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-08-27",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "56",
+          "unit_price": "357.20",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "188",
+          "unit_price": "1776.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1046",
+      "vendor_id": "00000000-0000-4000-8000-000000000014",
+      "po_date": "2026-08-30",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "400",
+          "unit_price": "145.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "850",
+          "unit_price": "4.46",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1047",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-08-20",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1070",
+          "unit_price": "69.84",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "730",
+          "unit_price": "32.32",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 3,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "130",
+          "unit_price": "46.08",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1048",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-08-25",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "200",
+          "unit_price": "74.88",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1049",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-08-14",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BSH-2530",
+          "description": "Bronze Bush 25x30x20",
+          "hsn_code": "84833000",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "88.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1050",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-08-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "546.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "400",
+          "unit_price": "147.90",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BSH-2530",
+          "description": "Bronze Bush 25x30x20",
+          "hsn_code": "84833000",
+          "uom": "NOS",
+          "qty_ordered": "415",
+          "unit_price": "79.90",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1051",
+      "vendor_id": "00000000-0000-4000-8000-000000000019",
+      "po_date": "2026-08-07",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "659.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1052",
+      "vendor_id": "00000000-0000-4000-8000-000000000005",
+      "po_date": "2026-08-12",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "200",
+          "unit_price": "17.58",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "780",
+          "unit_price": "614.40",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "1070",
+          "unit_price": "4.41",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1053",
+      "vendor_id": "00000000-0000-4000-8000-000000000016",
+      "po_date": "2026-08-12",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "180",
+          "unit_price": "306.90",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "265",
+          "unit_price": "1421.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1054",
+      "vendor_id": "00000000-0000-4000-8000-000000000002",
+      "po_date": "2026-08-05",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "110",
+          "unit_price": "608.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "915",
+          "unit_price": "328.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "35",
+          "unit_price": "546.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1055",
+      "vendor_id": "00000000-0000-4000-8000-000000000013",
+      "po_date": "2026-08-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "SCR-0516",
+          "description": "Socket Head Cap Screw M5x16",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "200",
+          "unit_price": "3.43",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "WSH-0800",
+          "description": "Plain Washer M8",
+          "hsn_code": "73182200",
+          "uom": "NOS",
+          "qty_ordered": "1160",
+          "unit_price": "0.95",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "STD-1260",
+          "description": "Wheel Stud M12x60",
+          "hsn_code": "73181900",
+          "uom": "NOS",
+          "qty_ordered": "1230",
+          "unit_price": "24.24",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1056",
+      "vendor_id": "00000000-0000-4000-8000-000000000024",
+      "po_date": "2026-08-21",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "215",
+          "unit_price": "395.20",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "235",
+          "unit_price": "1831.50",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "32",
+          "unit_price": "275.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1057",
+      "vendor_id": "00000000-0000-4000-8000-000000000010",
+      "po_date": "2026-09-11",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "60",
+          "unit_price": "260.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "209",
+          "unit_price": "1924.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1058",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "po_date": "2026-08-08",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-CH01",
+          "description": "Cylinder Head Gasket 4 Cyl",
+          "hsn_code": "84841010",
+          "uom": "NOS",
+          "qty_ordered": "498",
+          "unit_price": "811.20",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "498",
+          "unit_price": "4.32",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "OSL-4562",
+          "description": "Oil Seal 45x62x8",
+          "hsn_code": "84842000",
+          "uom": "NOS",
+          "qty_ordered": "100",
+          "unit_price": "35.72",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1059",
+      "vendor_id": "00000000-0000-4000-8000-000000000007",
+      "po_date": "2026-08-24",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "720",
+          "unit_price": "134.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1060",
+      "vendor_id": "00000000-0000-4000-8000-000000000018",
+      "po_date": "2026-09-15",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1830",
+          "unit_price": "70.56",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "210",
+          "unit_price": "201.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1061",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "po_date": "2026-08-12",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "240",
+          "unit_price": "68.90",
+          "gst_rate": "5"
+        },
+        {
+          "line_no": 2,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "350",
+          "unit_price": "214.20",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1010",
+          "unit_price": "76.32",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1062",
+      "vendor_id": "00000000-0000-4000-8000-000000000015",
+      "po_date": "2026-09-06",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "290",
+          "unit_price": "397.70",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1063",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-08-01",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BSH-2530",
+          "description": "Bronze Bush 25x30x20",
+          "hsn_code": "84833000",
+          "uom": "NOS",
+          "qty_ordered": "610",
+          "unit_price": "80.75",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "160",
+          "unit_price": "504.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1064",
+      "vendor_id": "00000000-0000-4000-8000-000000000012",
+      "po_date": "2026-08-10",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "770",
+          "unit_price": "4.45",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "WHN-MN01",
+          "description": "Main Wiring Harness LHD",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "175",
+          "unit_price": "3021.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "RLY-1240",
+          "description": "Automotive Relay 12V 40A",
+          "hsn_code": "85364900",
+          "uom": "NOS",
+          "qty_ordered": "415",
+          "unit_price": "96.90",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1065",
+      "vendor_id": "00000000-0000-4000-8000-000000000023",
+      "po_date": "2026-09-07",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "232",
+          "unit_price": "1377.50",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1066",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-08-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "55",
+          "unit_price": "494.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "165",
+          "unit_price": "1435.50",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "168",
+          "unit_price": "325.50",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1067",
+      "vendor_id": "00000000-0000-4000-8000-000000000020",
+      "po_date": "2026-09-16",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BLT-1050",
+          "description": "Hex Bolt M10x50 HT 8.8",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1010",
+          "unit_price": "11.87",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "580",
+          "unit_price": "1.73",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "WSH-0800",
+          "description": "Plain Washer M8",
+          "hsn_code": "73182200",
+          "uom": "NOS",
+          "qty_ordered": "1130",
+          "unit_price": "0.85",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1068",
+      "vendor_id": "00000000-0000-4000-8000-000000000006",
+      "po_date": "2026-08-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "340",
+          "unit_price": "1.91",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "WSH-0800",
+          "description": "Plain Washer M8",
+          "hsn_code": "73182200",
+          "uom": "NOS",
+          "qty_ordered": "210",
+          "unit_price": "0.85",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BLT-0840",
+          "description": "Hex Bolt M8x40 Zinc Plated",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "450",
+          "unit_price": "6.76",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1069",
+      "vendor_id": "00000000-0000-4000-8000-000000000017",
+      "po_date": "2026-09-16",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "560",
+          "unit_price": "260.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "630",
+          "unit_price": "372.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1070",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-08-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "110",
+          "unit_price": "1924.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "79",
+          "unit_price": "2079.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "64",
+          "unit_price": "357.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1071",
+      "vendor_id": "00000000-0000-4000-8000-000000000014",
+      "po_date": "2026-09-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "1530",
+          "unit_price": "4.55",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1072",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-08-27",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "370",
+          "unit_price": "67.68",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1073",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-08-23",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "110",
+          "unit_price": "46.56",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 2,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1680",
+          "unit_price": "73.44",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "1310",
+          "unit_price": "66.30",
+          "gst_rate": "5"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1074",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-09-09",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "270",
+          "unit_price": "401.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "370",
+          "unit_price": "546.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "205",
+          "unit_price": "136.30",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1075",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-08-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "315",
+          "unit_price": "546.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "995",
+          "unit_price": "152.25",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "490",
+          "unit_price": "160.05",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1076",
+      "vendor_id": "00000000-0000-4000-8000-000000000019",
+      "po_date": "2026-08-26",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "1380",
+          "unit_price": "18.87",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "330",
+          "unit_price": "640.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "RLY-1240",
+          "description": "Automotive Relay 12V 40A",
+          "hsn_code": "85364900",
+          "uom": "NOS",
+          "qty_ordered": "1030",
+          "unit_price": "96.90",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1077",
+      "vendor_id": "00000000-0000-4000-8000-000000000005",
+      "po_date": "2026-08-11",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "partially_received",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "770",
+          "unit_price": "659.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1078",
+      "vendor_id": "00000000-0000-4000-8000-000000000016",
+      "po_date": "2026-09-10",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "70",
+          "unit_price": "627.20",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1079",
+      "vendor_id": "00000000-0000-4000-8000-000000000002",
+      "po_date": "2026-08-07",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "192",
+          "unit_price": "1435.50",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "26",
+          "unit_price": "509.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "230",
+          "unit_price": "310.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1080",
+      "vendor_id": "00000000-0000-4000-8000-000000000013",
+      "po_date": "2026-08-30",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "540",
+          "unit_price": "1.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1081",
+      "vendor_id": "00000000-0000-4000-8000-000000000024",
+      "po_date": "2026-08-15",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "172",
+          "unit_price": "2079.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "138",
+          "unit_price": "270.40",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "68",
+          "unit_price": "383.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1082",
+      "vendor_id": "00000000-0000-4000-8000-000000000010",
+      "po_date": "2026-09-13",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "58",
+          "unit_price": "270.40",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "88",
+          "unit_price": "2121.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "124",
+          "unit_price": "1868.50",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1083",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-08-31",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "880",
+          "unit_price": "306.90",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1084",
+      "vendor_id": "00000000-0000-4000-8000-000000000010",
+      "po_date": "2026-09-20",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "300",
+          "unit_price": "402.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "470",
+          "unit_price": "244.40",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1085",
+      "vendor_id": "00000000-0000-4000-8000-000000000007",
+      "po_date": "2026-08-17",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "OSL-4562",
+          "description": "Oil Seal 45x62x8",
+          "hsn_code": "84842000",
+          "uom": "NOS",
+          "qty_ordered": "1880",
+          "unit_price": "38.38",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "580",
+          "unit_price": "4.64",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "570",
+          "unit_price": "142.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1086",
+      "vendor_id": "00000000-0000-4000-8000-000000000002",
+      "po_date": "2026-08-13",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "24",
+          "unit_price": "546.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "190",
+          "unit_price": "1450.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "31",
+          "unit_price": "608.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1087",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-08-28",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "860",
+          "unit_price": "402.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1088",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-08-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "650",
+          "unit_price": "136.30",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "470",
+          "unit_price": "397.70",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "995",
+          "unit_price": "168.30",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1089",
+      "vendor_id": "00000000-0000-4000-8000-000000000012",
+      "po_date": "2026-08-29",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-TL02",
+          "description": "Tail Lamp Wiring Harness",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "222",
+          "unit_price": "672.00",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "475",
+          "unit_price": "4.28",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "WHN-MN01",
+          "description": "Main Wiring Harness LHD",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "110",
+          "unit_price": "2850.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1090",
+      "vendor_id": "00000000-0000-4000-8000-000000000023",
+      "po_date": "2026-09-17",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "110",
+          "unit_price": "646.40",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "1110",
+          "unit_price": "303.80",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1091",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-08-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BHS-0450",
+          "description": "Brake Hose Assembly 450mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "140",
+          "unit_price": "328.60",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BPD-F110",
+          "description": "Front Brake Pad Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "50",
+          "unit_price": "672.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "372",
+          "unit_price": "1392.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1092",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-08-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "790",
+          "unit_price": "30.72",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 2,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "150",
+          "unit_price": "205.80",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1093",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-08-26",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "1080",
+          "unit_price": "61.75",
+          "gst_rate": "5"
+        },
+        {
+          "line_no": 2,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "970",
+          "unit_price": "69.84",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CRT-5PLY",
+          "description": "Five Ply Corrugated Carton",
+          "hsn_code": "48191010",
+          "uom": "NOS",
+          "qty_ordered": "1870",
+          "unit_price": "32.96",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1094",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-09-12",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1750",
+          "unit_price": "136.30",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1095",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-08-18",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1640",
+          "unit_price": "139.20",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1096",
+      "vendor_id": "00000000-0000-4000-8000-000000000019",
+      "po_date": "2026-09-01",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "WHN-MN01",
+          "description": "Main Wiring Harness LHD",
+          "hsn_code": "85443000",
+          "uom": "NOS",
+          "qty_ordered": "118",
+          "unit_price": "2935.50",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "122",
+          "unit_price": "18.69",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "FUS-1015",
+          "description": "Blade Fuse 15A",
+          "hsn_code": "85361010",
+          "uom": "NOS",
+          "qty_ordered": "288",
+          "unit_price": "4.45",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1097",
+      "vendor_id": "00000000-0000-4000-8000-000000000005",
+      "po_date": "2026-09-12",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CBL-2510",
+          "description": "PVC Insulated Cable 2.5 sq mm",
+          "hsn_code": "85444999",
+          "uom": "MTR",
+          "qty_ordered": "920",
+          "unit_price": "18.13",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "RLY-1240",
+          "description": "Automotive Relay 12V 40A",
+          "hsn_code": "85364900",
+          "uom": "NOS",
+          "qty_ordered": "510",
+          "unit_price": "100.70",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1098",
+      "vendor_id": "00000000-0000-4000-8000-000000000016",
+      "po_date": "2026-08-29",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "20",
+          "unit_price": "546.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1099",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-09-10",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "360",
+          "unit_price": "2907.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1100",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-09-14",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-HB01",
+          "description": "Grey Iron Hub Casting",
+          "hsn_code": "73251000",
+          "uom": "NOS",
+          "qty_ordered": "390",
+          "unit_price": "2907.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1101",
+      "vendor_id": "00000000-0000-4000-8000-000000000012",
+      "po_date": "2026-09-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "RLY-1240",
+          "description": "Automotive Relay 12V 40A",
+          "hsn_code": "85364900",
+          "uom": "NOS",
+          "qty_ordered": "1030",
+          "unit_price": "95.95",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1102",
+      "vendor_id": "00000000-0000-4000-8000-000000000002",
+      "po_date": "2026-09-24",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BPD-R210",
+          "description": "Rear Brake Shoe Set",
+          "hsn_code": "87083000",
+          "uom": "SET",
+          "qty_ordered": "190",
+          "unit_price": "546.00",
+          "gst_rate": "28"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "270",
+          "unit_price": "1479.00",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1103",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "po_date": "2026-09-14",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "90",
+          "unit_price": "48.96",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1104",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "po_date": "2026-10-01",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "RBH-1225",
+          "description": "Rubber Radiator Hose 25mm",
+          "hsn_code": "40093100",
+          "uom": "MTR",
+          "qty_ordered": "670",
+          "unit_price": "138.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "GSK-EX02",
+          "description": "Exhaust Manifold Gasket",
+          "hsn_code": "84841090",
+          "uom": "NOS",
+          "qty_ordered": "1000",
+          "unit_price": "205.80",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "ORS-0320",
+          "description": "Nitrile O Ring 32x2",
+          "hsn_code": "40169320",
+          "uom": "NOS",
+          "qty_ordered": "1380",
+          "unit_price": "4.68",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1105",
+      "vendor_id": "00000000-0000-4000-8000-000000000009",
+      "po_date": "2026-09-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BDS-2800",
+          "description": "Brake Disc Rotor 280mm",
+          "hsn_code": "87083000",
+          "uom": "NOS",
+          "qty_ordered": "245",
+          "unit_price": "1464.50",
+          "gst_rate": "28"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1106",
+      "vendor_id": "00000000-0000-4000-8000-000000000017",
+      "po_date": "2026-10-04",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-FW04",
+          "description": "Flywheel Casting Machined",
+          "hsn_code": "73259999",
+          "uom": "NOS",
+          "qty_ordered": "239",
+          "unit_price": "2142.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1107",
+      "vendor_id": "00000000-0000-4000-8000-000000000018",
+      "po_date": "2026-09-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1820",
+          "unit_price": "75.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "270",
+          "unit_price": "45.60",
+          "gst_rate": "12"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1108",
+      "vendor_id": "00000000-0000-4000-8000-000000000015",
+      "po_date": "2026-09-06",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-NU20",
+          "description": "Cylindrical Roller Bearing NU206",
+          "hsn_code": "84825000",
+          "uom": "NOS",
+          "qty_ordered": "550",
+          "unit_price": "509.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1109",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "po_date": "2026-09-11",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "LUB-EP90",
+          "description": "Gear Oil EP90",
+          "hsn_code": "27101980",
+          "uom": "LTR",
+          "qty_ordered": "360",
+          "unit_price": "201.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "620",
+          "unit_price": "66.30",
+          "gst_rate": "5"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1110",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "po_date": "2026-09-19",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BSH-2530",
+          "description": "Bronze Bush 25x30x20",
+          "hsn_code": "84833000",
+          "uom": "NOS",
+          "qty_ordered": "1310",
+          "unit_price": "84.15",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1170",
+          "unit_price": "166.65",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1111",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "po_date": "2026-09-02",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GSK-EX02",
+          "description": "Exhaust Manifold Gasket",
+          "hsn_code": "84841090",
+          "uom": "NOS",
+          "qty_ordered": "150",
+          "unit_price": "222.60",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "GSK-CH01",
+          "description": "Cylinder Head Gasket 4 Cyl",
+          "hsn_code": "84841010",
+          "uom": "NOS",
+          "qty_ordered": "690",
+          "unit_price": "795.60",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1112",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "po_date": "2026-09-27",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "GLV-NT01",
+          "description": "Nitrile Coated Safety Gloves",
+          "hsn_code": "61161000",
+          "uom": "SET",
+          "qty_ordered": "200",
+          "unit_price": "49.92",
+          "gst_rate": "12"
+        },
+        {
+          "line_no": 2,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1880",
+          "unit_price": "73.44",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "1500",
+          "unit_price": "65.65",
+          "gst_rate": "5"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1113",
+      "vendor_id": "00000000-0000-4000-8000-000000000010",
+      "po_date": "2026-10-07",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-AL03",
+          "description": "Aluminium Gearbox Housing",
+          "hsn_code": "76169990",
+          "uom": "NOS",
+          "qty_ordered": "265",
+          "unit_price": "1961.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1114",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "po_date": "2026-10-01",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-3020",
+          "description": "Taper Roller Bearing 30206",
+          "hsn_code": "84822011",
+          "uom": "NOS",
+          "qty_ordered": "470",
+          "unit_price": "405.90",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "BRG-6205",
+          "description": "Ball Bearing 6205 2RS",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "820",
+          "unit_price": "146.45",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1115",
+      "vendor_id": "00000000-0000-4000-8000-000000000020",
+      "po_date": "2026-09-11",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "SCR-0516",
+          "description": "Socket Head Cap Screw M5x16",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "540",
+          "unit_price": "3.57",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "NUT-0800",
+          "description": "Hex Nut M8 Grade 8",
+          "hsn_code": "73181600",
+          "uom": "NOS",
+          "qty_ordered": "1870",
+          "unit_price": "1.87",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 3,
+          "item_code": "BLT-1050",
+          "description": "Hex Bolt M10x50 HT 8.8",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "490",
+          "unit_price": "10.75",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1116",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "po_date": "2026-09-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "STL-CR12",
+          "description": "CRCA Steel Sheet 1.2mm",
+          "hsn_code": "72091710",
+          "uom": "KG",
+          "qty_ordered": "1220",
+          "unit_price": "70.56",
+          "gst_rate": "18"
+        },
+        {
+          "line_no": 2,
+          "item_code": "CTW-0001",
+          "description": "Cotton Waste White",
+          "hsn_code": "52029900",
+          "uom": "KG",
+          "qty_ordered": "1040",
+          "unit_price": "62.40",
+          "gst_rate": "5"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1117",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "po_date": "2026-09-18",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BRG-6304",
+          "description": "Ball Bearing 6304 ZZ",
+          "hsn_code": "84821011",
+          "uom": "NOS",
+          "qty_ordered": "1800",
+          "unit_price": "163.35",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1118",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "po_date": "2026-09-06",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "CST-BR02",
+          "description": "SG Iron Bracket Casting",
+          "hsn_code": "73259910",
+          "uom": "NOS",
+          "qty_ordered": "1960",
+          "unit_price": "260.00",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1119",
+      "vendor_id": "00000000-0000-4000-8000-000000000006",
+      "po_date": "2026-09-17",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BLT-1050",
+          "description": "Hex Bolt M10x50 HT 8.8",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1410",
+          "unit_price": "10.86",
+          "gst_rate": "18"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-1120",
+      "vendor_id": "00000000-0000-4000-8000-000000000013",
+      "po_date": "2026-09-03",
+      "currency": "INR",
+      "buyer_gstin": "27UDACX4506H1ZO",
+      "ship_to_state_code": "27",
+      "status": "open",
+      "lines": [
+        {
+          "line_no": 1,
+          "item_code": "BLT-1050",
+          "description": "Hex Bolt M10x50 HT 8.8",
+          "hsn_code": "73181500",
+          "uom": "NOS",
+          "qty_ordered": "1800",
+          "unit_price": "10.53",
+          "gst_rate": "18"
+        }
+      ]
+    }
+  ],
+  "grns": [
+    {
+      "grn_number": "GRN-2026-5001",
+      "po_number": "PO-2026-1001",
+      "received_date": "2026-08-05",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "1110",
+          "qty_accepted": "1110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5002",
+      "po_number": "PO-2026-1002",
+      "received_date": "2026-07-11",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-NU20",
+          "qty_received": "845",
+          "qty_accepted": "845",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5003",
+      "po_number": "PO-2026-1003",
+      "received_date": "2026-07-22",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "1040",
+          "qty_accepted": "1040",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6304",
+          "qty_received": "500",
+          "qty_accepted": "500",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5004",
+      "po_number": "PO-2026-1004",
+      "received_date": "2026-08-09",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BSH-2530",
+          "qty_received": "860",
+          "qty_accepted": "860",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5005",
+      "po_number": "PO-2026-1005",
+      "received_date": "2026-08-13",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "110",
+          "qty_accepted": "110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5006",
+      "po_number": "PO-2026-1006",
+      "received_date": "2026-08-21",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "740",
+          "qty_accepted": "740",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CRT-5PLY",
+          "qty_received": "330",
+          "qty_accepted": "330",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5007",
+      "po_number": "PO-2026-1007",
+      "received_date": "2026-07-28",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CRT-5PLY",
+          "qty_received": "1510",
+          "qty_accepted": "1510",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5008",
+      "po_number": "PO-2026-1008",
+      "received_date": "2026-08-11",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5009",
+      "po_number": "PO-2026-1009",
+      "received_date": "2026-07-16",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-EX02",
+          "qty_received": "1800",
+          "qty_accepted": "1800",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "RBH-1225",
+          "qty_received": "1000",
+          "qty_accepted": "1000",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5010",
+      "po_number": "PO-2026-1010",
+      "received_date": "2026-07-21",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "OSL-4562",
+          "qty_received": "160",
+          "qty_accepted": "160",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5011",
+      "po_number": "PO-2026-1011",
+      "received_date": "2026-07-16",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-CH01",
+          "qty_received": "660",
+          "qty_accepted": "660",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "OSL-4562",
+          "qty_received": "1270",
+          "qty_accepted": "1270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5012",
+      "po_number": "PO-2026-1012",
+      "received_date": "2026-07-31",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-AL03",
+          "qty_received": "248",
+          "qty_accepted": "248",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5013",
+      "po_number": "PO-2026-1013",
+      "received_date": "2026-08-21",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "405",
+          "qty_accepted": "405",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6205",
+          "qty_received": "245",
+          "qty_accepted": "245",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BRG-NU20",
+          "qty_received": "225",
+          "qty_accepted": "225",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5014",
+      "po_number": "PO-2026-1014",
+      "received_date": "2026-08-12",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-MN01",
+          "qty_received": "211",
+          "qty_accepted": "211",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CBL-2510",
+          "qty_received": "51",
+          "qty_accepted": "51",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5015",
+      "po_number": "PO-2026-1015",
+      "received_date": "2026-10-09",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "305",
+          "qty_accepted": "305",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5016",
+      "po_number": "PO-2026-1016",
+      "received_date": "2026-08-22",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "20",
+          "qty_accepted": "20",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BHS-0450",
+          "qty_received": "422",
+          "qty_accepted": "422",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BDS-2800",
+          "qty_received": "178",
+          "qty_accepted": "178",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5017",
+      "po_number": "PO-2026-1017",
+      "received_date": "2026-10-05",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "SCR-0516",
+          "qty_received": "890",
+          "qty_accepted": "890",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BLT-0840",
+          "qty_received": "1580",
+          "qty_accepted": "1580",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BLT-1050",
+          "qty_received": "890",
+          "qty_accepted": "890",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5018",
+      "po_number": "PO-2026-1018",
+      "received_date": "2026-09-21",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "SCR-0516",
+          "qty_received": "1890",
+          "qty_accepted": "1890",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "NUT-0800",
+          "qty_received": "790",
+          "qty_accepted": "790",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "STD-1260",
+          "qty_received": "740",
+          "qty_accepted": "740",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5019",
+      "po_number": "PO-2026-1019",
+      "received_date": "2026-09-24",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-FW04",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5020",
+      "po_number": "PO-2026-1020",
+      "received_date": "2026-08-29",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-FW04",
+          "qty_received": "231",
+          "qty_accepted": "231",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-HB01",
+          "qty_received": "96",
+          "qty_accepted": "96",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5021",
+      "po_number": "PO-2026-1021",
+      "received_date": "2026-09-29",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-EX02",
+          "qty_received": "780",
+          "qty_accepted": "780",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5022",
+      "po_number": "PO-2026-1022",
+      "received_date": "2026-09-05",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "210",
+          "qty_accepted": "210",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "STL-CR12",
+          "qty_received": "1110",
+          "qty_accepted": "1110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5023",
+      "po_number": "PO-2026-1023",
+      "received_date": "2026-09-09",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CRT-5PLY",
+          "qty_received": "270",
+          "qty_accepted": "270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "LUB-EP90",
+          "qty_received": "450",
+          "qty_accepted": "450",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "GLV-NT01",
+          "qty_received": "110",
+          "qty_accepted": "110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5024",
+      "po_number": "PO-2026-1024",
+      "received_date": "2026-08-19",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "850",
+          "qty_accepted": "850",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5025",
+      "po_number": "PO-2026-1025",
+      "received_date": "2026-08-21",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "1260",
+          "qty_accepted": "1260",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5026",
+      "po_number": "PO-2026-1026",
+      "received_date": "2026-08-08",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-TL02",
+          "qty_received": "770",
+          "qty_accepted": "770",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "FUS-1015",
+          "qty_received": "135",
+          "qty_accepted": "135",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5027",
+      "po_number": "PO-2026-1027",
+      "received_date": "2026-08-31",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-MN01",
+          "qty_received": "108",
+          "qty_accepted": "108",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CBL-2510",
+          "qty_received": "185",
+          "qty_accepted": "185",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "FUS-1015",
+          "qty_received": "135",
+          "qty_accepted": "135",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5028",
+      "po_number": "PO-2026-1028",
+      "received_date": "2026-08-15",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "288",
+          "qty_accepted": "288",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BHS-0450",
+          "qty_received": "450",
+          "qty_accepted": "450",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BPD-F110",
+          "qty_received": "38",
+          "qty_accepted": "38",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5029",
+      "po_number": "PO-2026-1029",
+      "received_date": "2026-08-23",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BPD-R210",
+          "qty_received": "85",
+          "qty_accepted": "85",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5030",
+      "po_number": "PO-2026-1030",
+      "received_date": "2026-09-18",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STD-1260",
+          "qty_received": "1210",
+          "qty_accepted": "1210",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BLT-0840",
+          "qty_received": "1270",
+          "qty_accepted": "1270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5031",
+      "po_number": "PO-2026-1031",
+      "received_date": "2026-09-10",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "265",
+          "qty_accepted": "265",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-BR02",
+          "qty_received": "840",
+          "qty_accepted": "840",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5032",
+      "po_number": "PO-2026-1032",
+      "received_date": "2026-09-08",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-AL03",
+          "qty_received": "142",
+          "qty_accepted": "142",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-BR02",
+          "qty_received": "120",
+          "qty_accepted": "120",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5033",
+      "po_number": "PO-2026-1033",
+      "received_date": "2026-08-24",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-CH01",
+          "qty_received": "310",
+          "qty_accepted": "310",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "RBH-1225",
+          "qty_received": "510",
+          "qty_accepted": "510",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "GSK-EX02",
+          "qty_received": "1250",
+          "qty_accepted": "1250",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5034",
+      "po_number": "PO-2026-1034",
+      "received_date": "2026-08-20",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "RBH-1225",
+          "qty_received": "700",
+          "qty_accepted": "700",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "ORS-0320",
+          "qty_received": "300",
+          "qty_accepted": "300",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5035",
+      "po_number": "PO-2026-1035",
+      "received_date": "2026-09-29",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "280",
+          "qty_accepted": "280",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5036",
+      "po_number": "PO-2026-1036",
+      "received_date": "2026-09-19",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "LUB-EP90",
+          "qty_received": "60",
+          "qty_accepted": "60",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5037",
+      "po_number": "PO-2026-1037",
+      "received_date": "2026-09-04",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "790",
+          "qty_accepted": "790",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5038",
+      "po_number": "PO-2026-1038",
+      "received_date": "2026-08-30",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6304",
+          "qty_received": "1870",
+          "qty_accepted": "1870",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-3020",
+          "qty_received": "610",
+          "qty_accepted": "610",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5039",
+      "po_number": "PO-2026-1039",
+      "received_date": "2026-09-05",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CBL-2510",
+          "qty_received": "260",
+          "qty_accepted": "260",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "FUS-1015",
+          "qty_received": "1480",
+          "qty_accepted": "1480",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "RLY-1240",
+          "qty_received": "860",
+          "qty_accepted": "860",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5040",
+      "po_number": "PO-2026-1040",
+      "received_date": "2026-09-08",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "150",
+          "qty_accepted": "150",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BHS-0450",
+          "qty_received": "1280",
+          "qty_accepted": "1280",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BPD-R210",
+          "qty_received": "120",
+          "qty_accepted": "120",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5041",
+      "po_number": "PO-2026-1041",
+      "received_date": "2026-09-04",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "90",
+          "qty_accepted": "90",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BPD-R210",
+          "qty_received": "50",
+          "qty_accepted": "50",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5042",
+      "po_number": "PO-2026-1042",
+      "received_date": "2026-09-27",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "NUT-0800",
+          "qty_received": "1570",
+          "qty_accepted": "1570",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5043",
+      "po_number": "PO-2026-1043",
+      "received_date": "2026-09-08",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WSH-0800",
+          "qty_received": "1590",
+          "qty_accepted": "1590",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5044",
+      "po_number": "PO-2026-1044",
+      "received_date": "2026-09-28",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-BR02",
+          "qty_received": "398",
+          "qty_accepted": "398",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-AL03",
+          "qty_received": "132",
+          "qty_accepted": "132",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CST-HB01",
+          "qty_received": "428",
+          "qty_accepted": "428",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5045",
+      "po_number": "PO-2026-1045",
+      "received_date": "2026-09-11",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "56",
+          "qty_accepted": "56",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-AL03",
+          "qty_received": "188",
+          "qty_accepted": "188",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5046",
+      "po_number": "PO-2026-1046",
+      "received_date": "2026-09-13",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "RBH-1225",
+          "qty_received": "400",
+          "qty_accepted": "400",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "ORS-0320",
+          "qty_received": "850",
+          "qty_accepted": "850",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5047",
+      "po_number": "PO-2026-1047",
+      "received_date": "2026-09-08",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "1070",
+          "qty_accepted": "1070",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CRT-5PLY",
+          "qty_received": "730",
+          "qty_accepted": "730",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "GLV-NT01",
+          "qty_received": "130",
+          "qty_accepted": "130",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5048",
+      "po_number": "PO-2026-1048",
+      "received_date": "2026-08-31",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5049",
+      "po_number": "PO-2026-1049",
+      "received_date": "2026-09-02",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BSH-2530",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5050",
+      "po_number": "PO-2026-1050",
+      "received_date": "2026-08-07",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-NU20",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6205",
+          "qty_received": "400",
+          "qty_accepted": "400",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BSH-2530",
+          "qty_received": "415",
+          "qty_accepted": "415",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5051",
+      "po_number": "PO-2026-1051",
+      "received_date": "2026-08-15",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-TL02",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5052",
+      "po_number": "PO-2026-1052",
+      "received_date": "2026-08-29",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CBL-2510",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "WHN-TL02",
+          "qty_received": "780",
+          "qty_accepted": "780",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "FUS-1015",
+          "qty_received": "1070",
+          "qty_accepted": "1070",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5053",
+      "po_number": "PO-2026-1053",
+      "received_date": "2026-08-29",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BHS-0450",
+          "qty_received": "180",
+          "qty_accepted": "180",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BDS-2800",
+          "qty_received": "265",
+          "qty_accepted": "265",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5054",
+      "po_number": "PO-2026-1054",
+      "received_date": "2026-08-19",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "110",
+          "qty_accepted": "110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BHS-0450",
+          "qty_received": "915",
+          "qty_accepted": "915",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BPD-R210",
+          "qty_received": "35",
+          "qty_accepted": "35",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5055",
+      "po_number": "PO-2026-1055",
+      "received_date": "2026-08-20",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "SCR-0516",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "WSH-0800",
+          "qty_received": "1160",
+          "qty_accepted": "1160",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "STD-1260",
+          "qty_received": "1230",
+          "qty_accepted": "1230",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5056",
+      "po_number": "PO-2026-1056",
+      "received_date": "2026-08-26",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "215",
+          "qty_accepted": "215",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-AL03",
+          "qty_received": "235",
+          "qty_accepted": "235",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CST-BR02",
+          "qty_received": "32",
+          "qty_accepted": "32",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5057",
+      "po_number": "PO-2026-1057",
+      "received_date": "2026-09-21",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-BR02",
+          "qty_received": "60",
+          "qty_accepted": "60",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-AL03",
+          "qty_received": "209",
+          "qty_accepted": "209",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5058",
+      "po_number": "PO-2026-1058",
+      "received_date": "2026-08-27",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-CH01",
+          "qty_received": "498",
+          "qty_accepted": "498",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "ORS-0320",
+          "qty_received": "498",
+          "qty_accepted": "498",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "OSL-4562",
+          "qty_received": "100",
+          "qty_accepted": "100",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5059",
+      "po_number": "PO-2026-1059",
+      "received_date": "2026-09-13",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "RBH-1225",
+          "qty_received": "720",
+          "qty_accepted": "720",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5060",
+      "po_number": "PO-2026-1060",
+      "received_date": "2026-09-27",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "1830",
+          "qty_accepted": "1830",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "LUB-EP90",
+          "qty_received": "210",
+          "qty_accepted": "210",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5061",
+      "po_number": "PO-2026-1061",
+      "received_date": "2026-08-17",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CTW-0001",
+          "qty_received": "240",
+          "qty_accepted": "240",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "LUB-EP90",
+          "qty_received": "350",
+          "qty_accepted": "350",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "STL-CR12",
+          "qty_received": "1010",
+          "qty_accepted": "1010",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5062",
+      "po_number": "PO-2026-1062",
+      "received_date": "2026-09-14",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "290",
+          "qty_accepted": "290",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5063",
+      "po_number": "PO-2026-1063",
+      "received_date": "2026-08-19",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BSH-2530",
+          "qty_received": "610",
+          "qty_accepted": "610",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-NU20",
+          "qty_received": "160",
+          "qty_accepted": "160",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5064",
+      "po_number": "PO-2026-1064",
+      "received_date": "2026-08-19",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "FUS-1015",
+          "qty_received": "770",
+          "qty_accepted": "770",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "WHN-MN01",
+          "qty_received": "175",
+          "qty_accepted": "175",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "RLY-1240",
+          "qty_received": "415",
+          "qty_accepted": "415",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5065",
+      "po_number": "PO-2026-1065",
+      "received_date": "2026-09-23",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "232",
+          "qty_accepted": "232",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5066",
+      "po_number": "PO-2026-1066",
+      "received_date": "2026-08-22",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-R210",
+          "qty_received": "55",
+          "qty_accepted": "55",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BDS-2800",
+          "qty_received": "165",
+          "qty_accepted": "165",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BHS-0450",
+          "qty_received": "168",
+          "qty_accepted": "168",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5067",
+      "po_number": "PO-2026-1067",
+      "received_date": "2026-10-01",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BLT-1050",
+          "qty_received": "1010",
+          "qty_accepted": "1010",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "NUT-0800",
+          "qty_received": "580",
+          "qty_accepted": "580",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "WSH-0800",
+          "qty_received": "1130",
+          "qty_accepted": "1130",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5068",
+      "po_number": "PO-2026-1068",
+      "received_date": "2026-08-17",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "NUT-0800",
+          "qty_received": "204",
+          "qty_accepted": "204",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "WSH-0800",
+          "qty_received": "126",
+          "qty_accepted": "126",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BLT-0840",
+          "qty_received": "270",
+          "qty_accepted": "270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5069",
+      "po_number": "PO-2026-1069",
+      "received_date": "2026-09-23",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-BR02",
+          "qty_received": "336",
+          "qty_accepted": "336",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-HB01",
+          "qty_received": "378",
+          "qty_accepted": "378",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5070",
+      "po_number": "PO-2026-1070",
+      "received_date": "2026-08-08",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-AL03",
+          "qty_received": "66",
+          "qty_accepted": "66",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-FW04",
+          "qty_received": "47",
+          "qty_accepted": "47",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CST-HB01",
+          "qty_received": "38",
+          "qty_accepted": "38",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5071",
+      "po_number": "PO-2026-1071",
+      "received_date": "2026-09-17",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "ORS-0320",
+          "qty_received": "918",
+          "qty_accepted": "918",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5072",
+      "po_number": "PO-2026-1072",
+      "received_date": "2026-09-10",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "222",
+          "qty_accepted": "222",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5073",
+      "po_number": "PO-2026-1073",
+      "received_date": "2026-09-04",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "66",
+          "qty_accepted": "66",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "STL-CR12",
+          "qty_received": "1008",
+          "qty_accepted": "1008",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CTW-0001",
+          "qty_received": "786",
+          "qty_accepted": "786",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5074",
+      "po_number": "PO-2026-1074",
+      "received_date": "2026-09-21",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "270",
+          "qty_accepted": "243",
+          "qty_rejected": "27",
+          "rejection_reason": "damaged in transit"
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-NU20",
+          "qty_received": "370",
+          "qty_accepted": "370",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BRG-6205",
+          "qty_received": "205",
+          "qty_accepted": "205",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5075",
+      "po_number": "PO-2026-1075",
+      "received_date": "2026-08-08",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-NU20",
+          "qty_received": "315",
+          "qty_accepted": "283",
+          "qty_rejected": "32",
+          "rejection_reason": "damaged in transit"
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6205",
+          "qty_received": "995",
+          "qty_accepted": "995",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BRG-6304",
+          "qty_received": "490",
+          "qty_accepted": "490",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5076",
+      "po_number": "PO-2026-1076",
+      "received_date": "2026-09-07",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CBL-2510",
+          "qty_received": "1380",
+          "qty_accepted": "1242",
+          "qty_rejected": "138",
+          "rejection_reason": "damaged in transit"
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "WHN-TL02",
+          "qty_received": "330",
+          "qty_accepted": "330",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "RLY-1240",
+          "qty_received": "1030",
+          "qty_accepted": "1030",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5077",
+      "po_number": "PO-2026-1077",
+      "received_date": "2026-08-20",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-TL02",
+          "qty_received": "770",
+          "qty_accepted": "693",
+          "qty_rejected": "77",
+          "rejection_reason": "damaged in transit"
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5078",
+      "po_number": "PO-2026-1078",
+      "received_date": "2026-09-16",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "70",
+          "qty_accepted": "70",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5079",
+      "po_number": "PO-2026-1079",
+      "received_date": "2026-08-16",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "192",
+          "qty_accepted": "192",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BPD-R210",
+          "qty_received": "26",
+          "qty_accepted": "26",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BHS-0450",
+          "qty_received": "230",
+          "qty_accepted": "230",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5080",
+      "po_number": "PO-2026-1080",
+      "received_date": "2026-09-16",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "NUT-0800",
+          "qty_received": "540",
+          "qty_accepted": "540",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5081",
+      "po_number": "PO-2026-1081",
+      "received_date": "2026-08-24",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-FW04",
+          "qty_received": "172",
+          "qty_accepted": "172",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-BR02",
+          "qty_received": "138",
+          "qty_accepted": "138",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CST-HB01",
+          "qty_received": "68",
+          "qty_accepted": "68",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5082",
+      "po_number": "PO-2026-1082",
+      "received_date": "2026-09-24",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-BR02",
+          "qty_received": "58",
+          "qty_accepted": "58",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-FW04",
+          "qty_received": "88",
+          "qty_accepted": "88",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CST-AL03",
+          "qty_received": "124",
+          "qty_accepted": "124",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5083",
+      "po_number": "PO-2026-1083",
+      "received_date": "2026-09-12",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BHS-0450",
+          "qty_received": "880",
+          "qty_accepted": "880",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5084",
+      "po_number": "PO-2026-1084",
+      "received_date": "2026-10-10",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "300",
+          "qty_accepted": "300",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CST-BR02",
+          "qty_received": "470",
+          "qty_accepted": "470",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5085",
+      "po_number": "PO-2026-1085",
+      "received_date": "2026-08-23",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "OSL-4562",
+          "qty_received": "1880",
+          "qty_accepted": "1880",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "ORS-0320",
+          "qty_received": "580",
+          "qty_accepted": "580",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "RBH-1225",
+          "qty_received": "570",
+          "qty_accepted": "570",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5086",
+      "po_number": "PO-2026-1086",
+      "received_date": "2026-08-24",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-R210",
+          "qty_received": "24",
+          "qty_accepted": "24",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BDS-2800",
+          "qty_received": "190",
+          "qty_accepted": "190",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BPD-F110",
+          "qty_received": "31",
+          "qty_accepted": "31",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5087",
+      "po_number": "PO-2026-1087",
+      "received_date": "2026-09-15",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "860",
+          "qty_accepted": "860",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5088",
+      "po_number": "PO-2026-1088",
+      "received_date": "2026-08-24",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "650",
+          "qty_accepted": "650",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-3020",
+          "qty_received": "470",
+          "qty_accepted": "470",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BRG-6304",
+          "qty_received": "995",
+          "qty_accepted": "995",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5089",
+      "po_number": "PO-2026-1089",
+      "received_date": "2026-09-07",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-TL02",
+          "qty_received": "222",
+          "qty_accepted": "222",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "FUS-1015",
+          "qty_received": "475",
+          "qty_accepted": "475",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "WHN-MN01",
+          "qty_received": "110",
+          "qty_accepted": "110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5090",
+      "po_number": "PO-2026-1090",
+      "received_date": "2026-09-23",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-F110",
+          "qty_received": "110",
+          "qty_accepted": "110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BHS-0450",
+          "qty_received": "1110",
+          "qty_accepted": "1110",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5091",
+      "po_number": "PO-2026-1091",
+      "received_date": "2026-08-13",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BHS-0450",
+          "qty_received": "140",
+          "qty_accepted": "140",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BPD-F110",
+          "qty_received": "50",
+          "qty_accepted": "50",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BDS-2800",
+          "qty_received": "372",
+          "qty_accepted": "372",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5092",
+      "po_number": "PO-2026-1092",
+      "received_date": "2026-09-01",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CRT-5PLY",
+          "qty_received": "790",
+          "qty_accepted": "790",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "LUB-EP90",
+          "qty_received": "150",
+          "qty_accepted": "150",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5093",
+      "po_number": "PO-2026-1093",
+      "received_date": "2026-09-13",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CTW-0001",
+          "qty_received": "1080",
+          "qty_accepted": "1080",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "STL-CR12",
+          "qty_received": "970",
+          "qty_accepted": "970",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CRT-5PLY",
+          "qty_received": "1870",
+          "qty_accepted": "1870",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5094",
+      "po_number": "PO-2026-1094",
+      "received_date": "2026-09-21",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "1750",
+          "qty_accepted": "1750",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5095",
+      "po_number": "PO-2026-1095",
+      "received_date": "2026-08-31",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6205",
+          "qty_received": "1640",
+          "qty_accepted": "1640",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5096",
+      "po_number": "PO-2026-1096",
+      "received_date": "2026-09-11",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "WHN-MN01",
+          "qty_received": "118",
+          "qty_accepted": "118",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CBL-2510",
+          "qty_received": "122",
+          "qty_accepted": "122",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "FUS-1015",
+          "qty_received": "288",
+          "qty_accepted": "288",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5097",
+      "po_number": "PO-2026-1097",
+      "received_date": "2026-09-19",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CBL-2510",
+          "qty_received": "920",
+          "qty_accepted": "920",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "RLY-1240",
+          "qty_received": "510",
+          "qty_accepted": "510",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5098",
+      "po_number": "PO-2026-1098",
+      "received_date": "2026-09-09",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-R210",
+          "qty_received": "20",
+          "qty_accepted": "20",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5099",
+      "po_number": "PO-2026-1099",
+      "received_date": "2026-09-15",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "360",
+          "qty_accepted": "360",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5100",
+      "po_number": "PO-2026-1100",
+      "received_date": "2026-09-25",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-HB01",
+          "qty_received": "390",
+          "qty_accepted": "390",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5101",
+      "po_number": "PO-2026-1101",
+      "received_date": "2026-09-14",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "RLY-1240",
+          "qty_received": "1030",
+          "qty_accepted": "1030",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5102",
+      "po_number": "PO-2026-1102",
+      "received_date": "2026-10-04",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BPD-R210",
+          "qty_received": "190",
+          "qty_accepted": "190",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BDS-2800",
+          "qty_received": "270",
+          "qty_accepted": "270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5103",
+      "po_number": "PO-2026-1103",
+      "received_date": "2026-09-24",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "90",
+          "qty_accepted": "90",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5104",
+      "po_number": "PO-2026-1104",
+      "received_date": "2026-10-11",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "RBH-1225",
+          "qty_received": "670",
+          "qty_accepted": "670",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "GSK-EX02",
+          "qty_received": "1000",
+          "qty_accepted": "1000",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "ORS-0320",
+          "qty_received": "1380",
+          "qty_accepted": "1380",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5105",
+      "po_number": "PO-2026-1105",
+      "received_date": "2026-09-14",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BDS-2800",
+          "qty_received": "245",
+          "qty_accepted": "245",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5106",
+      "po_number": "PO-2026-1106",
+      "received_date": "2026-10-14",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-FW04",
+          "qty_received": "239",
+          "qty_accepted": "239",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5107",
+      "po_number": "PO-2026-1107",
+      "received_date": "2026-09-29",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "1820",
+          "qty_accepted": "1820",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "GLV-NT01",
+          "qty_received": "270",
+          "qty_accepted": "270",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5108",
+      "po_number": "PO-2026-1108",
+      "received_date": "2026-09-16",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-NU20",
+          "qty_received": "550",
+          "qty_accepted": "550",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5109",
+      "po_number": "PO-2026-1109",
+      "received_date": "2026-09-21",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "LUB-EP90",
+          "qty_received": "360",
+          "qty_accepted": "360",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CTW-0001",
+          "qty_received": "620",
+          "qty_accepted": "620",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5110",
+      "po_number": "PO-2026-1110",
+      "received_date": "2026-09-29",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BSH-2530",
+          "qty_received": "1310",
+          "qty_accepted": "1310",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6304",
+          "qty_received": "1170",
+          "qty_accepted": "1170",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5111",
+      "po_number": "PO-2026-1111",
+      "received_date": "2026-09-12",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GSK-EX02",
+          "qty_received": "150",
+          "qty_accepted": "150",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "GSK-CH01",
+          "qty_received": "690",
+          "qty_accepted": "690",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5112",
+      "po_number": "PO-2026-1112",
+      "received_date": "2026-10-07",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "GLV-NT01",
+          "qty_received": "200",
+          "qty_accepted": "200",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "STL-CR12",
+          "qty_received": "1880",
+          "qty_accepted": "1880",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "CTW-0001",
+          "qty_received": "1500",
+          "qty_accepted": "1500",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5113",
+      "po_number": "PO-2026-1113",
+      "received_date": "2026-10-17",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-AL03",
+          "qty_received": "265",
+          "qty_accepted": "265",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5114",
+      "po_number": "PO-2026-1114",
+      "received_date": "2026-10-11",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-3020",
+          "qty_received": "470",
+          "qty_accepted": "470",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "BRG-6205",
+          "qty_received": "820",
+          "qty_accepted": "820",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5115",
+      "po_number": "PO-2026-1115",
+      "received_date": "2026-09-21",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "SCR-0516",
+          "qty_received": "540",
+          "qty_accepted": "540",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "NUT-0800",
+          "qty_received": "1870",
+          "qty_accepted": "1870",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 3,
+          "item_code": "BLT-1050",
+          "qty_received": "490",
+          "qty_accepted": "490",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5116",
+      "po_number": "PO-2026-1116",
+      "received_date": "2026-09-13",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "STL-CR12",
+          "qty_received": "1220",
+          "qty_accepted": "1220",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        },
+        {
+          "po_line_no": 2,
+          "item_code": "CTW-0001",
+          "qty_received": "1040",
+          "qty_accepted": "1040",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5117",
+      "po_number": "PO-2026-1117",
+      "received_date": "2026-09-25",
+      "warehouse": "Pune-WH2",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BRG-6304",
+          "qty_received": "1800",
+          "qty_accepted": "1800",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5118",
+      "po_number": "PO-2026-1118",
+      "received_date": "2026-09-13",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "CST-BR02",
+          "qty_received": "1960",
+          "qty_accepted": "1960",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5119",
+      "po_number": "PO-2026-1119",
+      "received_date": "2026-09-24",
+      "warehouse": "Chakan-Stores",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BLT-1050",
+          "qty_received": "1410",
+          "qty_accepted": "1410",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-5120",
+      "po_number": "PO-2026-1120",
+      "received_date": "2026-09-10",
+      "warehouse": "Pune-WH1",
+      "lines": [
+        {
+          "po_line_no": 1,
+          "item_code": "BLT-1050",
+          "qty_received": "1800",
+          "qty_accepted": "1800",
+          "qty_rejected": "0",
+          "rejection_reason": null
+        }
+      ]
+    }
+  ],
+  "ledger_history": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "vendor_id": "00000000-0000-4000-8000-000000000001",
+      "invoice_number": "KB0100",
+      "invoice_date": "2026-10-29",
+      "amount": "515537.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000001|KB0100|2026-10-29",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1001",
+          "po_line_no": 1,
+          "qty": "1110"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "vendor_id": "00000000-0000-4000-8000-000000000008",
+      "invoice_number": "GB/26-27/0101",
+      "invoice_date": "2026-10-26",
+      "amount": "534047.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000008|GB/26-27/0101|2026-10-26",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1002",
+          "po_line_no": 1,
+          "qty": "845"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "vendor_id": "00000000-0000-4000-8000-000000000015",
+      "invoice_number": "INV-2026-00102",
+      "invoice_date": "2026-10-29",
+      "amount": "272709.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000015|INV-2026-00102|2026-10-29",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1003",
+          "po_line_no": 1,
+          "qty": "1040"
+        },
+        {
+          "po_number": "PO-2026-1003",
+          "po_line_no": 2,
+          "qty": "500"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "vendor_id": "00000000-0000-4000-8000-000000000022",
+      "invoice_number": "SB0103",
+      "invoice_date": "2026-10-28",
+      "amount": "89708.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000022|SB0103|2026-10-28",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1004",
+          "po_line_no": 1,
+          "qty": "860"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000005",
+      "vendor_id": "00000000-0000-4000-8000-000000000004",
+      "invoice_number": "II0104",
+      "invoice_date": "2026-10-30",
+      "amount": "6091.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000004|II0104|2026-10-30",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1005",
+          "po_line_no": 1,
+          "qty": "110"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000006",
+      "vendor_id": "00000000-0000-4000-8000-000000000011",
+      "invoice_number": "BI/26-27/0105",
+      "invoice_date": "2026-10-21",
+      "amount": "71398.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000011|BI/26-27/0105|2026-10-21",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1006",
+          "po_line_no": 1,
+          "qty": "740"
+        },
+        {
+          "po_number": "PO-2026-1006",
+          "po_line_no": 2,
+          "qty": "330"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000007",
+      "vendor_id": "00000000-0000-4000-8000-000000000018",
+      "invoice_number": "INV-2026-00106",
+      "invoice_date": "2026-10-20",
+      "amount": "56824.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000018|INV-2026-00106|2026-10-20",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1007",
+          "po_line_no": 1,
+          "qty": "1510"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000008",
+      "vendor_id": "00000000-0000-4000-8000-000000000025",
+      "invoice_number": "SI0107",
+      "invoice_date": "2026-10-24",
+      "amount": "10967.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000025|SI0107|2026-10-24",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1008",
+          "po_line_no": 1,
+          "qty": "200"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000009",
+      "vendor_id": "00000000-0000-4000-8000-000000000007",
+      "invoice_number": "MS0108",
+      "invoice_date": "2026-10-24",
+      "amount": "598850.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000007|MS0108|2026-10-24",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1009",
+          "po_line_no": 1,
+          "qty": "1800"
+        },
+        {
+          "po_number": "PO-2026-1009",
+          "po_line_no": 2,
+          "qty": "1000"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "vendor_id": "00000000-0000-4000-8000-000000000014",
+      "invoice_number": "JS/26-27/0109",
+      "invoice_date": "2026-10-27",
+      "amount": "6887.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000014|JS/26-27/0109|2026-10-27",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1010",
+          "po_line_no": 1,
+          "qty": "160"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000011",
+      "vendor_id": "00000000-0000-4000-8000-000000000021",
+      "invoice_number": "INV-2026-00110",
+      "invoice_date": "2026-10-27",
+      "amount": "645617.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000021|INV-2026-00110|2026-10-27",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1011",
+          "po_line_no": 1,
+          "qty": "660"
+        },
+        {
+          "po_number": "PO-2026-1011",
+          "po_line_no": 2,
+          "qty": "1270"
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000012",
+      "vendor_id": "00000000-0000-4000-8000-000000000003",
+      "invoice_number": "INV-2026-00111",
+      "invoice_date": "2026-10-30",
+      "amount": "563039.00",
+      "idempotency_key": "00000000-0000-4000-8000-000000000003|INV-2026-00111|2026-10-30",
+      "case_id": null,
+      "posted_by": "legacy-import",
+      "allocations": [
+        {
+          "po_number": "PO-2026-1012",
+          "po_line_no": 1,
+          "qty": "248"
+        }
+      ]
+    }
+  ]
+}

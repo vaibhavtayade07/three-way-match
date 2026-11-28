@@ -1,0 +1,84 @@
+{
+  "invoice_file": "048_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000018",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "06VPGCR2167X1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1060",
+    "irn": "73e34301746cb282026e42a31e15dcf0cd5b6588e4179fdf128c4d670cbffbac",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "181782.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "32720.76",
+    "round_off": "0.24",
+    "grand_total": "214503.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "CRCA Steel Sheet 1.2mm",
+        "hsn_code": "72091710",
+        "qty": "1830",
+        "uom": "KG",
+        "unit_price": "76.20",
+        "taxable_value": "139446.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "25100.28",
+        "line_total": "164546.28"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Gear Oil EP90",
+        "hsn_code": "27101980",
+        "qty": "210",
+        "uom": "LTR",
+        "unit_price": "201.60",
+        "taxable_value": "42336.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "7620.48",
+        "line_total": "49956.48"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

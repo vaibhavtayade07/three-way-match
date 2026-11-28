@@ -1,0 +1,84 @@
+{
+  "invoice_file": "045_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000010",
+  "expected_extracted": {
+    "invoice_number": "NC0302",
+    "invoice_date": "2026-11-15",
+    "supplier_gstin": "29EUFCZ6916T1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1057",
+    "irn": "3cbda4782790966c917fc37f20ba4cdb5f20208611c9ddc24829264ac29d7172",
+    "bank_account_number": "670919890415906",
+    "bank_ifsc": "HDFC0403457",
+    "subtotal_taxable": "418964.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "75413.52",
+    "round_off": "0.48",
+    "grand_total": "494378.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-BR02",
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "60",
+        "uom": "NOS",
+        "unit_price": "280.80",
+        "taxable_value": "16848.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "3032.64",
+        "line_total": "19880.64"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CST-AL03",
+        "description": "Aluminium Gearbox Housing OEM",
+        "hsn_code": "76169990",
+        "qty": "209",
+        "uom": "NOS",
+        "unit_price": "1924.00",
+        "taxable_value": "402116.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "72380.88",
+        "line_total": "474496.88"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

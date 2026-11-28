@@ -1,0 +1,69 @@
+{
+  "invoice_file": "099_amount_above_cap.pdf",
+  "scenario": "amount_above_cap",
+  "layout": "C",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00306",
+    "invoice_date": "2026-11-21",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1099",
+    "irn": null,
+    "bank_account_number": "404184017816471",
+    "bank_ifsc": "HDFC0398382",
+    "subtotal_taxable": "1046520.00",
+    "cgst_total": "94186.80",
+    "sgst_total": "94186.80",
+    "igst_total": "0.00",
+    "round_off": "0.40",
+    "grand_total": "1234894.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-HB01",
+        "description": "Grey Iron Hub Casting Premium",
+        "hsn_code": "73251000",
+        "qty": "360",
+        "uom": "NOS",
+        "unit_price": "2907.00",
+        "taxable_value": "1046520.00",
+        "gst_rate": "18",
+        "cgst_amount": "94186.80",
+        "sgst_amount": "94186.80",
+        "igst_amount": "0.00",
+        "line_total": "1234893.60"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "AMOUNT_ABOVE_CAP"
+  ],
+  "expected_exception_severities": {
+    "AMOUNT_ABOVE_CAP": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

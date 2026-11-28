@@ -1,0 +1,80 @@
+{
+  "invoice_file": "033_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-23",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1045",
+    "irn": "69a912715d51cf591093a9ef4e863a5e850a965cda2c354fa708c7e8a908b713",
+    "bank_account_number": "404184017816471",
+    "bank_ifsc": "HDFC0398382",
+    "subtotal_taxable": "353891.20",
+    "cgst_total": "31850.21",
+    "sgst_total": "31850.21",
+    "igst_total": "0.00",
+    "round_off": "0.38",
+    "grand_total": "417592.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-HB01",
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "56",
+        "uom": "NOS",
+        "unit_price": "357.20",
+        "taxable_value": "20003.20",
+        "gst_rate": "18",
+        "cgst_amount": "1800.29",
+        "sgst_amount": "1800.29",
+        "igst_amount": "0.00",
+        "line_total": "23603.78"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CST-AL03",
+        "description": "Aluminium Gearbox Housing",
+        "hsn_code": "76169990",
+        "qty": "188",
+        "uom": "NOS",
+        "unit_price": "1776.00",
+        "taxable_value": "333888.00",
+        "gst_rate": "18",
+        "cgst_amount": "30049.92",
+        "sgst_amount": "30049.92",
+        "igst_amount": "0.00",
+        "line_total": "393987.84"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

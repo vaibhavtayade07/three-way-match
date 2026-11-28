@@ -1,0 +1,80 @@
+{
+  "invoice_file": "018_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000013",
+  "expected_extracted": {
+    "invoice_number": "SF0301",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "33TGECL2646R1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1030",
+    "irn": null,
+    "bank_account_number": "674358522633937",
+    "bank_ifsc": "KKBK0963110",
+    "subtotal_taxable": "35146.20",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "6326.32",
+    "round_off": "0.48",
+    "grand_total": "41473.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Wheel Stud M12x60",
+        "hsn_code": "73181900",
+        "qty": "1210",
+        "uom": "NOS",
+        "unit_price": "22.56",
+        "taxable_value": "27297.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "4913.57",
+        "line_total": "32211.17"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Hex Bolt M8x40 Zinc Plated",
+        "hsn_code": "73181500",
+        "qty": "1270",
+        "uom": "NOS",
+        "unit_price": "6.18",
+        "taxable_value": "7848.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1412.75",
+        "line_total": "9261.35"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

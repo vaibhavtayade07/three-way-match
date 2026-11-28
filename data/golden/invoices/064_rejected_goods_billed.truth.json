@@ -1,0 +1,99 @@
+{
+  "invoice_file": "064_rejected_goods_billed.pdf",
+  "scenario": "rejected_goods_billed",
+  "layout": "D",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000019",
+  "expected_extracted": {
+    "invoice_number": "MA0303",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "06VNLCN6735O1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1076",
+    "irn": null,
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "337047.60",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "60668.57",
+    "round_off": "-0.17",
+    "grand_total": "397716.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "PVC Insulated Cable 2.5 sq mm",
+        "hsn_code": "85444999",
+        "qty": "1380",
+        "uom": "MTR",
+        "unit_price": "18.87",
+        "taxable_value": "26040.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "4687.31",
+        "line_total": "30727.91"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Tail Lamp Wiring Harness",
+        "hsn_code": "85443000",
+        "qty": "330",
+        "uom": "NOS",
+        "unit_price": "640.00",
+        "taxable_value": "211200.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "38016.00",
+        "line_total": "249216.00"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Automotive Relay 12V 40A",
+        "hsn_code": "85364900",
+        "qty": "1030",
+        "uom": "NOS",
+        "unit_price": "96.90",
+        "taxable_value": "99807.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "17965.26",
+        "line_total": "117772.26"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "REJECTED_GOODS_BILLED"
+  ],
+  "expected_exception_severities": {
+    "REJECTED_GOODS_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

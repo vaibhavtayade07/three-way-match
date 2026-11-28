@@ -1,0 +1,95 @@
+{
+  "invoice_file": "001_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000001",
+  "expected_extracted": {
+    "invoice_number": "KB0302",
+    "invoice_date": "2026-11-06",
+    "supplier_gstin": "27EXDCV8935C1ZR",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1013",
+    "irn": null,
+    "bank_account_number": "33558126054643",
+    "bank_ifsc": "KKBK0442417",
+    "subtotal_taxable": "320351.25",
+    "cgst_total": "28831.61",
+    "sgst_total": "28831.61",
+    "igst_total": "0.00",
+    "round_off": "-0.47",
+    "grand_total": "378014.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BRG-3020",
+        "description": "Taper Roller Bearing 30206",
+        "hsn_code": "84822011",
+        "qty": "405",
+        "uom": "NOS",
+        "unit_price": "410.00",
+        "taxable_value": "166050.00",
+        "gst_rate": "18",
+        "cgst_amount": "14944.50",
+        "sgst_amount": "14944.50",
+        "igst_amount": "0.00",
+        "line_total": "195939.00"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BRG-6205",
+        "description": "Ball Bearing 6205 2RS Grade A",
+        "hsn_code": "84821011",
+        "qty": "245",
+        "uom": "NOS",
+        "unit_price": "152.25",
+        "taxable_value": "37301.25",
+        "gst_rate": "18",
+        "cgst_amount": "3357.11",
+        "sgst_amount": "3357.11",
+        "igst_amount": "0.00",
+        "line_total": "44015.47"
+      },
+      {
+        "line_no": 3,
+        "item_code": "BRG-NU20",
+        "description": "Cylindrical Roller Bearing NU206",
+        "hsn_code": "84825000",
+        "qty": "225",
+        "uom": "NOS",
+        "unit_price": "520.00",
+        "taxable_value": "117000.00",
+        "gst_rate": "18",
+        "cgst_amount": "10530.00",
+        "sgst_amount": "10530.00",
+        "igst_amount": "0.00",
+        "line_total": "138060.00"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

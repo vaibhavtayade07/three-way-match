@@ -1,0 +1,69 @@
+{
+  "invoice_file": "059_partial_delivery.pdf",
+  "scenario": "partial_delivery",
+  "layout": "C",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000014",
+  "expected_extracted": {
+    "invoice_number": "JS/26-27/0304",
+    "invoice_date": "2026-11-23",
+    "supplier_gstin": "33ZJHCB3946S1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1071",
+    "irn": null,
+    "bank_account_number": "547187682062287",
+    "bank_ifsc": "HDFC0089814",
+    "subtotal_taxable": "4176.90",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "751.84",
+    "round_off": "0.26",
+    "grand_total": "4929.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "ORS-0320",
+        "description": "Nitrile O Ring 32x2",
+        "hsn_code": "40169320",
+        "qty": "918",
+        "uom": "NOS",
+        "unit_price": "4.55",
+        "taxable_value": "4176.90",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "751.84",
+        "line_total": "4928.74"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PARTIAL_DELIVERY"
+  ],
+  "expected_exception_severities": {
+    "PARTIAL_DELIVERY": "info"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "invoice_file": "051_qty_over_billed.pdf",
+  "scenario": "qty_over_billed",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000001",
+  "expected_extracted": {
+    "invoice_number": "KB0304",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "27EXDCV8935C1ZR",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1063",
+    "irn": "39cff82c5bcb5e18ee8781432bd71cdf7f92c143e556641d2d648a22cca8e0d3",
+    "bank_account_number": "33558126054643",
+    "bank_ifsc": "KKBK0442417",
+    "subtotal_taxable": "131576.50",
+    "cgst_total": "11841.89",
+    "sgst_total": "11841.89",
+    "igst_total": "0.00",
+    "round_off": "-0.28",
+    "grand_total": "155260.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BSH-2530",
+        "description": "Bronze Bush 25x30x20",
+        "hsn_code": "84833000",
+        "qty": "630",
+        "uom": "NOS",
+        "unit_price": "80.75",
+        "taxable_value": "50872.50",
+        "gst_rate": "18",
+        "cgst_amount": "4578.53",
+        "sgst_amount": "4578.53",
+        "igst_amount": "0.00",
+        "line_total": "60029.56"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BRG-NU20",
+        "description": "Cylindrical Roller Bearing NU206",
+        "hsn_code": "84825000",
+        "qty": "160",
+        "uom": "NOS",
+        "unit_price": "504.40",
+        "taxable_value": "80704.00",
+        "gst_rate": "18",
+        "cgst_amount": "7263.36",
+        "sgst_amount": "7263.36",
+        "igst_amount": "0.00",
+        "line_total": "95230.72"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

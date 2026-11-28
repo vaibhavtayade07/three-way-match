@@ -1,0 +1,80 @@
+{
+  "invoice_file": "020_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000010",
+  "expected_extracted": {
+    "invoice_number": "NC0301",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "29EUFCZ6916T1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1032",
+    "irn": "c984a24b9c429ca42db0b956af67442931a4c4555e1db7e9e779f6bee9cd5648",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "310910.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "55963.80",
+    "round_off": "0.20",
+    "grand_total": "366874.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Aluminium Gearbox Housing Std Pack",
+        "hsn_code": "76169990",
+        "qty": "142",
+        "uom": "NOS",
+        "unit_price": "1961.00",
+        "taxable_value": "278462.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "50123.16",
+        "line_total": "328585.16"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting OEM",
+        "hsn_code": "73259910",
+        "qty": "120",
+        "uom": "NOS",
+        "unit_price": "270.40",
+        "taxable_value": "32448.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5840.64",
+        "line_total": "38288.64"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

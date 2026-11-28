@@ -1,0 +1,65 @@
+{
+  "invoice_file": "024_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000004",
+  "expected_extracted": {
+    "invoice_number": "II0302",
+    "invoice_date": "2026-11-20",
+    "supplier_gstin": "27RDMCC9044J1ZK",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1036",
+    "irn": "d3979317de23f0749d0b7d52b20cf1cb80b2b73a41ba5ef542e196161a9cf816",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "12348.00",
+    "cgst_total": "1111.32",
+    "sgst_total": "1111.32",
+    "igst_total": "0.00",
+    "round_off": "0.36",
+    "grand_total": "14571.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Gear Oil EP90",
+        "hsn_code": "27101980",
+        "qty": "60",
+        "uom": "LTR",
+        "unit_price": "205.80",
+        "taxable_value": "12348.00",
+        "gst_rate": "18",
+        "cgst_amount": "1111.32",
+        "sgst_amount": "1111.32",
+        "igst_amount": "0.00",
+        "line_total": "14570.64"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

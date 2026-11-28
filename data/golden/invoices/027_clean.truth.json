@@ -1,0 +1,95 @@
+{
+  "invoice_file": "027_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000012",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "33AXXCI8201Y1Z3",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1039",
+    "irn": "73647f0bbe4229cfdd24a2eeb454d134955a7b92868492545a102186d0f99f7c",
+    "bank_account_number": "119817737461359",
+    "bank_ifsc": "ICIC0532342",
+    "subtotal_taxable": "89435.80",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "16098.45",
+    "round_off": "-0.25",
+    "grand_total": "105534.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CBL-2510",
+        "description": "PVC Insulated Cable 2.5 sq mm",
+        "hsn_code": "85444999",
+        "qty": "260",
+        "uom": "MTR",
+        "unit_price": "18.87",
+        "taxable_value": "4906.20",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "883.12",
+        "line_total": "5789.32"
+      },
+      {
+        "line_no": 2,
+        "item_code": "FUS-1015",
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "1480",
+        "uom": "NOS",
+        "unit_price": "4.12",
+        "taxable_value": "6097.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1097.57",
+        "line_total": "7195.17"
+      },
+      {
+        "line_no": 3,
+        "item_code": "RLY-1240",
+        "description": "AUTOMOTIVE RELAY 12V 40A",
+        "hsn_code": "85364900",
+        "qty": "860",
+        "uom": "NOS",
+        "unit_price": "91.20",
+        "taxable_value": "78432.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "14117.76",
+        "line_total": "92549.76"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "invoice_file": "013_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000008",
+  "expected_extracted": {
+    "invoice_number": "GB/26-27/0302",
+    "invoice_date": "2026-11-09",
+    "supplier_gstin": "29SWKCG8179M1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1025",
+    "irn": null,
+    "bank_account_number": "298235962793859",
+    "bank_ifsc": "BARB0481141",
+    "subtotal_taxable": "173565.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "31241.70",
+    "round_off": "0.30",
+    "grand_total": "204807.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BRG-6205",
+        "description": "BALL BEARING 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "1260",
+        "uom": "NOS",
+        "unit_price": "137.75",
+        "taxable_value": "173565.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "31241.70",
+        "line_total": "204806.70"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

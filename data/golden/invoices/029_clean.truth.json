@@ -1,0 +1,80 @@
+{
+  "invoice_file": "029_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000009",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "29IXSCN9560M1ZS",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1041",
+    "irn": null,
+    "bank_account_number": "573685080889732",
+    "bank_ifsc": "SBIN0229974",
+    "subtotal_taxable": "83656.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "23423.68",
+    "round_off": "0.32",
+    "grand_total": "107080.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BPD-F110",
+        "description": "FRONT BRAKE PAD SET",
+        "hsn_code": "87083000",
+        "qty": "90",
+        "uom": "SET",
+        "unit_price": "646.40",
+        "taxable_value": "58176.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "16289.28",
+        "line_total": "74465.28"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BPD-R210",
+        "description": "Rear Brake Shoe Set Std Pack",
+        "hsn_code": "87083000",
+        "qty": "50",
+        "uom": "SET",
+        "unit_price": "509.60",
+        "taxable_value": "25480.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "7134.40",
+        "line_total": "32614.40"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

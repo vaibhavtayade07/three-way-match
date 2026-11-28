@@ -1,0 +1,71 @@
+{
+  "invoice_file": "080_duplicate_invoice.pdf",
+  "scenario": "duplicate_invoice",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000001",
+  "expected_extracted": {
+    "invoice_number": "KB 000100",
+    "invoice_date": "2026-11-24",
+    "supplier_gstin": "27EXDCV8935C1ZR",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1001",
+    "irn": "5eb129abc2d29f438ad66132f9da8b4fff5796030e36dd1ab60698299a03aac0",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "436896.00",
+    "cgst_total": "39320.64",
+    "sgst_total": "39320.64",
+    "igst_total": "0.00",
+    "round_off": "-0.28",
+    "grand_total": "515537.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "TAPER ROLLER BEARING 30206",
+        "hsn_code": "84822011",
+        "qty": "1110",
+        "uom": "NOS",
+        "unit_price": "393.60",
+        "taxable_value": "436896.00",
+        "gst_rate": "18",
+        "cgst_amount": "39320.64",
+        "sgst_amount": "39320.64",
+        "igst_amount": "0.00",
+        "line_total": "515537.28"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "DUPLICATE_INVOICE",
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "DUPLICATE_INVOICE": "critical",
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

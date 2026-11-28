@@ -1,0 +1,65 @@
+{
+  "invoice_file": "096_missing_po_reference.pdf",
+  "scenario": "missing_po_reference",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00308",
+    "invoice_date": "2026-11-12",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": null,
+    "irn": "a2c20d8d5e465c9f199fe700489f39d5f7038f2bfd8f3b08514ae4b518bdb199",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "509600.00",
+    "cgst_total": "45864.00",
+    "sgst_total": "45864.00",
+    "igst_total": "0.00",
+    "round_off": "0.00",
+    "grand_total": "601328.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting Std Pack",
+        "hsn_code": "73259910",
+        "qty": "1960",
+        "uom": "NOS",
+        "unit_price": "260.00",
+        "taxable_value": "509600.00",
+        "gst_rate": "18",
+        "cgst_amount": "45864.00",
+        "sgst_amount": "45864.00",
+        "igst_amount": "0.00",
+        "line_total": "601328.00"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

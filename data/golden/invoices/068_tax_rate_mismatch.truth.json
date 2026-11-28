@@ -1,0 +1,69 @@
+{
+  "invoice_file": "068_tax_rate_mismatch.pdf",
+  "scenario": "tax_rate_mismatch",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000013",
+  "expected_extracted": {
+    "invoice_number": "SF0303",
+    "invoice_date": "2026-11-19",
+    "supplier_gstin": "33TGECL2646R1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1080",
+    "irn": "a388ecf7aee0f382c77adb08792ca25fab6856f67786767b4332f01fbaf8f58c",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "972.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "272.16",
+    "round_off": "-0.16",
+    "grand_total": "1244.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Hex Nut M8 Grade 8 OEM",
+        "hsn_code": "73181600",
+        "qty": "540",
+        "uom": "NOS",
+        "unit_price": "1.80",
+        "taxable_value": "972.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "272.16",
+        "line_total": "1244.16"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_RATE_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "TAX_RATE_MISMATCH": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

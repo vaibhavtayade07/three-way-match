@@ -1,0 +1,69 @@
+{
+  "invoice_file": "039_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000019",
+  "expected_extracted": {
+    "invoice_number": "MA0302",
+    "invoice_date": "2026-11-17",
+    "supplier_gstin": "06VNLCN6735O1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1051",
+    "irn": "c2bce779212cccf1052fda3176f812815a064c2957cac42b13d72aca08ef7bcd",
+    "bank_account_number": "735736494916195",
+    "bank_ifsc": "BARB0056802",
+    "subtotal_taxable": "133818.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "24087.24",
+    "round_off": "-0.24",
+    "grand_total": "157905.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "WHN-TL02",
+        "description": "Tail Lamp Wiring Harness",
+        "hsn_code": "85443000",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "669.09",
+        "taxable_value": "133818.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "24087.24",
+        "line_total": "157905.24"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

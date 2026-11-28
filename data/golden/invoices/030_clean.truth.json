@@ -1,0 +1,65 @@
+{
+  "invoice_file": "030_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000020",
+  "expected_extracted": {
+    "invoice_number": "PF/26-27/0302",
+    "invoice_date": "2026-11-08",
+    "supplier_gstin": "06ZDHCG3116R1ZG",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1042",
+    "irn": "ef9f02ce76b119ff903d48bcb1c16b92ce8343cbab46c1114afe44aa5c9af9f0",
+    "bank_account_number": "206599738905441",
+    "bank_ifsc": "UTIB0146991",
+    "subtotal_taxable": "2967.30",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "534.11",
+    "round_off": "-0.41",
+    "grand_total": "3501.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "HEX NUT M8 GRADE 8",
+        "hsn_code": "73181600",
+        "qty": "1570",
+        "uom": "NOS",
+        "unit_price": "1.89",
+        "taxable_value": "2967.30",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "534.11",
+        "line_total": "3501.41"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

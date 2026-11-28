@@ -1,0 +1,80 @@
+{
+  "invoice_file": "008_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00302",
+    "invoice_date": "2026-11-23",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1020",
+    "irn": "3748421599e3e9c8fe21da80270815fe85df2fbdaa35adf9c1e2a8a3c0ed16bf",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "509215.80",
+    "cgst_total": "45829.42",
+    "sgst_total": "45829.42",
+    "igst_total": "0.00",
+    "round_off": "0.36",
+    "grand_total": "600875.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "231",
+        "uom": "NOS",
+        "unit_price": "2037.00",
+        "taxable_value": "470547.00",
+        "gst_rate": "18",
+        "cgst_amount": "42349.23",
+        "sgst_amount": "42349.23",
+        "igst_amount": "0.00",
+        "line_total": "555245.46"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "96",
+        "uom": "NOS",
+        "unit_price": "402.80",
+        "taxable_value": "38668.80",
+        "gst_rate": "18",
+        "cgst_amount": "3480.19",
+        "sgst_amount": "3480.19",
+        "igst_amount": "0.00",
+        "line_total": "45629.18"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

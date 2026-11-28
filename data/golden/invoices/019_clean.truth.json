@@ -1,0 +1,80 @@
+{
+  "invoice_file": "019_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000024",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00301",
+    "invoice_date": "2026-11-04",
+    "supplier_gstin": "07BSPCQ8701F1Z5",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1031",
+    "irn": "c2c9a7a5236bb4734865425feeaa4e2fe981b29ee11b922ce1e6af41e3a2517e",
+    "bank_account_number": "958535375393619",
+    "bank_ifsc": "HDFC0532496",
+    "subtotal_taxable": "327326.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "58918.68",
+    "round_off": "0.32",
+    "grand_total": "386245.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-HB01",
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "265",
+        "uom": "NOS",
+        "unit_price": "402.80",
+        "taxable_value": "106742.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "19213.56",
+        "line_total": "125955.56"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CST-BR02",
+        "description": "SG Iron Bracket Casting OEM",
+        "hsn_code": "73259910",
+        "qty": "840",
+        "uom": "NOS",
+        "unit_price": "262.60",
+        "taxable_value": "220584.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "39705.12",
+        "line_total": "260289.12"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

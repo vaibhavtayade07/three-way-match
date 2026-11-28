@@ -1,0 +1,16 @@
+version: 1
+currency: INR
+price_tolerance_pct: 2.0          # percent
+price_tolerance_abs: 5000.00      # rupees, per invoice
+arithmetic_tolerance_abs: 1.00
+min_extraction_confidence: 0.85
+clerk_approval_limit: 200000.00   # clerks can approve up to this grand total
+hard_cap_amount: 1000000.00       # above this, always human (owner)
+duplicate_window_days: 7
+critical_exceptions:
+  - DUPLICATE_INVOICE
+  - BANK_DETAIL_CHANGE
+  - VENDOR_MISMATCH
+  - MISSING_PO
+  - EXTRACTION_UNCERTAIN
+  - AMOUNT_ABOVE_CAP

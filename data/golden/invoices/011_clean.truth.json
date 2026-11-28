@@ -1,0 +1,95 @@
+{
+  "invoice_file": "011_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000011",
+  "expected_extracted": {
+    "invoice_number": "BI/26-27/0302",
+    "invoice_date": "2026-11-21",
+    "supplier_gstin": "33VXDCV8797Y1ZW",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1023",
+    "irn": "5901a19bbd47d5552c7f47e8e80e952eb9d8e96cf37cb990c801f97b7684319e",
+    "bank_account_number": "383012166563475",
+    "bank_ifsc": "SBIN0805934",
+    "subtotal_taxable": "111782.40",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "19310.69",
+    "round_off": "-0.09",
+    "grand_total": "131093.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CRT-5PLY",
+        "description": "Five Ply Corrugated Carton OEM",
+        "hsn_code": "48191010",
+        "qty": "270",
+        "uom": "NOS",
+        "unit_price": "31.04",
+        "taxable_value": "8380.80",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "1005.70",
+        "line_total": "9386.50"
+      },
+      {
+        "line_no": 2,
+        "item_code": "LUB-EP90",
+        "description": "Gear Oil EP90",
+        "hsn_code": "27101980",
+        "qty": "450",
+        "uom": "LTR",
+        "unit_price": "218.40",
+        "taxable_value": "98280.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "17690.40",
+        "line_total": "115970.40"
+      },
+      {
+        "line_no": 3,
+        "item_code": "GLV-NT01",
+        "description": "Nitrile Coated Safety Gloves",
+        "hsn_code": "61161000",
+        "qty": "110",
+        "uom": "SET",
+        "unit_price": "46.56",
+        "taxable_value": "5121.60",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "614.59",
+        "line_total": "5736.19"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

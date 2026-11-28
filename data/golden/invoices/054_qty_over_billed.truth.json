@@ -1,0 +1,99 @@
+{
+  "invoice_file": "054_qty_over_billed.pdf",
+  "scenario": "qty_over_billed",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000009",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-24",
+    "supplier_gstin": "29IXSCN9560M1ZS",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1066",
+    "irn": "e3f12f63c9d1446ade4a52fa5a10e8655f24ddcdfc016b0a60077b943c952199",
+    "bank_account_number": "573685080889732",
+    "bank_ifsc": "SBIN0229974",
+    "subtotal_taxable": "328591.50",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "92005.62",
+    "round_off": "-0.12",
+    "grand_total": "420597.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "75",
+        "uom": "SET",
+        "unit_price": "494.00",
+        "taxable_value": "37050.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "10374.00",
+        "line_total": "47424.00"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Disc Rotor 280mm",
+        "hsn_code": "87083000",
+        "qty": "165",
+        "uom": "NOS",
+        "unit_price": "1435.50",
+        "taxable_value": "236857.50",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "66320.10",
+        "line_total": "303177.60"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "168",
+        "uom": "NOS",
+        "unit_price": "325.50",
+        "taxable_value": "54684.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "15311.52",
+        "line_total": "69995.52"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "QTY_OVER_BILLED"
+  ],
+  "expected_exception_severities": {
+    "QTY_OVER_BILLED": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

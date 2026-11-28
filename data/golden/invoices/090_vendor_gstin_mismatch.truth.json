@@ -1,0 +1,84 @@
+{
+  "invoice_file": "090_vendor_gstin_mismatch.pdf",
+  "scenario": "vendor_gstin_mismatch",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000005",
+  "expected_extracted": {
+    "invoice_number": "RA/26-27/0304",
+    "invoice_date": "2026-11-21",
+    "supplier_gstin": "27UWLCP1390U1ZN",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1097",
+    "irn": "1885e2f6c5f34d63e831228e0f401c84ac0ffdc270cf3ba9c12ba2e9651c69c3",
+    "bank_account_number": "510502416755513",
+    "bank_ifsc": "HDFC0398591",
+    "subtotal_taxable": "68036.60",
+    "cgst_total": "6123.29",
+    "sgst_total": "6123.29",
+    "igst_total": "0.00",
+    "round_off": "-0.18",
+    "grand_total": "80283.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "PVC Insulated Cable 2.5 sq mm",
+        "hsn_code": "85444999",
+        "qty": "920",
+        "uom": "MTR",
+        "unit_price": "18.13",
+        "taxable_value": "16679.60",
+        "gst_rate": "18",
+        "cgst_amount": "1501.16",
+        "sgst_amount": "1501.16",
+        "igst_amount": "0.00",
+        "line_total": "19681.92"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Automotive Relay 12V 40A Premium",
+        "hsn_code": "85364900",
+        "qty": "510",
+        "uom": "NOS",
+        "unit_price": "100.70",
+        "taxable_value": "51357.00",
+        "gst_rate": "18",
+        "cgst_amount": "4622.13",
+        "sgst_amount": "4622.13",
+        "igst_amount": "0.00",
+        "line_total": "60601.26"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "VENDOR_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "VENDOR_MISMATCH": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

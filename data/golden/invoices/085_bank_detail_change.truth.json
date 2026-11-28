@@ -1,0 +1,84 @@
+{
+  "invoice_file": "085_bank_detail_change.pdf",
+  "scenario": "bank_detail_change",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000025",
+  "expected_extracted": {
+    "invoice_number": "SI0305",
+    "invoice_date": "2026-11-18",
+    "supplier_gstin": "19MDSCH9485T1ZE",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1092",
+    "irn": "a8497529ae140f13c12dc5eb9a62e42e3e9ef7748bc5aaef02f3bfe59b43c3a2",
+    "bank_account_number": "340166223373583",
+    "bank_ifsc": "HDFC0649468",
+    "subtotal_taxable": "55138.80",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "8468.86",
+    "round_off": "0.34",
+    "grand_total": "63608.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CRT-5PLY",
+        "description": "Five Ply Corrugated Carton OEM",
+        "hsn_code": "48191010",
+        "qty": "790",
+        "uom": "NOS",
+        "unit_price": "30.72",
+        "taxable_value": "24268.80",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "2912.26",
+        "line_total": "27181.06"
+      },
+      {
+        "line_no": 2,
+        "item_code": "LUB-EP90",
+        "description": "GEAR OIL EP90",
+        "hsn_code": "27101980",
+        "qty": "150",
+        "uom": "LTR",
+        "unit_price": "205.80",
+        "taxable_value": "30870.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5556.60",
+        "line_total": "36426.60"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "BANK_DETAIL_CHANGE"
+  ],
+  "expected_exception_severities": {
+    "BANK_DETAIL_CHANGE": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

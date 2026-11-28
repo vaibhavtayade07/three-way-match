@@ -1,0 +1,99 @@
+{
+  "invoice_file": "089_vendor_gstin_mismatch.pdf",
+  "scenario": "vendor_gstin_mismatch",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000019",
+  "expected_extracted": {
+    "invoice_number": "MA0304",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "06DWFCI4826O1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1096",
+    "irn": "b18315ecf9f7ccf84d09eca13bd8a8838ce76a5a0020d33eb7986102163324c5",
+    "bank_account_number": "735736494916195",
+    "bank_ifsc": "BARB0056802",
+    "subtotal_taxable": "349950.78",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "62991.14",
+    "round_off": "0.08",
+    "grand_total": "412942.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "WHN-MN01",
+        "description": "MAIN WIRING HARNESS LHD",
+        "hsn_code": "85443000",
+        "qty": "118",
+        "uom": "NOS",
+        "unit_price": "2935.50",
+        "taxable_value": "346389.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "62350.02",
+        "line_total": "408739.02"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CBL-2510",
+        "description": "PVC Insulated Cable 2.5 sq mm",
+        "hsn_code": "85444999",
+        "qty": "122",
+        "uom": "MTR",
+        "unit_price": "18.69",
+        "taxable_value": "2280.18",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "410.43",
+        "line_total": "2690.61"
+      },
+      {
+        "line_no": 3,
+        "item_code": "FUS-1015",
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "288",
+        "uom": "NOS",
+        "unit_price": "4.45",
+        "taxable_value": "1281.60",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "230.69",
+        "line_total": "1512.29"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "VENDOR_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "VENDOR_MISMATCH": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

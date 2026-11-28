@@ -1,0 +1,99 @@
+{
+  "invoice_file": "049_price_above_tolerance.pdf",
+  "scenario": "price_above_tolerance",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000004",
+  "expected_extracted": {
+    "invoice_number": "II0303",
+    "invoice_date": "2026-11-11",
+    "supplier_gstin": "27RDMCC9044J1ZK",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1061",
+    "irn": "17cb557ab0b46f95f121770f0a64a5a10443b2bc3a9a45dfa5b75c99450c15a7",
+    "bank_account_number": "970208260447023",
+    "bank_ifsc": "BARB0648564",
+    "subtotal_taxable": "170574.00",
+    "cgst_total": "14147.81",
+    "sgst_total": "14147.81",
+    "igst_total": "0.00",
+    "round_off": "0.38",
+    "grand_total": "198870.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CTW-0001",
+        "description": "Cotton Waste White",
+        "hsn_code": "52029900",
+        "qty": "240",
+        "uom": "KG",
+        "unit_price": "77.17",
+        "taxable_value": "18520.80",
+        "gst_rate": "5",
+        "cgst_amount": "463.02",
+        "sgst_amount": "463.02",
+        "igst_amount": "0.00",
+        "line_total": "19446.84"
+      },
+      {
+        "line_no": 2,
+        "item_code": "LUB-EP90",
+        "description": "Gear Oil EP90",
+        "hsn_code": "27101980",
+        "qty": "350",
+        "uom": "LTR",
+        "unit_price": "214.20",
+        "taxable_value": "74970.00",
+        "gst_rate": "18",
+        "cgst_amount": "6747.30",
+        "sgst_amount": "6747.30",
+        "igst_amount": "0.00",
+        "line_total": "88464.60"
+      },
+      {
+        "line_no": 3,
+        "item_code": "STL-CR12",
+        "description": "CRCA Steel Sheet 1.2mm Grade A",
+        "hsn_code": "72091710",
+        "qty": "1010",
+        "uom": "KG",
+        "unit_price": "76.32",
+        "taxable_value": "77083.20",
+        "gst_rate": "18",
+        "cgst_amount": "6937.49",
+        "sgst_amount": "6937.49",
+        "igst_amount": "0.00",
+        "line_total": "90958.18"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

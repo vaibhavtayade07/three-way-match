@@ -1,0 +1,65 @@
+{
+  "invoice_file": "009_clean.pdf",
+  "scenario": "clean",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000014",
+  "expected_extracted": {
+    "invoice_number": "JS/26-27/0302",
+    "invoice_date": "2026-11-25",
+    "supplier_gstin": "33ZJHCB3946S1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1021",
+    "irn": "f307590d273e34f98dff7e4c6428da8099f4efbacea67c7d1afcc4f14a3e3e04",
+    "bank_account_number": "547187682062287",
+    "bank_ifsc": "HDFC0089814",
+    "subtotal_taxable": "167076.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "30073.68",
+    "round_off": "0.32",
+    "grand_total": "197150.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "GSK-EX02",
+        "description": "Exhaust Manifold Gasket",
+        "hsn_code": "84841090",
+        "qty": "780",
+        "uom": "NOS",
+        "unit_price": "214.20",
+        "taxable_value": "167076.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "30073.68",
+        "line_total": "197149.68"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

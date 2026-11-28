@@ -1,0 +1,65 @@
+{
+  "invoice_file": "097_missing_po_reference.pdf",
+  "scenario": "missing_po_reference",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000006",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00304",
+    "invoice_date": "2026-11-15",
+    "supplier_gstin": "27GVICW1169T1Z0",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": null,
+    "irn": "5aa98b3b4049bfda5364763de2340fb9b4ea5903744794642d320fd16311f381",
+    "bank_account_number": "820935163201543",
+    "bank_ifsc": "BARB0179451",
+    "subtotal_taxable": "15312.60",
+    "cgst_total": "1378.13",
+    "sgst_total": "1378.13",
+    "igst_total": "0.00",
+    "round_off": "0.14",
+    "grand_total": "18069.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BLT-1050",
+        "description": "Hex Bolt M10x50 HT 8.8",
+        "hsn_code": "73181500",
+        "qty": "1410",
+        "uom": "NOS",
+        "unit_price": "10.86",
+        "taxable_value": "15312.60",
+        "gst_rate": "18",
+        "cgst_amount": "1378.13",
+        "sgst_amount": "1378.13",
+        "igst_amount": "0.00",
+        "line_total": "18068.86"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

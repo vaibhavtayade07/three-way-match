@@ -1,0 +1,99 @@
+{
+  "invoice_file": "069_tax_rate_mismatch.pdf",
+  "scenario": "tax_rate_mismatch",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000024",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00303",
+    "invoice_date": "2026-11-02",
+    "supplier_gstin": "07BSPCQ8701F1Z5",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1081",
+    "irn": "6c3ab85878fab5fd6dbbc8e547387dc644f05df4af981c35168f3ea8bb8b0d3b",
+    "bank_account_number": "958535375393619",
+    "bank_ifsc": "HDFC0532496",
+    "subtotal_taxable": "421001.60",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "111539.09",
+    "round_off": "0.31",
+    "grand_total": "532541.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "CST-FW04",
+        "description": "Flywheel Casting Machined",
+        "hsn_code": "73259999",
+        "qty": "172",
+        "uom": "NOS",
+        "unit_price": "2079.00",
+        "taxable_value": "357588.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "100124.64",
+        "line_total": "457712.64"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CST-BR02",
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "138",
+        "uom": "NOS",
+        "unit_price": "270.40",
+        "taxable_value": "37315.20",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "6716.74",
+        "line_total": "44031.94"
+      },
+      {
+        "line_no": 3,
+        "item_code": "CST-HB01",
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "68",
+        "uom": "NOS",
+        "unit_price": "383.80",
+        "taxable_value": "26098.40",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "4697.71",
+        "line_total": "30796.11"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_RATE_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "TAX_RATE_MISMATCH": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

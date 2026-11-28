@@ -1,0 +1,80 @@
+{
+  "invoice_file": "026_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000001",
+  "expected_extracted": {
+    "invoice_number": "KB0303",
+    "invoice_date": "2026-11-23",
+    "supplier_gstin": "27EXDCV8935C1ZR",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1038",
+    "irn": null,
+    "bank_account_number": "33558126054643",
+    "bank_ifsc": "KKBK0442417",
+    "subtotal_taxable": "549230.50",
+    "cgst_total": "49430.75",
+    "sgst_total": "49430.75",
+    "igst_total": "0.00",
+    "round_off": "0.00",
+    "grand_total": "648092.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Ball Bearing 6304 ZZ",
+        "hsn_code": "84821011",
+        "qty": "1870",
+        "uom": "NOS",
+        "unit_price": "166.65",
+        "taxable_value": "311635.50",
+        "gst_rate": "18",
+        "cgst_amount": "28047.20",
+        "sgst_amount": "28047.20",
+        "igst_amount": "0.00",
+        "line_total": "367729.90"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Taper Roller Bearing 30206",
+        "hsn_code": "84822011",
+        "qty": "610",
+        "uom": "NOS",
+        "unit_price": "389.50",
+        "taxable_value": "237595.00",
+        "gst_rate": "18",
+        "cgst_amount": "21383.55",
+        "sgst_amount": "21383.55",
+        "igst_amount": "0.00",
+        "line_total": "280362.10"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

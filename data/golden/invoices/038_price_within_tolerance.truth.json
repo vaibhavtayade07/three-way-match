@@ -1,0 +1,99 @@
+{
+  "invoice_file": "038_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000008",
+  "expected_extracted": {
+    "invoice_number": "GB/26-27/0303",
+    "invoice_date": "2026-11-18",
+    "supplier_gstin": "29SWKCG8179M1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1050",
+    "irn": null,
+    "bank_account_number": "298235962793859",
+    "bank_ifsc": "BARB0481141",
+    "subtotal_taxable": "203156.50",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "36568.17",
+    "round_off": "0.33",
+    "grand_total": "239725.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Cylindrical Roller Bearing NU206",
+        "hsn_code": "84825000",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "554.19",
+        "taxable_value": "110838.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "19950.84",
+        "line_total": "130788.84"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Ball Bearing 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "400",
+        "uom": "NOS",
+        "unit_price": "147.90",
+        "taxable_value": "59160.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "10648.80",
+        "line_total": "69808.80"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Bronze Bush 25x30x20",
+        "hsn_code": "84833000",
+        "qty": "415",
+        "uom": "NOS",
+        "unit_price": "79.90",
+        "taxable_value": "33158.50",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5968.53",
+        "line_total": "39127.03"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

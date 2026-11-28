@@ -1,0 +1,95 @@
+{
+  "invoice_file": "016_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000016",
+  "expected_extracted": {
+    "invoice_number": "MB0301",
+    "invoice_date": "2026-11-19",
+    "supplier_gstin": "24VULCO8479O1ZP",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1028",
+    "irn": "64f73bb387d080589ab054c24026cdea5b9a2145128edfed863bd39f917c1069",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "586830.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "164312.40",
+    "round_off": "-0.40",
+    "grand_total": "751142.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Brake Disc Rotor 280mm",
+        "hsn_code": "87083000",
+        "qty": "288",
+        "uom": "NOS",
+        "unit_price": "1435.50",
+        "taxable_value": "413424.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "115758.72",
+        "line_total": "529182.72"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "450",
+        "uom": "NOS",
+        "unit_price": "328.60",
+        "taxable_value": "147870.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "41403.60",
+        "line_total": "189273.60"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "38",
+        "uom": "SET",
+        "unit_price": "672.00",
+        "taxable_value": "25536.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "7150.08",
+        "line_total": "32686.08"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

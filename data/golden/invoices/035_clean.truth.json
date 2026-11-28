@@ -1,0 +1,95 @@
+{
+  "invoice_file": "035_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000025",
+  "expected_extracted": {
+    "invoice_number": "SI0303",
+    "invoice_date": "2026-11-22",
+    "supplier_gstin": "19MDSCH9485T1ZE",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1047",
+    "irn": "d076231e171ce761497aa7947d9815df1bcadd49c5f7794e1dd4c786a2eb2618",
+    "bank_account_number": "472014373044564",
+    "bank_ifsc": "HDFC0649468",
+    "subtotal_taxable": "104312.80",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "17001.26",
+    "round_off": "-0.06",
+    "grand_total": "121314.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "STL-CR12",
+        "description": "CRCA STEEL SHEET 1.2MM",
+        "hsn_code": "72091710",
+        "qty": "1070",
+        "uom": "KG",
+        "unit_price": "69.84",
+        "taxable_value": "74728.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "13451.18",
+        "line_total": "88179.98"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CRT-5PLY",
+        "description": "Five Ply Corrugated Carton",
+        "hsn_code": "48191010",
+        "qty": "730",
+        "uom": "NOS",
+        "unit_price": "32.32",
+        "taxable_value": "23593.60",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "2831.23",
+        "line_total": "26424.83"
+      },
+      {
+        "line_no": 3,
+        "item_code": "GLV-NT01",
+        "description": "Nitrile Coated Safety Gloves",
+        "hsn_code": "61161000",
+        "qty": "130",
+        "uom": "SET",
+        "unit_price": "46.08",
+        "taxable_value": "5990.40",
+        "gst_rate": "12",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "718.85",
+        "line_total": "6709.25"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

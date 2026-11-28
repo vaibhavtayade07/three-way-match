@@ -1,0 +1,69 @@
+{
+  "invoice_file": "066_tax_rate_mismatch.pdf",
+  "scenario": "tax_rate_mismatch",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000016",
+  "expected_extracted": {
+    "invoice_number": "MB0303",
+    "invoice_date": "2026-11-19",
+    "supplier_gstin": "24VULCO8479O1ZP",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1078",
+    "irn": "0926eff57d4585ae27cc4306d435f132f40ddb1d7fcb3d48f729d860030c6adb",
+    "bank_account_number": "72097696163791",
+    "bank_ifsc": "HDFC0259947",
+    "subtotal_taxable": "43904.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "7902.72",
+    "round_off": "0.28",
+    "grand_total": "51807.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "70",
+        "uom": "SET",
+        "unit_price": "627.20",
+        "taxable_value": "43904.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "7902.72",
+        "line_total": "51806.72"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_RATE_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "TAX_RATE_MISMATCH": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

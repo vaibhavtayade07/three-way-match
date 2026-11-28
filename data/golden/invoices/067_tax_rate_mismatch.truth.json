@@ -1,0 +1,99 @@
+{
+  "invoice_file": "067_tax_rate_mismatch.pdf",
+  "scenario": "tax_rate_mismatch",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000002",
+  "expected_extracted": {
+    "invoice_number": "PB/26-27/0303",
+    "invoice_date": "2026-11-14",
+    "supplier_gstin": "27ARGCW8928N1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1079",
+    "irn": "f89bc437e536ca15c024fd2287b21cc915fe06961751b70528cbcc60229bb876",
+    "bank_account_number": "313227315904940",
+    "bank_ifsc": "ICIC0471029",
+    "subtotal_taxable": "360165.60",
+    "cgst_total": "36642.38",
+    "sgst_total": "36642.38",
+    "igst_total": "0.00",
+    "round_off": "-0.36",
+    "grand_total": "433450.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BDS-2800",
+        "description": "Brake Disc Rotor 280mm",
+        "hsn_code": "87083000",
+        "qty": "192",
+        "uom": "NOS",
+        "unit_price": "1435.50",
+        "taxable_value": "275616.00",
+        "gst_rate": "18",
+        "cgst_amount": "24805.44",
+        "sgst_amount": "24805.44",
+        "igst_amount": "0.00",
+        "line_total": "325226.88"
+      },
+      {
+        "line_no": 2,
+        "item_code": "BPD-R210",
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "26",
+        "uom": "SET",
+        "unit_price": "509.60",
+        "taxable_value": "13249.60",
+        "gst_rate": "28",
+        "cgst_amount": "1854.94",
+        "sgst_amount": "1854.94",
+        "igst_amount": "0.00",
+        "line_total": "16959.48"
+      },
+      {
+        "line_no": 3,
+        "item_code": "BHS-0450",
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "230",
+        "uom": "NOS",
+        "unit_price": "310.00",
+        "taxable_value": "71300.00",
+        "gst_rate": "28",
+        "cgst_amount": "9982.00",
+        "sgst_amount": "9982.00",
+        "igst_amount": "0.00",
+        "line_total": "91264.00"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "TAX_RATE_MISMATCH"
+  ],
+  "expected_exception_severities": {
+    "TAX_RATE_MISMATCH": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

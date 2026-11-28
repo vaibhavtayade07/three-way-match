@@ -1,0 +1,69 @@
+{
+  "invoice_file": "100_amount_above_cap.pdf",
+  "scenario": "amount_above_cap",
+  "layout": "D",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000003",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00307",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "27IEGCY5514D1ZX",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1100",
+    "irn": null,
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "1133730.00",
+    "cgst_total": "102035.70",
+    "sgst_total": "102035.70",
+    "igst_total": "0.00",
+    "round_off": "-0.40",
+    "grand_total": "1337801.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "390",
+        "uom": "NOS",
+        "unit_price": "2907.00",
+        "taxable_value": "1133730.00",
+        "gst_rate": "18",
+        "cgst_amount": "102035.70",
+        "sgst_amount": "102035.70",
+        "igst_amount": "0.00",
+        "line_total": "1337801.40"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "AMOUNT_ABOVE_CAP"
+  ],
+  "expected_exception_severities": {
+    "AMOUNT_ABOVE_CAP": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

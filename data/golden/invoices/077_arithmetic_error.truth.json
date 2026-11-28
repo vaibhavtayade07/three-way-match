@@ -1,0 +1,99 @@
+{
+  "invoice_file": "077_arithmetic_error.pdf",
+  "scenario": "arithmetic_error",
+  "layout": "A",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000012",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00304",
+    "invoice_date": "2026-11-07",
+    "supplier_gstin": "33AXXCI8201Y1Z3",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1089",
+    "irn": "35a40add9e846345087770b2f4fb5cff45671d08d76625efae7dc1cac13ee17c",
+    "bank_account_number": "119817737461359",
+    "bank_ifsc": "ICIC0532342",
+    "subtotal_taxable": "464717.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "83649.06",
+    "round_off": "-0.06",
+    "grand_total": "548367.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "WHN-TL02",
+        "description": "Tail Lamp Wiring Harness",
+        "hsn_code": "85443000",
+        "qty": "222",
+        "uom": "NOS",
+        "unit_price": "672.00",
+        "taxable_value": "149184.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "26853.12",
+        "line_total": "176037.12"
+      },
+      {
+        "line_no": 2,
+        "item_code": "FUS-1015",
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "475",
+        "uom": "NOS",
+        "unit_price": "4.28",
+        "taxable_value": "2033.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "365.94",
+        "line_total": "2398.94"
+      },
+      {
+        "line_no": 3,
+        "item_code": "WHN-MN01",
+        "description": "MAIN WIRING HARNESS LHD",
+        "hsn_code": "85443000",
+        "qty": "110",
+        "uom": "NOS",
+        "unit_price": "2850.00",
+        "taxable_value": "313500.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "56430.00",
+        "line_total": "369930.00"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "ARITHMETIC_ERROR"
+  ],
+  "expected_exception_severities": {
+    "ARITHMETIC_ERROR": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

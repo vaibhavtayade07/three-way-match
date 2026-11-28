@@ -1,0 +1,99 @@
+{
+  "invoice_file": "043_price_within_tolerance.pdf",
+  "scenario": "price_within_tolerance",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000013",
+  "expected_extracted": {
+    "invoice_number": "SF0302",
+    "invoice_date": "2026-11-13",
+    "supplier_gstin": "33TGECL2646R1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1055",
+    "irn": "795ef338b1e6d3791e8b2e376bd54661b85a99834d184474a7cf48dce22c8bef",
+    "bank_account_number": "674358522633937",
+    "bank_ifsc": "KKBK0963110",
+    "subtotal_taxable": "31613.20",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "5690.38",
+    "round_off": "0.42",
+    "grand_total": "37304.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "SCR-0516",
+        "description": "Socket Head Cap Screw M5x16 OEM",
+        "hsn_code": "73181500",
+        "qty": "200",
+        "uom": "NOS",
+        "unit_price": "3.48",
+        "taxable_value": "696.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "125.28",
+        "line_total": "821.28"
+      },
+      {
+        "line_no": 2,
+        "item_code": "WSH-0800",
+        "description": "Plain Washer M8",
+        "hsn_code": "73182200",
+        "qty": "1160",
+        "uom": "NOS",
+        "unit_price": "0.95",
+        "taxable_value": "1102.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "198.36",
+        "line_total": "1300.36"
+      },
+      {
+        "line_no": 3,
+        "item_code": "STD-1260",
+        "description": "WHEEL STUD M12X60",
+        "hsn_code": "73181900",
+        "qty": "1230",
+        "uom": "NOS",
+        "unit_price": "24.24",
+        "taxable_value": "29815.20",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5366.74",
+        "line_total": "35181.94"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "PRICE_VARIANCE"
+  ],
+  "expected_exception_severities": {
+    "PRICE_VARIANCE": "minor"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "APPROVE_WITH_NOTE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

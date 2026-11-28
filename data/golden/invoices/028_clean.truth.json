@@ -1,0 +1,95 @@
+{
+  "invoice_file": "028_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000023",
+  "expected_extracted": {
+    "invoice_number": "NB/26-27/0302",
+    "invoice_date": "2026-11-03",
+    "supplier_gstin": "07VWPCE3111J1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1040",
+    "irn": null,
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "546128.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "152915.84",
+    "round_off": "0.16",
+    "grand_total": "699044.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "150",
+        "uom": "SET",
+        "unit_price": "646.40",
+        "taxable_value": "96960.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "27148.80",
+        "line_total": "124108.80"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "1280",
+        "uom": "NOS",
+        "unit_price": "300.70",
+        "taxable_value": "384896.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "107770.88",
+        "line_total": "492666.88"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Rear Brake Shoe Set",
+        "hsn_code": "87083000",
+        "qty": "120",
+        "uom": "SET",
+        "unit_price": "535.60",
+        "taxable_value": "64272.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "17996.16",
+        "line_total": "82268.16"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

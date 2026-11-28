@@ -1,0 +1,80 @@
+{
+  "invoice_file": "034_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000014",
+  "expected_extracted": {
+    "invoice_number": "JS/26-27/0303",
+    "invoice_date": "2026-11-06",
+    "supplier_gstin": "33ZJHCB3946S1ZV",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1046",
+    "irn": "ebdf672eb231645ae36f2e1e4de1e90c80621db212f19d54dbcecc24b35c4700",
+    "bank_account_number": "547187682062287",
+    "bank_ifsc": "HDFC0089814",
+    "subtotal_taxable": "62031.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "11165.58",
+    "round_off": "0.42",
+    "grand_total": "73197.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "RUBBER RADIATOR HOSE 25MM",
+        "hsn_code": "40093100",
+        "qty": "400",
+        "uom": "MTR",
+        "unit_price": "145.60",
+        "taxable_value": "58240.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "10483.20",
+        "line_total": "68723.20"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Nitrile O Ring 32x2",
+        "hsn_code": "40169320",
+        "qty": "850",
+        "uom": "NOS",
+        "unit_price": "4.46",
+        "taxable_value": "3791.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "682.38",
+        "line_total": "4473.38"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

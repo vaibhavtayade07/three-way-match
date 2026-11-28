@@ -1,0 +1,84 @@
+{
+  "invoice_file": "094_missing_po.pdf",
+  "scenario": "missing_po",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000024",
+  "expected_extracted": {
+    "invoice_number": "INV-2026-00304",
+    "invoice_date": "2026-11-22",
+    "supplier_gstin": "07BSPCQ8701F1Z5",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-9093",
+    "irn": null,
+    "bank_account_number": "958535375393619",
+    "bank_ifsc": "HDFC0532496",
+    "subtotal_taxable": "154240.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "27763.20",
+    "round_off": "-0.20",
+    "grand_total": "182003.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Cylindrical Roller Bearing NU206",
+        "hsn_code": "84825000",
+        "qty": "238",
+        "uom": "NOS",
+        "unit_price": "520.00",
+        "taxable_value": "123760.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "22276.80",
+        "line_total": "146036.80"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Wheel Stud M12x60",
+        "hsn_code": "73181900",
+        "qty": "1270",
+        "uom": "NOS",
+        "unit_price": "24.00",
+        "taxable_value": "30480.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "5486.40",
+        "line_total": "35966.40"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "MISSING_PO"
+  ],
+  "expected_exception_severities": {
+    "MISSING_PO": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "REJECT_RECOMMENDED",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

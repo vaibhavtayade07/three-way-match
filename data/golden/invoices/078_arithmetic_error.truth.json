@@ -1,0 +1,84 @@
+{
+  "invoice_file": "078_arithmetic_error.pdf",
+  "scenario": "arithmetic_error",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000023",
+  "expected_extracted": {
+    "invoice_number": "NB/26-27/0304",
+    "invoice_date": "2026-11-18",
+    "supplier_gstin": "07VWPCE3111J1ZU",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1090",
+    "irn": null,
+    "bank_account_number": "828378534972608",
+    "bank_ifsc": "ICIC0061324",
+    "subtotal_taxable": "408422.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "114358.16",
+    "round_off": "-0.16",
+    "grand_total": "522780.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "Front Brake Pad Set",
+        "hsn_code": "87083000",
+        "qty": "110",
+        "uom": "SET",
+        "unit_price": "646.40",
+        "taxable_value": "71204.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "19937.12",
+        "line_total": "91141.12"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Brake Hose Assembly 450mm",
+        "hsn_code": "87083000",
+        "qty": "1110",
+        "uom": "NOS",
+        "unit_price": "303.80",
+        "taxable_value": "337218.00",
+        "gst_rate": "28",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "94421.04",
+        "line_total": "431639.04"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "ARITHMETIC_ERROR"
+  ],
+  "expected_exception_severities": {
+    "ARITHMETIC_ERROR": "major"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

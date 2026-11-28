@@ -1,0 +1,69 @@
+{
+  "invoice_file": "087_bank_detail_change.pdf",
+  "scenario": "bank_detail_change",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000022",
+  "expected_extracted": {
+    "invoice_number": "SB0306",
+    "invoice_date": "2026-11-05",
+    "supplier_gstin": "09GMBCF6209A1Z8",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1094",
+    "irn": "d424ded5edecb75d0f78db11fb3f248e227f291a0fefadb9951981f51909f242",
+    "bank_account_number": "882449047631081",
+    "bank_ifsc": "ICIC0645710",
+    "subtotal_taxable": "238525.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "42934.50",
+    "round_off": "0.50",
+    "grand_total": "281460.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "BRG-6205",
+        "description": "Ball Bearing 6205 2RS",
+        "hsn_code": "84821011",
+        "qty": "1750",
+        "uom": "NOS",
+        "unit_price": "136.30",
+        "taxable_value": "238525.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "42934.50",
+        "line_total": "281459.50"
+      }
+    ]
+  },
+  "expected_exceptions": [
+    "BANK_DETAIL_CHANGE"
+  ],
+  "expected_exception_severities": {
+    "BANK_DETAIL_CHANGE": "critical"
+  },
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L3": {
+      "outcome": "HOLD_FOR_REVIEW",
+      "auto_execute": false,
+      "needs_human": true
+    }
+  }
+}

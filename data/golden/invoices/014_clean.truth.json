@@ -1,0 +1,80 @@
+{
+  "invoice_file": "014_clean.pdf",
+  "scenario": "clean",
+  "layout": "B",
+  "has_qr": false,
+  "vendor_id": "00000000-0000-4000-8000-000000000019",
+  "expected_extracted": {
+    "invoice_number": "MA0301",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "06VNLCN6735O1ZF",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1026",
+    "irn": null,
+    "bank_account_number": "735736494916195",
+    "bank_ifsc": "BARB0056802",
+    "subtotal_taxable": "478616.75",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "86151.02",
+    "round_off": "0.23",
+    "grand_total": "564768.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "TAIL LAMP WIRING HARNESS",
+        "hsn_code": "85443000",
+        "qty": "770",
+        "uom": "NOS",
+        "unit_price": "620.80",
+        "taxable_value": "478016.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "86042.88",
+        "line_total": "564058.88"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "BLADE FUSE 15A",
+        "hsn_code": "85361010",
+        "qty": "135",
+        "uom": "NOS",
+        "unit_price": "4.45",
+        "taxable_value": "600.75",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "108.14",
+        "line_total": "708.89"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

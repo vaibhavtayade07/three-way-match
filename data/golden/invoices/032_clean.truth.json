@@ -1,0 +1,95 @@
+{
+  "invoice_file": "032_clean.pdf",
+  "scenario": "clean",
+  "layout": "D",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000017",
+  "expected_extracted": {
+    "invoice_number": "JC/26-27/0302",
+    "invoice_date": "2026-11-09",
+    "supplier_gstin": "24SHACC0964H1Z3",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1044",
+    "irn": "360ead4d6df146afca5eab8f67897996fafb893ccb49192be8f6688437717713",
+    "bank_account_number": null,
+    "bank_ifsc": null,
+    "subtotal_taxable": "524370.80",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "94386.74",
+    "round_off": "0.46",
+    "grand_total": "618758.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": null,
+        "description": "SG Iron Bracket Casting",
+        "hsn_code": "73259910",
+        "qty": "398",
+        "uom": "NOS",
+        "unit_price": "262.60",
+        "taxable_value": "104514.80",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "18812.66",
+        "line_total": "123327.46"
+      },
+      {
+        "line_no": 2,
+        "item_code": null,
+        "description": "Aluminium Gearbox Housing",
+        "hsn_code": "76169990",
+        "qty": "132",
+        "uom": "NOS",
+        "unit_price": "1887.00",
+        "taxable_value": "249084.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "44835.12",
+        "line_total": "293919.12"
+      },
+      {
+        "line_no": 3,
+        "item_code": null,
+        "description": "Grey Iron Hub Casting",
+        "hsn_code": "73251000",
+        "qty": "428",
+        "uom": "NOS",
+        "unit_price": "399.00",
+        "taxable_value": "170772.00",
+        "gst_rate": "18",
+        "cgst_amount": "0.00",
+        "sgst_amount": "0.00",
+        "igst_amount": "30738.96",
+        "line_total": "201510.96"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "invoice_file": "015_clean.pdf",
+  "scenario": "clean",
+  "layout": "C",
+  "has_qr": true,
+  "vendor_id": "00000000-0000-4000-8000-000000000005",
+  "expected_extracted": {
+    "invoice_number": "RA/26-27/0301",
+    "invoice_date": "2026-11-26",
+    "supplier_gstin": "27VHYCJ1307H1ZC",
+    "buyer_gstin": "27UDACX4506H1ZO",
+    "place_of_supply_state_code": "27",
+    "po_reference": "PO-2026-1027",
+    "irn": "a05814d32feb3e719e01fcd3fe22a4248ac9ed336de7daecd3ada8b4f2222d3b",
+    "bank_account_number": "510502416755513",
+    "bank_ifsc": "HDFC0398591",
+    "subtotal_taxable": "318122.50",
+    "cgst_total": "28631.03",
+    "sgst_total": "28631.03",
+    "igst_total": "0.00",
+    "round_off": "0.44",
+    "grand_total": "375385.00",
+    "lines": [
+      {
+        "line_no": 1,
+        "item_code": "WHN-MN01",
+        "description": "Main Wiring Harness LHD",
+        "hsn_code": "85443000",
+        "qty": "108",
+        "uom": "NOS",
+        "unit_price": "2907.00",
+        "taxable_value": "313956.00",
+        "gst_rate": "18",
+        "cgst_amount": "28256.04",
+        "sgst_amount": "28256.04",
+        "igst_amount": "0.00",
+        "line_total": "370468.08"
+      },
+      {
+        "line_no": 2,
+        "item_code": "CBL-2510",
+        "description": "PVC Insulated Cable 2.5 sq mm Std Pack",
+        "hsn_code": "85444999",
+        "qty": "185",
+        "uom": "MTR",
+        "unit_price": "19.61",
+        "taxable_value": "3627.85",
+        "gst_rate": "18",
+        "cgst_amount": "326.51",
+        "sgst_amount": "326.51",
+        "igst_amount": "0.00",
+        "line_total": "4280.87"
+      },
+      {
+        "line_no": 3,
+        "item_code": "FUS-1015",
+        "description": "Blade Fuse 15A",
+        "hsn_code": "85361010",
+        "qty": "135",
+        "uom": "NOS",
+        "unit_price": "3.99",
+        "taxable_value": "538.65",
+        "gst_rate": "18",
+        "cgst_amount": "48.48",
+        "sgst_amount": "48.48",
+        "igst_amount": "0.00",
+        "line_total": "635.61"
+      }
+    ]
+  },
+  "expected_exceptions": [],
+  "expected_exception_severities": {},
+  "expected_decision": {
+    "L0": {
+      "outcome": "OBSERVED",
+      "auto_execute": false,
+      "needs_human": false
+    },
+    "L1": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": false,
+      "needs_human": true
+    },
+    "L2": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    },
+    "L3": {
+      "outcome": "AUTO_APPROVE",
+      "auto_execute": true,
+      "needs_human": false
+    }
+  }
+}
