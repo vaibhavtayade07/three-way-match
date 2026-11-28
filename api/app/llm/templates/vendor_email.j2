@@ -1,0 +1,16 @@
+Dear {{ vendor_name }} team,
+
+Thank you for invoice {{ invoice_number }} dated {{ invoice_date }} for Rs. {{ grand_total }}. Before we can process it, we need your help with the following:
+
+{% for e in exceptions if e.severity != "info" %}
+{{ loop.index }}. {{ e.code | replace("_", " ") | title }}: {{ e.message }}
+{% endfor %}
+
+{% if has_bank_change %}
+For your security we cannot accept changes to bank details by invoice or email. Please call us on the number in our vendor records to confirm, and we will update them through our verification process.
+
+{% endif %}
+Please send a corrected invoice or a credit note as applicable, quoting {% if po_numbers %}{{ po_numbers }}{% else %}our purchase order number{% endif %}.
+
+Regards,
+Accounts Payable, Sahyadri Auto Components

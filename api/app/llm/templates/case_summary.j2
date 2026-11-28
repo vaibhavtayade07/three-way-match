@@ -1,0 +1,9 @@
+Invoice {{ invoice_number }} from {{ vendor_name }} for Rs. {{ grand_total }}{% if po_numbers %} against {{ po_numbers }}{% endif %}.
+{% if not exceptions %}
+All {{ line_count }} line(s) agree with the purchase order and goods receipt; price, quantity and GST all match.
+{% elif blocking_count == 0 %}
+All {{ line_count }} line(s) match; only informational notes were raised ({{ exception_codes }}).
+{% else %}
+{{ matched_count }} of {{ line_count }} line(s) matched a PO line; {{ blocking_count }} issue(s) need attention: {{ exception_codes }}.
+{% endif %}
+Decision: {{ decision_outcome }} at autonomy {{ autonomy_level }}. {{ decision_reason }}

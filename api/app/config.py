@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://localhost:11434"
     ollama_model: str = "llama3.1:8b"
 
-    database_url: str = "postgresql+psycopg://twm:twm@localhost:5434/twm"
+    database_url: str = "postgresql+psycopg://twm:twm@127.0.0.1:5434/twm"
 
     session_secret: str = Field(default="dev-only-change-me", repr=False)
     demo_mode: bool = True
@@ -41,6 +41,8 @@ class Settings(BaseSettings):
     pii_use_ner: bool = False
     cookie_secure: bool = False
     run_graph_inline: bool = False  # tests: run the graph synchronously in the request
+    agent_owner_email: str = "owner@demo.local"
+    default_autonomy_level: str = "L1"
 
     langfuse_host: str = ""
     langfuse_public_key: str = ""

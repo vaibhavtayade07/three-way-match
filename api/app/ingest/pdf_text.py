@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import io
 from dataclasses import dataclass, field
+from typing import Any
+
+WordBox = dict[str, Any]  # page coordinates from pdfplumber (layout only, never money)
 
 
 @dataclass
@@ -14,7 +17,7 @@ class PdfText:
     pages: int
     width: float = 0.0
     height: float = 0.0
-    words: list[dict[str, float | str]] = field(default_factory=list)
+    words: list[WordBox] = field(default_factory=list)
 
 
 def extract_text(pdf_bytes: bytes) -> PdfText:
@@ -22,7 +25,7 @@ def extract_text(pdf_bytes: bytes) -> PdfText:
     import pdfplumber
 
     texts: list[str] = []
-    words: list[dict[str, float | str]] = []
+    words: list[WordBox] = []
     width = height = 0.0
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
         for page_no, page in enumerate(pdf.pages):
@@ -40,7 +43,7 @@ def extract_text(pdf_bytes: bytes) -> PdfText:
     return PdfText(text=text, pages=pages, width=width, height=height, words=words)
 
 
-def find_boxes(words: list[dict[str, float | str]], value: str) -> list[dict[str, float | str]]:
+def find_boxes(words: list[WordBox], value: str) -> list[WordBox]:
     """Return word boxes whose text equals one of the tokens of ``value`` (first match each)."""
     tokens = [t for t in value.split() if t]
     if not tokens:

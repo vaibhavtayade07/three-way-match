@@ -1,0 +1,18 @@
+{% set c = e.code %}
+{% if c == "PRICE_VARIANCE" %}The unit price differs from the PO. {{ e.message }}{% if e.severity == "minor" %} This is within tolerance, so it can be accepted with a note.{% else %} This is outside tolerance; ask the supplier for a credit note or a corrected invoice.{% endif %}
+{% elif c == "QTY_OVER_BILLED" %}{{ e.message }} Only pay for what was received and accepted; ask for a corrected invoice.
+{% elif c == "PARTIAL_DELIVERY" %}{{ e.message }} No action needed; the balance should be invoiced after it arrives.
+{% elif c == "REJECTED_GOODS_BILLED" %}{{ e.message }} Rejected goods must not be paid; request a credit note for the rejected quantity.
+{% elif c == "TAX_RATE_MISMATCH" %}{{ e.message }} Input tax credit is at risk; the supplier must reissue with the PO rate.
+{% elif c == "TAX_SPLIT_ERROR" %}{{ e.message }} The supplier must reissue the invoice with the correct tax type.
+{% elif c == "ARITHMETIC_ERROR" %}{{ e.message }}{% if e.severity == "minor" %} The difference is within the rounding tolerance.{% else %} Ask the supplier to correct the totals.{% endif %}
+{% elif c == "QR_TEXT_MISMATCH" %}{{ e.message }} The signed e-invoice data wins; confirm which values are right before paying.
+{% elif c == "UNMATCHED_LINE" %}{{ e.message }} Use "Edit match" to link it to the right PO line, or reject.
+{% elif c == "MISSING_GRN" %}{{ e.message }} Check with stores whether the goods have arrived before paying.
+{% elif c == "MISSING_PO" %}{{ e.message }} Without a PO this invoice cannot be paid; reject or ask procurement to raise a PO.
+{% elif c == "DUPLICATE_INVOICE" %}{{ e.message }} Paying it again would double-pay the supplier; reject unless it is clearly a different invoice.
+{% elif c == "VENDOR_MISMATCH" %}{{ e.message }} Confirm the supplier's identity before any payment.
+{% elif c == "BANK_DETAIL_CHANGE" %}{{ e.message }} Do not pay to the new account until the vendor master is updated through the verified process.
+{% elif c == "EXTRACTION_UNCERTAIN" %}{{ e.message }} Check the document fields by hand before deciding.
+{% elif c == "AMOUNT_ABOVE_CAP" %}{{ e.message }} The AP owner must approve invoices of this size personally.
+{% else %}{{ e.message }}{% endif %}

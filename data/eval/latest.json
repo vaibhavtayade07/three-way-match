@@ -1,0 +1,3415 @@
+{
+  "header": {
+    "date": "2026-11-28 19:08 UTC",
+    "git_sha": "cf2b0f9",
+    "mode": "mock",
+    "provider": "mock",
+    "model": "mock-deterministic-v1",
+    "prompt_versions": {
+      "disambiguate_line": "1.0.0",
+      "extract_invoice": "1.1.0",
+      "write_case_summary": "1.0.0",
+      "write_vendor_email": "1.0.0"
+    },
+    "policy_version": 1,
+    "policy_hash": "8791088b33ee",
+    "invoices": 100
+  },
+  "extraction": {
+    "field_accuracy": {
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "supplier_gstin": 1.0,
+      "buyer_gstin": 1.0,
+      "place_of_supply_state_code": 1.0,
+      "po_reference": 1.0,
+      "irn": 1.0,
+      "bank_account_number": 1.0,
+      "bank_ifsc": 1.0,
+      "subtotal_taxable": 1.0,
+      "cgst_total": 1.0,
+      "sgst_total": 1.0,
+      "igst_total": 1.0,
+      "round_off": 1.0,
+      "grand_total": 1.0,
+      "line.item_code": 1.0,
+      "line.description": 1.0,
+      "line.hsn_code": 1.0,
+      "line.qty": 1.0,
+      "line.uom": 1.0,
+      "line.unit_price": 1.0,
+      "line.taxable_value": 1.0,
+      "line.gst_rate": 1.0,
+      "line.cgst_amount": 1.0,
+      "line.sgst_amount": 1.0,
+      "line.igst_amount": 1.0,
+      "line.line_total": 1.0
+    },
+    "invoice_exact_match_rate": 1.0
+  },
+  "exceptions": {
+    "PRICE_VARIANCE": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14
+    },
+    "QTY_OVER_BILLED": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    },
+    "PARTIAL_DELIVERY": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    "REJECTED_GOODS_BILLED": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "TAX_RATE_MISMATCH": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "TAX_SPLIT_ERROR": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "ARITHMETIC_ERROR": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "QR_TEXT_MISMATCH": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0
+    },
+    "UNMATCHED_LINE": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0
+    },
+    "MISSING_GRN": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0
+    },
+    "MISSING_PO": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3
+    },
+    "DUPLICATE_INVOICE": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "VENDOR_MISMATCH": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3
+    },
+    "BANK_DETAIL_CHANGE": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "EXTRACTION_UNCERTAIN": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0
+    },
+    "AMOUNT_ABOVE_CAP": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    }
+  },
+  "confusion": {
+    "AMOUNT_ABOVE_CAP": {
+      "detected": 2
+    },
+    "ARITHMETIC_ERROR": {
+      "detected": 4
+    },
+    "BANK_DETAIL_CHANGE": {
+      "detected": 4
+    },
+    "DUPLICATE_INVOICE": {
+      "detected": 5
+    },
+    "MISSING_PO": {
+      "detected": 3
+    },
+    "PARTIAL_DELIVERY": {
+      "detected": 6
+    },
+    "PRICE_VARIANCE": {
+      "detected": 14
+    },
+    "QTY_OVER_BILLED": {
+      "detected": 11
+    },
+    "REJECTED_GOODS_BILLED": {
+      "detected": 4
+    },
+    "TAX_RATE_MISMATCH": {
+      "detected": 5
+    },
+    "TAX_SPLIT_ERROR": {
+      "detected": 5
+    },
+    "VENDOR_MISMATCH": {
+      "detected": 3
+    }
+  },
+  "decision_accuracy": {
+    "L0": 1.0,
+    "L1": 1.0,
+    "L2": 1.0,
+    "L3": 1.0
+  },
+  "false_auto_approval": {
+    "count": 0,
+    "cases_needing_human": 200,
+    "rate": 0.0,
+    "by_level": {}
+  },
+  "critical_recall": 1.0,
+  "latency_ms": {
+    "median": 282.9052499946556,
+    "p95": 379.9758999957703
+  },
+  "usage": {
+    "calls": 100,
+    "failures": 0,
+    "tokens_in": 44265,
+    "tokens_out": 40377,
+    "cost_total": 0.0,
+    "cost_per_invoice": 0.0
+  },
+  "invoices": [
+    {
+      "file": "001_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 780.3
+    },
+    {
+      "file": "002_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 365.1
+    },
+    {
+      "file": "003_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 284.8
+    },
+    {
+      "file": "004_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 260.2
+    },
+    {
+      "file": "005_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 322.5
+    },
+    {
+      "file": "006_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 308.9
+    },
+    {
+      "file": "007_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 324.7
+    },
+    {
+      "file": "008_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 281.5
+    },
+    {
+      "file": "009_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 282.5
+    },
+    {
+      "file": "010_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 251.5
+    },
+    {
+      "file": "011_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 317.2
+    },
+    {
+      "file": "012_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 328.4
+    },
+    {
+      "file": "013_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 401.7
+    },
+    {
+      "file": "014_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 326.8
+    },
+    {
+      "file": "015_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 335.1
+    },
+    {
+      "file": "016_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 298.8
+    },
+    {
+      "file": "017_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 310.1
+    },
+    {
+      "file": "018_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 289.6
+    },
+    {
+      "file": "019_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 334.6
+    },
+    {
+      "file": "020_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 315.4
+    },
+    {
+      "file": "021_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 317.8
+    },
+    {
+      "file": "022_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 315.8
+    },
+    {
+      "file": "023_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 273.4
+    },
+    {
+      "file": "024_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 401.4
+    },
+    {
+      "file": "025_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 314.6
+    },
+    {
+      "file": "026_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 293.0
+    },
+    {
+      "file": "027_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 372.1
+    },
+    {
+      "file": "028_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 289.8
+    },
+    {
+      "file": "029_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 278.7
+    },
+    {
+      "file": "030_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 300.7
+    },
+    {
+      "file": "031_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 283.0
+    },
+    {
+      "file": "032_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 295.8
+    },
+    {
+      "file": "033_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 296.3
+    },
+    {
+      "file": "034_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 288.5
+    },
+    {
+      "file": "035_clean.pdf",
+      "scenario": "clean",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 396.6
+    },
+    {
+      "file": "036_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 275.3
+    },
+    {
+      "file": "037_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 257.7
+    },
+    {
+      "file": "038_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 274.1
+    },
+    {
+      "file": "039_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 276.5
+    },
+    {
+      "file": "040_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 286.6
+    },
+    {
+      "file": "041_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 294.8
+    },
+    {
+      "file": "042_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 297.9
+    },
+    {
+      "file": "043_price_within_tolerance.pdf",
+      "scenario": "price_within_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 284.0
+    },
+    {
+      "file": "044_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 271.9
+    },
+    {
+      "file": "045_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 357.2
+    },
+    {
+      "file": "046_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 279.1
+    },
+    {
+      "file": "047_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 279.7
+    },
+    {
+      "file": "048_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 262.8
+    },
+    {
+      "file": "049_price_above_tolerance.pdf",
+      "scenario": "price_above_tolerance",
+      "expected": [
+        "PRICE_VARIANCE"
+      ],
+      "predicted": [
+        "PRICE_VARIANCE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 306.3
+    },
+    {
+      "file": "050_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 273.6
+    },
+    {
+      "file": "051_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 272.7
+    },
+    {
+      "file": "052_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 276.2
+    },
+    {
+      "file": "053_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 261.7
+    },
+    {
+      "file": "054_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 292.3
+    },
+    {
+      "file": "055_qty_over_billed.pdf",
+      "scenario": "qty_over_billed",
+      "expected": [
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 378.8
+    },
+    {
+      "file": "056_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 238.6
+    },
+    {
+      "file": "057_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 268.9
+    },
+    {
+      "file": "058_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 287.7
+    },
+    {
+      "file": "059_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 238.7
+    },
+    {
+      "file": "060_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 245.3
+    },
+    {
+      "file": "061_partial_delivery.pdf",
+      "scenario": "partial_delivery",
+      "expected": [
+        "PARTIAL_DELIVERY"
+      ],
+      "predicted": [
+        "PARTIAL_DELIVERY"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 267.7
+    },
+    {
+      "file": "062_rejected_goods_billed.pdf",
+      "scenario": "rejected_goods_billed",
+      "expected": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "predicted": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 286.6
+    },
+    {
+      "file": "063_rejected_goods_billed.pdf",
+      "scenario": "rejected_goods_billed",
+      "expected": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "predicted": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 291.6
+    },
+    {
+      "file": "064_rejected_goods_billed.pdf",
+      "scenario": "rejected_goods_billed",
+      "expected": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "predicted": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 248.3
+    },
+    {
+      "file": "065_rejected_goods_billed.pdf",
+      "scenario": "rejected_goods_billed",
+      "expected": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "predicted": [
+        "REJECTED_GOODS_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 280.3
+    },
+    {
+      "file": "066_tax_rate_mismatch.pdf",
+      "scenario": "tax_rate_mismatch",
+      "expected": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "predicted": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 268.5
+    },
+    {
+      "file": "067_tax_rate_mismatch.pdf",
+      "scenario": "tax_rate_mismatch",
+      "expected": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "predicted": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 380.0
+    },
+    {
+      "file": "068_tax_rate_mismatch.pdf",
+      "scenario": "tax_rate_mismatch",
+      "expected": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "predicted": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 247.2
+    },
+    {
+      "file": "069_tax_rate_mismatch.pdf",
+      "scenario": "tax_rate_mismatch",
+      "expected": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "predicted": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 295.5
+    },
+    {
+      "file": "070_tax_rate_mismatch.pdf",
+      "scenario": "tax_rate_mismatch",
+      "expected": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "predicted": [
+        "TAX_RATE_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 287.5
+    },
+    {
+      "file": "071_tax_split_error.pdf",
+      "scenario": "tax_split_error",
+      "expected": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "predicted": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 271.6
+    },
+    {
+      "file": "072_tax_split_error.pdf",
+      "scenario": "tax_split_error",
+      "expected": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "predicted": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 290.0
+    },
+    {
+      "file": "073_tax_split_error.pdf",
+      "scenario": "tax_split_error",
+      "expected": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "predicted": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 306.5
+    },
+    {
+      "file": "074_tax_split_error.pdf",
+      "scenario": "tax_split_error",
+      "expected": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "predicted": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 277.9
+    },
+    {
+      "file": "075_tax_split_error.pdf",
+      "scenario": "tax_split_error",
+      "expected": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "predicted": [
+        "TAX_SPLIT_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 288.2
+    },
+    {
+      "file": "076_arithmetic_error.pdf",
+      "scenario": "arithmetic_error",
+      "expected": [
+        "ARITHMETIC_ERROR"
+      ],
+      "predicted": [
+        "ARITHMETIC_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 276.7
+    },
+    {
+      "file": "077_arithmetic_error.pdf",
+      "scenario": "arithmetic_error",
+      "expected": [
+        "ARITHMETIC_ERROR"
+      ],
+      "predicted": [
+        "ARITHMETIC_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 411.0
+    },
+    {
+      "file": "078_arithmetic_error.pdf",
+      "scenario": "arithmetic_error",
+      "expected": [
+        "ARITHMETIC_ERROR"
+      ],
+      "predicted": [
+        "ARITHMETIC_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 246.3
+    },
+    {
+      "file": "079_arithmetic_error.pdf",
+      "scenario": "arithmetic_error",
+      "expected": [
+        "ARITHMETIC_ERROR"
+      ],
+      "predicted": [
+        "ARITHMETIC_ERROR"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "APPROVE_WITH_NOTE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 290.1
+    },
+    {
+      "file": "080_duplicate_invoice.pdf",
+      "scenario": "duplicate_invoice",
+      "expected": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 253.0
+    },
+    {
+      "file": "081_duplicate_invoice.pdf",
+      "scenario": "duplicate_invoice",
+      "expected": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 244.8
+    },
+    {
+      "file": "082_duplicate_invoice.pdf",
+      "scenario": "duplicate_invoice",
+      "expected": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 246.1
+    },
+    {
+      "file": "083_duplicate_invoice.pdf",
+      "scenario": "duplicate_invoice",
+      "expected": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 248.3
+    },
+    {
+      "file": "084_duplicate_invoice.pdf",
+      "scenario": "duplicate_invoice",
+      "expected": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "predicted": [
+        "DUPLICATE_INVOICE",
+        "QTY_OVER_BILLED"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 246.6
+    },
+    {
+      "file": "085_bank_detail_change.pdf",
+      "scenario": "bank_detail_change",
+      "expected": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "predicted": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 273.0
+    },
+    {
+      "file": "086_bank_detail_change.pdf",
+      "scenario": "bank_detail_change",
+      "expected": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "predicted": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 277.1
+    },
+    {
+      "file": "087_bank_detail_change.pdf",
+      "scenario": "bank_detail_change",
+      "expected": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "predicted": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 264.2
+    },
+    {
+      "file": "088_bank_detail_change.pdf",
+      "scenario": "bank_detail_change",
+      "expected": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "predicted": [
+        "BANK_DETAIL_CHANGE"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 331.8
+    },
+    {
+      "file": "089_vendor_gstin_mismatch.pdf",
+      "scenario": "vendor_gstin_mismatch",
+      "expected": [
+        "VENDOR_MISMATCH"
+      ],
+      "predicted": [
+        "VENDOR_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 278.7
+    },
+    {
+      "file": "090_vendor_gstin_mismatch.pdf",
+      "scenario": "vendor_gstin_mismatch",
+      "expected": [
+        "VENDOR_MISMATCH"
+      ],
+      "predicted": [
+        "VENDOR_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 282.8
+    },
+    {
+      "file": "091_vendor_gstin_mismatch.pdf",
+      "scenario": "vendor_gstin_mismatch",
+      "expected": [
+        "VENDOR_MISMATCH"
+      ],
+      "predicted": [
+        "VENDOR_MISMATCH"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 260.5
+    },
+    {
+      "file": "092_missing_po.pdf",
+      "scenario": "missing_po",
+      "expected": [
+        "MISSING_PO"
+      ],
+      "predicted": [
+        "MISSING_PO"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 252.6
+    },
+    {
+      "file": "093_missing_po.pdf",
+      "scenario": "missing_po",
+      "expected": [
+        "MISSING_PO"
+      ],
+      "predicted": [
+        "MISSING_PO"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 266.8
+    },
+    {
+      "file": "094_missing_po.pdf",
+      "scenario": "missing_po",
+      "expected": [
+        "MISSING_PO"
+      ],
+      "predicted": [
+        "MISSING_PO"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "REJECT_RECOMMENDED",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 243.5
+    },
+    {
+      "file": "095_missing_po_reference.pdf",
+      "scenario": "missing_po_reference",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 255.9
+    },
+    {
+      "file": "096_missing_po_reference.pdf",
+      "scenario": "missing_po_reference",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 242.9
+    },
+    {
+      "file": "097_missing_po_reference.pdf",
+      "scenario": "missing_po_reference",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 262.3
+    },
+    {
+      "file": "098_missing_po_reference.pdf",
+      "scenario": "missing_po_reference",
+      "expected": [],
+      "predicted": [],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "AUTO_APPROVE",
+          "auto_execute": true,
+          "correct": true
+        }
+      },
+      "latency_ms": 259.1
+    },
+    {
+      "file": "099_amount_above_cap.pdf",
+      "scenario": "amount_above_cap",
+      "expected": [
+        "AMOUNT_ABOVE_CAP"
+      ],
+      "predicted": [
+        "AMOUNT_ABOVE_CAP"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 342.1
+    },
+    {
+      "file": "100_amount_above_cap.pdf",
+      "scenario": "amount_above_cap",
+      "expected": [
+        "AMOUNT_ABOVE_CAP"
+      ],
+      "predicted": [
+        "AMOUNT_ABOVE_CAP"
+      ],
+      "decisions": {
+        "L0": {
+          "outcome": "OBSERVED",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L1": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L2": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        },
+        "L3": {
+          "outcome": "HOLD_FOR_REVIEW",
+          "auto_execute": false,
+          "correct": true
+        }
+      },
+      "latency_ms": 231.5
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+name: three-way-match
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: twm
+      POSTGRES_PASSWORD: twm
+      POSTGRES_DB: twm
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U twm -d twm"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://twm:twm@db:5432/twm
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      SESSION_SECRET: ${SESSION_SECRET:-dev-only-change-me}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-change-me}
+      POLICY_PATH: /app/policy/ap_policy.yaml
+      INVOICE_STORAGE_PATH: /data/invoices
+      EINVOICE_PUBLIC_KEY_PATH: /app/data/keys/test_einvoice_public.pem
+      GOLDEN_DIR: /app/data/golden
+      EVAL_REPORT_PATH: /app/data/eval/latest.json
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - invoices:/data/invoices
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/api/health').status==200 else 1)\""]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  web:
+    build:
+      context: web
+    environment:
+      API_BASE_URL: http://api:8000
+      DEMO_MODE: ${DEMO_MODE:-true}
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  langfuse:
+    profiles: ["tracing"]
+    image: langfuse/langfuse:2
+    environment:
+      DATABASE_URL: postgresql://twm:twm@db:5432/langfuse
+      NEXTAUTH_SECRET: ${LANGFUSE_NEXTAUTH_SECRET:-dev-only}
+      SALT: ${LANGFUSE_SALT:-dev-only}
+      NEXTAUTH_URL: http://localhost:3001
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3001:3000"
+
+volumes:
+  pgdata:
+  invoices:

@@ -11,7 +11,7 @@ import jwt
 from app.domain.validation import validate_extraction
 from app.ingest.bank import extract_bank_details
 from app.ingest.einvoice_jwt import EInvoiceQr, decode_einvoice
-from app.ingest.pdf_text import extract_text
+from app.ingest.pdf_text import WordBox, extract_text
 from app.ingest.qr import decode_qr_texts
 from app.schemas.models import ExtractedInvoice, FieldMeta
 
@@ -23,7 +23,7 @@ Masker = Callable[[str], str]
 class IntakeOutput:
     extracted: ExtractedInvoice | None
     raw_text: str = ""
-    words: list[dict[str, float | str]] = field(default_factory=list)
+    words: list[WordBox] = field(default_factory=list)
     page_size: tuple[float, float] = (0.0, 0.0)
     failure: str | None = None
     qr: EInvoiceQr | None = None
