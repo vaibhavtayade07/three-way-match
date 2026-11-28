@@ -11,6 +11,7 @@ services:
       - "127.0.0.1:5434:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+      - ./infra/postgres-init.sql:/docker-entrypoint-initdb.d/10-langfuse.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U twm -d twm"]
       interval: 3s
@@ -51,6 +52,8 @@ services:
   web:
     build:
       context: web
+      args:
+        API_BASE_URL: http://api:8000
     environment:
       API_BASE_URL: http://api:8000
       DEMO_MODE: ${DEMO_MODE:-true}

@@ -1,0 +1,111 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      live_eval:
+        description: "Run the eval against the configured real LLM provider"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: twm
+          POSTGRES_PASSWORD: twm
+          POSTGRES_DB: twm
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U twm" --health-interval 3s --health-timeout 3s --health-retries 20
+    env:
+      TEST_ADMIN_DATABASE_URL: postgresql://twm:twm@localhost:5432/twm
+      TEST_DATABASE_URL: postgresql+psycopg://twm:twm@localhost:5432/twm_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.19"
+      - name: Install
+        run: uv sync --project api --frozen
+      - name: Ruff
+        run: |
+          uv run --project api ruff check .
+          uv run --project api ruff format --check .
+      - name: Mypy
+        working-directory: api
+        run: uv run mypy app
+      - name: Tests
+        working-directory: api
+        run: uv run pytest -q --cov=app/domain --cov=app/agents --cov-report=term --cov-fail-under=85
+
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.19"
+      - run: uv sync --project api --frozen
+      - name: Mock-mode eval (fails if false auto-approval > 0 or critical recall < 100%)
+        run: uv run --project api python scripts/run_eval.py --json-out /tmp/latest.json --md-out /tmp/EVAL.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: /tmp/EVAL.md
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npx eslint .
+      - run: npx tsc --noEmit
+      - run: npm run build
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  live-eval:
+    # Manual only, never on pull requests (so fork PRs can't reach repository secrets).
+    if: github.event_name == 'workflow_dispatch' && inputs.live_eval
+    runs-on: ubuntu-latest
+    env:
+      LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'anthropic' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.19"
+      - run: uv sync --project api --frozen --extra all-providers
+      - run: uv run --project api python scripts/run_eval.py --live --json-out /tmp/live.json --md-out /tmp/EVAL_LIVE.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-eval-report
+          path: /tmp/EVAL_LIVE.md

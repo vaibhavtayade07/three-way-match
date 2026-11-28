@@ -327,6 +327,13 @@ def render_markdown(report: dict[str, Any]) -> str:
         f"| Prompt versions | {', '.join(f'{k}@{v}' for k, v in h['prompt_versions'].items()) or '—'} |",
         f"| Policy | v{h['policy_version']} (`{h['policy_hash']}`) |",
         "",
+        "> **How to read this.** In mock mode, extraction is a rule-based parser written for the "
+        "four synthetic layouts, so extraction accuracy here is an upper bound and says nothing "
+        "about LLM extraction quality. What mock mode does measure is everything downstream: "
+        "PII masking, QR verification, matching, every exception rule, the policy table and the "
+        "safety gates. Run `make eval-live` with a provider key for real extraction numbers "
+        "(written to `docs/EVAL_LIVE.md`).",
+        "",
         "## Gates",
         "",
         "| Metric | Value | Target | Status |",

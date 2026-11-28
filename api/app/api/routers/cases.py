@@ -251,7 +251,36 @@ def get_case(
             "permissions": action_permissions(
                 user.role, c, policy, bool(extracted and extracted.data), waiting
             ),
+            "candidate_po_lines": _candidate_lines(extracted.data if extracted else None, case_id),
         }
+
+
+def _candidate_lines(data: dict[str, Any] | None, case_id: str) -> list[dict[str, Any]]:
+    """PO lines a reviewer may link invoice lines to in "Edit match" (same rules as the Matcher)."""
+    if not data:
+        return []
+    from app.domain.matching import candidate_pos
+    from app.erp.sql_repo import SqlErpRepository
+    from app.schemas.models import ExtractedInvoice
+
+    inv = ExtractedInvoice.model_validate(data)
+    ctx = SqlErpRepository().context_for(inv, exclude_case_id=case_id)
+    pos = candidate_pos(inv, ctx) or ctx.purchase_orders
+    return [
+        {
+            "po_number": po.po_number,
+            "line_no": pl.line_no,
+            "item_code": pl.item_code,
+            "description": pl.description,
+            "hsn_code": pl.hsn_code,
+            "uom": pl.uom,
+            "qty_ordered": str(pl.qty_ordered),
+            "unit_price": str(pl.unit_price),
+            "gst_rate": str(pl.gst_rate),
+        }
+        for po in pos
+        for pl in po.lines
+    ]
 
 
 def _redact_bank(data: dict[str, Any]) -> dict[str, Any]:
