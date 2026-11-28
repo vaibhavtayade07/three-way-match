@@ -57,12 +57,29 @@ LAYOUTS: list[Layout] = [
             rf"^(\d+)\s+({HSN})\s+(.+?)\s+(?:({CODE})\s+)?{UOM}\s+({QTY})\s+({NUM})\s+({NUM})\s+"
             rf"{RATE}\s+({NUM})\s+({NUM})\s+({NUM})\s+({NUM})$"
         ),
-        groups={"line_no": 1, "hsn_code": 2, "description": 3, "item_code": 4, "uom": 5,
-                "qty": 6, "unit_price": 7, "taxable_value": 8, "gst_rate": 9,
-                "igst_amount": 10, "cgst_amount": 11, "sgst_amount": 12, "line_total": 13},
-        totals={"subtotal_taxable": "Total Taxable Value", "cgst_total": "CGST",
-                "sgst_total": "SGST", "igst_total": "IGST", "round_off": "Round Off",
-                "grand_total": "Total Invoice Value"},
+        groups={
+            "line_no": 1,
+            "hsn_code": 2,
+            "description": 3,
+            "item_code": 4,
+            "uom": 5,
+            "qty": 6,
+            "unit_price": 7,
+            "taxable_value": 8,
+            "gst_rate": 9,
+            "igst_amount": 10,
+            "cgst_amount": 11,
+            "sgst_amount": 12,
+            "line_total": 13,
+        },
+        totals={
+            "subtotal_taxable": "Total Taxable Value",
+            "cgst_total": "CGST",
+            "sgst_total": "SGST",
+            "igst_total": "IGST",
+            "round_off": "Round Off",
+            "grand_total": "Total Invoice Value",
+        },
     ),
     Layout(
         name="A",
@@ -81,12 +98,29 @@ LAYOUTS: list[Layout] = [
             rf"^(\d+)\s+(?:({CODE})\s+)?(.+?)\s+({HSN})\s+({QTY})\s+{UOM}\s+({NUM})\s+({NUM})\s+"
             rf"{RATE}\s+({NUM})\s+({NUM})\s+({NUM})\s+({NUM})$"
         ),
-        groups={"line_no": 1, "item_code": 2, "description": 3, "hsn_code": 4, "qty": 5,
-                "uom": 6, "unit_price": 7, "taxable_value": 8, "gst_rate": 9,
-                "cgst_amount": 10, "sgst_amount": 11, "igst_amount": 12, "line_total": 13},
-        totals={"subtotal_taxable": "Sub Total", "cgst_total": "Total CGST",
-                "sgst_total": "Total SGST", "igst_total": "Total IGST", "round_off": "Round Off",
-                "grand_total": "Grand Total"},
+        groups={
+            "line_no": 1,
+            "item_code": 2,
+            "description": 3,
+            "hsn_code": 4,
+            "qty": 5,
+            "uom": 6,
+            "unit_price": 7,
+            "taxable_value": 8,
+            "gst_rate": 9,
+            "cgst_amount": 10,
+            "sgst_amount": 11,
+            "igst_amount": 12,
+            "line_total": 13,
+        },
+        totals={
+            "subtotal_taxable": "Sub Total",
+            "cgst_total": "Total CGST",
+            "sgst_total": "Total SGST",
+            "igst_total": "Total IGST",
+            "round_off": "Round Off",
+            "grand_total": "Grand Total",
+        },
     ),
     Layout(
         name="B",
@@ -105,12 +139,28 @@ LAYOUTS: list[Layout] = [
             rf"^(\d+)\s+(.+?)\s+({HSN})\s+({QTY})\s+{UOM}\s+({NUM})\s+{RATE}\s+({NUM})\s+({NUM})\s+"
             rf"({NUM})\s+({NUM})\s+({NUM})$"
         ),
-        groups={"line_no": 1, "description": 2, "hsn_code": 3, "qty": 4, "uom": 5,
-                "unit_price": 6, "gst_rate": 7, "taxable_value": 8, "cgst_amount": 9,
-                "sgst_amount": 10, "igst_amount": 11, "line_total": 12},
-        totals={"subtotal_taxable": "Taxable Amount", "cgst_total": "CGST Total",
-                "sgst_total": "SGST Total", "igst_total": "IGST Total", "round_off": "Rounding",
-                "grand_total": "Amount Payable"},
+        groups={
+            "line_no": 1,
+            "description": 2,
+            "hsn_code": 3,
+            "qty": 4,
+            "uom": 5,
+            "unit_price": 6,
+            "gst_rate": 7,
+            "taxable_value": 8,
+            "cgst_amount": 9,
+            "sgst_amount": 10,
+            "igst_amount": 11,
+            "line_total": 12,
+        },
+        totals={
+            "subtotal_taxable": "Taxable Amount",
+            "cgst_total": "CGST Total",
+            "sgst_total": "SGST Total",
+            "igst_total": "IGST Total",
+            "round_off": "Rounding",
+            "grand_total": "Amount Payable",
+        },
     ),
     Layout(
         name="D",
@@ -129,12 +179,28 @@ LAYOUTS: list[Layout] = [
             rf"^(\d+)\s+(.+?)\s+({QTY})\s+{UOM}\s+({NUM})\s+({HSN})\s+{RATE}\s+({NUM})\s+({NUM})\s+"
             rf"({NUM})\s+({NUM})\s+({NUM})$"
         ),
-        groups={"line_no": 1, "description": 2, "qty": 3, "uom": 4, "unit_price": 5,
-                "hsn_code": 6, "gst_rate": 7, "taxable_value": 8, "cgst_amount": 9,
-                "sgst_amount": 10, "igst_amount": 11, "line_total": 12},
-        totals={"subtotal_taxable": "Net", "cgst_total": "CGST", "sgst_total": "SGST",
-                "igst_total": "IGST", "round_off": "Round-off",
-                "grand_total": r"Total Due \(INR\)"},
+        groups={
+            "line_no": 1,
+            "description": 2,
+            "qty": 3,
+            "uom": 4,
+            "unit_price": 5,
+            "hsn_code": 6,
+            "gst_rate": 7,
+            "taxable_value": 8,
+            "cgst_amount": 9,
+            "sgst_amount": 10,
+            "igst_amount": 11,
+            "line_total": 12,
+        },
+        totals={
+            "subtotal_taxable": "Net",
+            "cgst_total": "CGST",
+            "sgst_total": "SGST",
+            "igst_total": "IGST",
+            "round_off": "Round-off",
+            "grand_total": r"Total Due \(INR\)",
+        },
     ),
 ]
 
@@ -183,23 +249,25 @@ def parse_known_template(text: str) -> ExtractedInvoice | None:
             continue
         g = layout.groups
         code_idx = g.get("item_code")
-        lines.append(InvoiceLine(
-            line_no=int(m.group(g["line_no"])),
-            item_code=m.group(code_idx) if code_idx and m.group(code_idx) else None,
-            description=m.group(g["description"]).strip(),
-            hsn_code=m.group(g["hsn_code"]),
-            qty=to_decimal(m.group(g["qty"])),
-            uom=m.group(g["uom"]),
-            unit_price=to_decimal(m.group(g["unit_price"])),
-            taxable_value=to_decimal(m.group(g["taxable_value"])),
-            gst_rate=to_decimal(m.group(g["gst_rate"])),
-            cgst_amount=to_decimal(m.group(g["cgst_amount"])),
-            sgst_amount=to_decimal(m.group(g["sgst_amount"])),
-            igst_amount=to_decimal(m.group(g["igst_amount"])),
-            line_total=to_decimal(m.group(g["line_total"])),
-            source="pdf_text",
-            confidence=KNOWN_CONFIDENCE,
-        ))
+        lines.append(
+            InvoiceLine(
+                line_no=int(m.group(g["line_no"])),
+                item_code=m.group(code_idx) if code_idx and m.group(code_idx) else None,
+                description=m.group(g["description"]).strip(),
+                hsn_code=m.group(g["hsn_code"]),
+                qty=to_decimal(m.group(g["qty"])),
+                uom=m.group(g["uom"]),
+                unit_price=to_decimal(m.group(g["unit_price"])),
+                taxable_value=to_decimal(m.group(g["taxable_value"])),
+                gst_rate=to_decimal(m.group(g["gst_rate"])),
+                cgst_amount=to_decimal(m.group(g["cgst_amount"])),
+                sgst_amount=to_decimal(m.group(g["sgst_amount"])),
+                igst_amount=to_decimal(m.group(g["igst_amount"])),
+                line_total=to_decimal(m.group(g["line_total"])),
+                source="pdf_text",
+                confidence=KNOWN_CONFIDENCE,
+            )
+        )
 
     if any(name not in header for name in REQUIRED):
         return None
@@ -215,12 +283,12 @@ def parse_known_template(text: str) -> ExtractedInvoice | None:
         place_of_supply_state_code=str(header.get("place_of_supply_state_code") or "") or None,
         po_reference=str(header["po_reference"]) if "po_reference" in header else None,
         irn=str(header["irn"]) if "irn" in header else None,
-        subtotal_taxable=header["subtotal_taxable"],  # type: ignore[arg-type]
-        cgst_total=header.get("cgst_total", Decimal("0")),  # type: ignore[arg-type]
-        sgst_total=header.get("sgst_total", Decimal("0")),  # type: ignore[arg-type]
-        igst_total=header.get("igst_total", Decimal("0")),  # type: ignore[arg-type]
-        round_off=header.get("round_off", Decimal("0")),  # type: ignore[arg-type]
-        grand_total=header["grand_total"],  # type: ignore[arg-type]
+        subtotal_taxable=header["subtotal_taxable"],
+        cgst_total=header.get("cgst_total", Decimal("0")),
+        sgst_total=header.get("sgst_total", Decimal("0")),
+        igst_total=header.get("igst_total", Decimal("0")),
+        round_off=header.get("round_off", Decimal("0")),
+        grand_total=header["grand_total"],
         lines=lines,
         field_meta=meta,
         template=layout.name,

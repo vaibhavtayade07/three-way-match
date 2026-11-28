@@ -37,8 +37,11 @@ def precheck(state: CaseState, deps: AgentDeps) -> str | None:
         return "autonomy L0 never posts"
     policy, policy_hash = deps.policy()
     fresh = decide(match, policy, level, policy_hash, memory_refs(state))
-    critical = [e.code.value for e in match.exceptions
-                if e.code.value in policy.critical_exceptions or e.severity == "critical"]
+    critical = [
+        e.code.value
+        for e in match.exceptions
+        if e.code.value in policy.critical_exceptions or e.severity == "critical"
+    ]
     action = get_model(state, "human_action", HumanAction)
     if action is None or action.action != "approve":
         if not fresh.auto_execute or fresh.outcome not in AUTO_OUTCOMES:
@@ -61,8 +64,9 @@ def make_executor(deps: AgentDeps) -> Any:
         if blocked is not None:
             result = ExecutionResult(posted=False, blocked_reason=blocked)
             deps.store.save_execution(case_id, result, None)
-            deps.audit.record("execution.blocked", f"{AGENT_ID}/executor", case_id,
-                              {"reason": blocked})
+            deps.audit.record(
+                "execution.blocked", f"{AGENT_ID}/executor", case_id, {"reason": blocked}
+            )
             return {"execution": dump(result)}, {"posted": False, "blocked_reason": blocked}
 
         inv = get_model(state, "extracted", ExtractedInvoice)
@@ -74,32 +78,57 @@ def make_executor(deps: AgentDeps) -> Any:
         posted_by = action.user_email if action else AGENT_ID
         key = idempotency_key(match.vendor_id, inv.invoice_number, inv.invoice_date)
         due = inv.invoice_date + timedelta(days=terms)
-        outcome = deps.repo.post_invoice(LedgerPosting(
-            idempotency_key=key, case_id=case_id, vendor_id=match.vendor_id,
-            invoice_number=inv.invoice_number, invoice_date=inv.invoice_date,
-            amount=inv.grand_total, posted_by=posted_by,
-            allocations=tuple(a for lm in match.line_matches for a in lm.allocations),
-            due_date=due,
-        ))
+        outcome = deps.repo.post_invoice(
+            LedgerPosting(
+                idempotency_key=key,
+                case_id=case_id,
+                vendor_id=match.vendor_id,
+                invoice_number=inv.invoice_number,
+                invoice_date=inv.invoice_date,
+                amount=inv.grand_total,
+                posted_by=posted_by,
+                allocations=tuple(a for lm in match.line_matches for a in lm.allocations),
+                due_date=due,
+            )
+        )
         if outcome.created:
             deps.repo.set_payment_status(key, "released", due)
         notifications = []
         if action is None:
-            notifications.append(f"owner notified: case {case_id} auto-posted at "
-                                 f"{state['autonomy_level']}")
-        result = ExecutionResult(posted=outcome.created, already_posted=not outcome.created,
-                                 idempotency_key=key, ledger_entry_id=outcome.ledger_entry_id,
-                                 payment_status="released", due_date=due,
-                                 notifications=notifications)
+            notifications.append(
+                f"owner notified: case {case_id} auto-posted at {state['autonomy_level']}"
+            )
+        result = ExecutionResult(
+            posted=outcome.created,
+            already_posted=not outcome.created,
+            idempotency_key=key,
+            ledger_entry_id=outcome.ledger_entry_id,
+            payment_status="released",
+            due_date=due,
+            notifications=notifications,
+        )
         deps.store.save_execution(case_id, result, match)
-        deps.audit.record("ledger.posted" if outcome.created else "ledger.duplicate_prevented",
-                          posted_by if action else f"{AGENT_ID}/executor", case_id,
-                          {"idempotency_key": key, "ledger_entry_id": outcome.ledger_entry_id,
-                           "amount": str(inv.grand_total), "due_date": due.isoformat()})
+        deps.audit.record(
+            "ledger.posted" if outcome.created else "ledger.duplicate_prevented",
+            posted_by if action else f"{AGENT_ID}/executor",
+            case_id,
+            {
+                "idempotency_key": key,
+                "ledger_entry_id": outcome.ledger_entry_id,
+                "amount": str(inv.grand_total),
+                "due_date": due.isoformat(),
+            },
+        )
         for note in notifications:
-            deps.audit.record("notification.sent", f"{AGENT_ID}/executor", case_id,
-                              {"to": "ap_owner", "message": note})
-        return ({"execution": dump(result)},
-                {"posted": outcome.created, "already_posted": not outcome.created})
+            deps.audit.record(
+                "notification.sent",
+                f"{AGENT_ID}/executor",
+                case_id,
+                {"to": "ap_owner", "message": note},
+            )
+        return (
+            {"execution": dump(result)},
+            {"posted": outcome.created, "already_posted": not outcome.created},
+        )
 
     return executor

@@ -35,7 +35,9 @@ def _number_variants(value: Decimal) -> set[str]:
 
 
 def _grounded(value: Decimal, haystack: str) -> bool:
-    return any(re.search(rf"(?<![\d.]){re.escape(s)}(?![\d])", haystack) for s in _number_variants(value))
+    return any(
+        re.search(rf"(?<![\d.]){re.escape(s)}(?![\d])", haystack) for s in _number_variants(value)
+    )
 
 
 def validate_extraction(
@@ -104,8 +106,11 @@ def check_arithmetic(invoice: ExtractedInvoice, tolerance: Decimal) -> Exception
         computed_total = line.taxable_value + line.cgst_amount + line.sgst_amount + line.igst_amount
         record(f"{tag} line_total", computed_total, line.line_total)
 
-    record("subtotal_taxable", sum((ln.taxable_value for ln in invoice.lines), ZERO),
-           invoice.subtotal_taxable)
+    record(
+        "subtotal_taxable",
+        sum((ln.taxable_value for ln in invoice.lines), ZERO),
+        invoice.subtotal_taxable,
+    )
     record("cgst_total", sum((ln.cgst_amount for ln in invoice.lines), ZERO), invoice.cgst_total)
     record("sgst_total", sum((ln.sgst_amount for ln in invoice.lines), ZERO), invoice.sgst_total)
     record("igst_total", sum((ln.igst_amount for ln in invoice.lines), ZERO), invoice.igst_total)
@@ -118,13 +123,18 @@ def check_arithmetic(invoice: ExtractedInvoice, tolerance: Decimal) -> Exception
     )
     record("grand_total", header_total, invoice.grand_total)
     if abs(invoice.round_off) > ONE_RUPEE:
-        diffs.append({"where": "round_off", "expected": "within ±1.00",
-                      "actual": str(invoice.round_off)})
+        diffs.append(
+            {"where": "round_off", "expected": "within ±1.00", "actual": str(invoice.round_off)}
+        )
 
     if not diffs:
         return None
     total_diff = sum(
-        (abs(Decimal(d["expected"]) - Decimal(d["actual"])) for d in diffs if d["where"] != "round_off"),
+        (
+            abs(Decimal(d["expected"]) - Decimal(d["actual"]))
+            for d in diffs
+            if d["where"] != "round_off"
+        ),
         ZERO,
     )
     if any(d["where"] == "round_off" for d in diffs):

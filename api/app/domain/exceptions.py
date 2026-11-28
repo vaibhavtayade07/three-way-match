@@ -58,7 +58,11 @@ def rule_vendor_mismatch(invoice: ExtractedInvoice, ctx: ErpContext) -> Exceptio
         and ctx.referenced_po_vendor_id != ctx.gstin_vendor_id
     ):
         reasons.append("referenced PO belongs to a different vendor than the invoice GSTIN")
-    if ctx.vendor is not None and ctx.gstin_in_master and ctx.vendor.gstin != invoice.supplier_gstin:
+    if (
+        ctx.vendor is not None
+        and ctx.gstin_in_master
+        and ctx.vendor.gstin != invoice.supplier_gstin
+    ):
         reasons.append("supplier GSTIN differs from the PO vendor's GSTIN")
     if not reasons:
         return None

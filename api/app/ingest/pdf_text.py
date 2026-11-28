@@ -33,9 +33,16 @@ def extract_text(pdf_bytes: bytes) -> PdfText:
                 width, height = float(page.width), float(page.height)
             texts.append(page.extract_text() or "")
             for w in page.extract_words():
-                words.append({"page": page_no, "text": w["text"], "x0": float(w["x0"]),
-                              "top": float(w["top"]), "x1": float(w["x1"]),
-                              "bottom": float(w["bottom"])})
+                words.append(
+                    {
+                        "page": page_no,
+                        "text": w["text"],
+                        "x0": float(w["x0"]),
+                        "top": float(w["top"]),
+                        "x1": float(w["x1"]),
+                        "bottom": float(w["bottom"]),
+                    }
+                )
         pages = len(pdf.pages)
     text = "\n".join(texts).strip()
     if not text:

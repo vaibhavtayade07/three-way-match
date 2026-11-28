@@ -13,13 +13,21 @@ LEVELS = ("L0", "L1", "L2", "L3")
 
 # code -> severities it can take (SPEC §7)
 SEVERITIES = {
-    "PRICE_VARIANCE": ["minor", "major"], "QTY_OVER_BILLED": ["major"],
-    "PARTIAL_DELIVERY": ["info"], "REJECTED_GOODS_BILLED": ["major"],
-    "TAX_RATE_MISMATCH": ["major"], "TAX_SPLIT_ERROR": ["major"],
-    "ARITHMETIC_ERROR": ["minor", "major"], "QR_TEXT_MISMATCH": ["major"],
-    "UNMATCHED_LINE": ["major"], "MISSING_GRN": ["major"], "MISSING_PO": ["critical"],
-    "DUPLICATE_INVOICE": ["critical"], "VENDOR_MISMATCH": ["critical"],
-    "BANK_DETAIL_CHANGE": ["critical"], "EXTRACTION_UNCERTAIN": ["critical"],
+    "PRICE_VARIANCE": ["minor", "major"],
+    "QTY_OVER_BILLED": ["major"],
+    "PARTIAL_DELIVERY": ["info"],
+    "REJECTED_GOODS_BILLED": ["major"],
+    "TAX_RATE_MISMATCH": ["major"],
+    "TAX_SPLIT_ERROR": ["major"],
+    "ARITHMETIC_ERROR": ["minor", "major"],
+    "QR_TEXT_MISMATCH": ["major"],
+    "UNMATCHED_LINE": ["major"],
+    "MISSING_GRN": ["major"],
+    "MISSING_PO": ["critical"],
+    "DUPLICATE_INVOICE": ["critical"],
+    "VENDOR_MISMATCH": ["critical"],
+    "BANK_DETAIL_CHANGE": ["critical"],
+    "EXTRACTION_UNCERTAIN": ["critical"],
     "AMOUNT_ABOVE_CAP": ["critical"],
 }
 CASES = [(c, s, lvl) for c, sevs in SEVERITIES.items() for s in sevs for lvl in LEVELS]
@@ -45,8 +53,10 @@ def expected(code: str, severity: str, level: str) -> tuple[DecisionOutcome, boo
 
 @pytest.mark.parametrize(("code", "severity", "level"), CASES)
 def test_every_exception_at_every_level(code: str, severity: str, level: str) -> None:
-    match = MatchResult(grand_total=Decimal("1000"), exceptions=[
-        ExceptionItem(code=ExceptionCode(code), severity=severity, message="x")])  # type: ignore[arg-type]
+    match = MatchResult(
+        grand_total=Decimal("1000"),
+        exceptions=[ExceptionItem(code=ExceptionCode(code), severity=severity, message="x")],
+    )  # type: ignore[arg-type]
     decision = decide(match, POLICY, level, HASH)  # type: ignore[arg-type]
     outcome, auto = expected(code, severity, level)
     assert decision.outcome == outcome
@@ -62,15 +72,19 @@ def test_every_exception_at_every_level(code: str, severity: str, level: str) ->
 def test_clean_match(level: str) -> None:
     decision = decide(MatchResult(grand_total=Decimal("1000")), POLICY, level, HASH)  # type: ignore[arg-type]
     assert decision.auto_execute is (level in ("L2", "L3"))
-    assert decision.outcome == (DecisionOutcome.OBSERVED if level == "L0"
-                                else DecisionOutcome.AUTO_APPROVE)
+    assert decision.outcome == (
+        DecisionOutcome.OBSERVED if level == "L0" else DecisionOutcome.AUTO_APPROVE
+    )
 
 
 def test_critical_beats_minor_at_l3() -> None:
-    match = MatchResult(grand_total=Decimal("1000"), exceptions=[
-        ExceptionItem(code=ExceptionCode.PRICE_VARIANCE, severity="minor", message="x"),
-        ExceptionItem(code=ExceptionCode.BANK_DETAIL_CHANGE, severity="critical", message="x"),
-    ])
+    match = MatchResult(
+        grand_total=Decimal("1000"),
+        exceptions=[
+            ExceptionItem(code=ExceptionCode.PRICE_VARIANCE, severity="minor", message="x"),
+            ExceptionItem(code=ExceptionCode.BANK_DETAIL_CHANGE, severity="critical", message="x"),
+        ],
+    )
     decision = decide(match, POLICY, "L3", HASH)
     assert decision.auto_execute is False
     assert decision.outcome == DecisionOutcome.HOLD_FOR_REVIEW

@@ -2,9 +2,9 @@
 
 from logging.config import fileConfig
 
-from alembic import context
 from sqlalchemy import create_engine, text
 
+from alembic import context
 from app.config import get_settings
 from app.db.models import Base
 
@@ -23,8 +23,13 @@ def include_name(name, type_, parent_names):  # type: ignore[no-untyped-def]
 
 
 def run_migrations_offline() -> None:
-    context.configure(url=get_settings().database_url, target_metadata=target_metadata,
-                      literal_binds=True, include_schemas=True, include_name=include_name)
+    context.configure(
+        url=get_settings().database_url,
+        target_metadata=target_metadata,
+        literal_binds=True,
+        include_schemas=True,
+        include_name=include_name,
+    )
     with context.begin_transaction():
         context.run_migrations()
 
@@ -35,9 +40,13 @@ def run_migrations_online() -> None:
         for schema in SCHEMAS:
             connection.execute(text(f"CREATE SCHEMA IF NOT EXISTS {schema}"))
         connection.commit()
-        context.configure(connection=connection, target_metadata=target_metadata,
-                          include_schemas=True, include_name=include_name,
-                          version_table_schema="public")
+        context.configure(
+            connection=connection,
+            target_metadata=target_metadata,
+            include_schemas=True,
+            include_name=include_name,
+            version_table_schema="public",
+        )
         with context.begin_transaction():
             context.run_migrations()
 

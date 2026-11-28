@@ -14,8 +14,9 @@ from app.config import get_settings
 
 @lru_cache
 def get_engine(url: str | None = None) -> Engine:
-    return create_engine(url or get_settings().database_url, pool_pre_ping=True, pool_size=10,
-                         max_overflow=10)
+    return create_engine(
+        url or get_settings().database_url, pool_pre_ping=True, pool_size=10, max_overflow=10
+    )
 
 
 def session_factory(url: str | None = None) -> sessionmaker[Session]:

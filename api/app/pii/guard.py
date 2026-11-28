@@ -30,7 +30,7 @@ class BlankSpacyNlpEngine(SpacyNlpEngine):
     def load(self) -> None:
         import spacy
 
-        self.nlp = {"en": spacy.blank("en")}
+        self.nlp = {"en": spacy.blank("en")}  # type: ignore[assignment]
 
 
 @dataclass
@@ -66,8 +66,9 @@ class PiiGuard:
         self.use_ner = False
         if use_ner:
             try:
-                nlp_engine = SpacyNlpEngine(models=[{"lang_code": "en",
-                                                      "model_name": "en_core_web_sm"}])
+                nlp_engine = SpacyNlpEngine(
+                    models=[{"lang_code": "en", "model_name": "en_core_web_sm"}]
+                )
                 nlp_engine.load()
                 from presidio_analyzer.predefined_recognizers import SpacyRecognizer
 
@@ -80,9 +81,10 @@ class PiiGuard:
         else:
             nlp_engine = BlankSpacyNlpEngine()
             nlp_engine.load()
-        self.analyzer = AnalyzerEngine(registry=registry, nlp_engine=nlp_engine,
-                                       supported_languages=["en"])
-        self.anonymizer = AnonymizerEngine()
+        self.analyzer = AnalyzerEngine(
+            registry=registry, nlp_engine=nlp_engine, supported_languages=["en"]
+        )
+        self.anonymizer = AnonymizerEngine()  # type: ignore[no-untyped-call]
 
     @classmethod
     def create(cls, use_ner: bool | None = None) -> PiiGuard:
@@ -102,11 +104,16 @@ class PiiGuard:
         if not results:
             return text
         operators = {
-            entity: OperatorConfig("custom", {"lambda": (lambda v, e=entity: session.placeholder(e, v))})
+            entity: OperatorConfig(
+                "custom", {"lambda": (lambda v, e=entity: session.placeholder(e, v))}
+            )
             for entity in ENTITIES
         }
-        return self.anonymizer.anonymize(text=text, analyzer_results=results,  # type: ignore[arg-type]
-                                         operators=operators).text
+        return self.anonymizer.anonymize(
+            text=text,
+            analyzer_results=results,  # type: ignore[arg-type]
+            operators=operators,
+        ).text
 
 
 @lru_cache(maxsize=2)

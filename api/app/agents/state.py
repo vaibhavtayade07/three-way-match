@@ -19,19 +19,19 @@ class CaseState(TypedDict, total=False):
     invoice_file_id: str
     autonomy_level: Literal["L0", "L1", "L2", "L3"]
     policy_version_hash: str
-    extracted: dict[str, Any] | None       # ExtractedInvoice
-    erp_context: dict[str, Any] | None     # ErpContext
-    match: dict[str, Any] | None           # MatchResult
-    applied_memory: list[dict[str, Any]]   # MemoryRef
-    decision: dict[str, Any] | None        # Decision
-    writeup: dict[str, Any] | None         # Writeup
-    human_action: dict[str, Any] | None    # HumanAction
-    execution: dict[str, Any] | None       # ExecutionResult
+    extracted: dict[str, Any] | None  # ExtractedInvoice
+    erp_context: dict[str, Any] | None  # ErpContext
+    match: dict[str, Any] | None  # MatchResult
+    applied_memory: list[dict[str, Any]]  # MemoryRef
+    decision: dict[str, Any] | None  # Decision
+    writeup: dict[str, Any] | None  # Writeup
+    human_action: dict[str, Any] | None  # HumanAction
+    execution: dict[str, Any] | None  # ExecutionResult
     errors: list[str]
 
 
 def get_model(state: CaseState, key: str, model: type[M]) -> M | None:
-    raw = state.get(key)  # type: ignore[misc]
+    raw = state.get(key)
     if raw is None:
         return None
     return model.model_validate(raw)

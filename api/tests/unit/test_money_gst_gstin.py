@@ -24,8 +24,17 @@ class TestGstin:
     def test_known_real_gstins_validate(self, value: str) -> None:
         assert is_valid_gstin(value)
 
-    @pytest.mark.parametrize("value", ["27AAPFU0939F1ZX", "07AAACH7409R1ZZ", "27AAPFU0939F1Z",
-                                       "", "99AAPFU0939F1AV", "27aapfu0939f1zv"])
+    @pytest.mark.parametrize(
+        "value",
+        [
+            "27AAPFU0939F1ZX",
+            "07AAACH7409R1ZZ",
+            "27AAPFU0939F1Z",
+            "",
+            "99AAPFU0939F1AV",
+            "27aapfu0939f1zv",
+        ],
+    )
     def test_invalid(self, value: str) -> None:
         assert not is_valid_gstin(value)
 
@@ -39,7 +48,7 @@ class TestGstin:
             for ch in "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ":
                 if ch == good[pos]:
                     continue
-                mutated = good[:pos] + ch + good[pos + 1:]
+                mutated = good[:pos] + ch + good[pos + 1 :]
                 if is_valid_gstin(mutated):
                     pytest.fail(f"undetected change at {pos}: {mutated}")
 
@@ -80,10 +89,17 @@ class TestMoney:
         assert q2(D("2.344")) == D("2.34")
         assert q2(D("-2.345")) == D("-2.35")
 
-    @pytest.mark.parametrize(("value", "expected"), [
-        ("0", "0.00"), ("999.5", "999.50"), ("1000", "1,000.00"), ("123456", "1,23,456.00"),
-        ("12345678.9", "1,23,45,678.90"), ("-1234567", "-12,34,567.00"),
-    ])
+    @pytest.mark.parametrize(
+        ("value", "expected"),
+        [
+            ("0", "0.00"),
+            ("999.5", "999.50"),
+            ("1000", "1,000.00"),
+            ("123456", "1,23,456.00"),
+            ("12345678.9", "1,23,45,678.90"),
+            ("-1234567", "-12,34,567.00"),
+        ],
+    )
     def test_indian_format(self, value: str, expected: str) -> None:
         assert format_inr(D(value)) == expected
 
@@ -110,12 +126,15 @@ class TestGst:
         halves = acceptable_halves(D("100.05"), D("5"))
         assert D("2.50") in halves  # 100.05 * 2.5% = 2.50125 → 2.50
 
-    @given(qty=st.integers(min_value=1, max_value=10_000),
-           paise=st.integers(min_value=1, max_value=10_000_000),
-           rate=st.sampled_from(["0", "5", "12", "18", "28"]),
-           intra=st.booleans())
-    def test_property_line_reconciles_and_stays_decimal(self, qty: int, paise: int, rate: str,
-                                                         intra: bool) -> None:
+    @given(
+        qty=st.integers(min_value=1, max_value=10_000),
+        paise=st.integers(min_value=1, max_value=10_000_000),
+        rate=st.sampled_from(["0", "5", "12", "18", "28"]),
+        intra=st.booleans(),
+    )
+    def test_property_line_reconciles_and_stays_decimal(
+        self, qty: int, paise: int, rate: str, intra: bool
+    ) -> None:
         price = D(paise) / 100
         tv = taxable_value(D(qty), price)
         split = split_tax(tv, D(rate), intra)
@@ -130,10 +149,15 @@ class TestGst:
 
 
 class TestNormalize:
-    @pytest.mark.parametrize(("a", "b"), [
-        ("INV/2025-00042", "inv-2025-42"), ("KB0100", "KB 000100"), ("GB/26-27/0101", "GB-26-27-101"),
-        ("INV-2026-00102", "INV/2026/102"),
-    ])
+    @pytest.mark.parametrize(
+        ("a", "b"),
+        [
+            ("INV/2025-00042", "inv-2025-42"),
+            ("KB0100", "KB 000100"),
+            ("GB/26-27/0101", "GB-26-27-101"),
+            ("INV-2026-00102", "INV/2026/102"),
+        ],
+    )
     def test_equivalent(self, a: str, b: str) -> None:
         assert normalize_invoice_number(a) == normalize_invoice_number(b)
 

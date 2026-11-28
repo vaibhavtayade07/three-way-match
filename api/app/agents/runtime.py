@@ -22,9 +22,12 @@ def make_checkpointer(settings: Settings) -> tuple[Any, Any]:
     from psycopg.rows import dict_row
     from psycopg_pool import ConnectionPool
 
-    pool = ConnectionPool(conninfo=settings.sync_database_url, max_size=10, open=True,
-                          kwargs={"autocommit": True, "prepare_threshold": 0,
-                                  "row_factory": dict_row})
+    pool = ConnectionPool(
+        conninfo=settings.sync_database_url,
+        max_size=10,
+        open=True,
+        kwargs={"autocommit": True, "prepare_threshold": 0, "row_factory": dict_row},
+    )
     saver = PostgresSaver(pool)  # type: ignore[arg-type]
     saver.setup()
     return saver, pool
@@ -44,8 +47,9 @@ def make_deps(settings: Settings | None = None, gateway: LlmGateway | None = Non
     )
 
 
-def make_runner(settings: Settings | None = None, gateway: LlmGateway | None = None
-                ) -> tuple[GraphRunner, Any]:
+def make_runner(
+    settings: Settings | None = None, gateway: LlmGateway | None = None
+) -> tuple[GraphRunner, Any]:
     settings = settings or get_settings()
     saver, pool = make_checkpointer(settings)
     return GraphRunner(make_deps(settings, gateway), saver), pool

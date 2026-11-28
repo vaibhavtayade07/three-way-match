@@ -80,11 +80,15 @@ ignore = [
     "RUF002",
     "RUF003",
     "B008",   # FastAPI Depends() in defaults
+    "E501",   # line length is enforced by `ruff format`; long string literals are allowed
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["S105", "S106", "S108"]
-"../scripts/**" = ["S105", "S106"]
+"tests/**" = ["S105", "S106", "S108", "E501"]
+"app/db/models.py" = ["RUF012"]
+"app/agents/state.py" = ["UP047"]
+"app/llm/*.py" = ["S701"]  # Jinja renders plain-text prompts/emails, never HTML
+"app/llm/prompts/*.py" = ["S701"]
 
 [tool.mypy]
 python_version = "3.12"

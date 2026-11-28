@@ -27,18 +27,32 @@ def test_clean_match_has_no_exceptions() -> None:
 
 
 def test_price_variance_minor_within_tolerance() -> None:
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.60",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.60", code="BLT-0840")]
+    )
     # 0.10 × 1000 = ₹100 impact and 1.54% → within both tolerances → minor
     assert codes(run(inv)) == {"PRICE_VARIANCE": "minor"}
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.64",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.64", code="BLT-0840")]
+    )
     assert codes(run(inv)) == {"PRICE_VARIANCE": "major"}  # 2.15% > 2%
 
 
 def test_price_variance_boundaries() -> None:
-    p = f.po([PoLine(line_no=1, item_code="X-1", description="Widget", hsn_code="1234",
-                     uom="NOS", qty_ordered=D("100"), unit_price=D("100.00"), gst_rate=D("18"))])
+    p = f.po(
+        [
+            PoLine(
+                line_no=1,
+                item_code="X-1",
+                description="Widget",
+                hsn_code="1234",
+                uom="NOS",
+                qty_ordered=D("100"),
+                unit_price=D("100.00"),
+                gst_rate=D("18"),
+            )
+        ]
+    )
     ctx = f.context(p)
     within = f.invoice([f.inv_line(1, "Widget", "1234", "100", "102.00", code="X-1")])
     assert codes(run(within, ctx)) == {"PRICE_VARIANCE": "minor"}  # exactly 2.0%, ₹200
@@ -49,31 +63,46 @@ def test_price_variance_boundaries() -> None:
 
 
 def test_price_variance_abs_tolerance_is_per_invoice() -> None:
-    p = f.po([PoLine(line_no=1, item_code="X-1", description="Widget", hsn_code="1234",
-                     uom="NOS", qty_ordered=D("6000"), unit_price=D("100.00"), gst_rate=D("18"))])
+    p = f.po(
+        [
+            PoLine(
+                line_no=1,
+                item_code="X-1",
+                description="Widget",
+                hsn_code="1234",
+                uom="NOS",
+                qty_ordered=D("6000"),
+                unit_price=D("100.00"),
+                gst_rate=D("18"),
+            )
+        ]
+    )
     inv = f.invoice([f.inv_line(1, "Widget", "1234", "6000", "101.00", code="X-1")])
     # 1% but ₹6,000 impact > ₹5,000
     assert codes(run(inv, f.context(p))) == {"PRICE_VARIANCE": "major"}
 
 
 def test_qty_over_billed() -> None:
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1100", "6.50",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1100", "6.50", code="BLT-0840")]
+    )
     assert codes(run(inv)) == {"QTY_OVER_BILLED": "major"}
 
 
 def test_qty_over_billed_counts_already_invoiced() -> None:
     ctx = f.context(already_invoiced={"PO-1#1": D("600")})
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "500", "6.50",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "500", "6.50", code="BLT-0840")]
+    )
     assert codes(run(inv, ctx)) == {"QTY_OVER_BILLED": "major"}
 
 
 def test_partial_delivery_is_info_only() -> None:
     p = f.po()
     ctx = f.context(p, [f.grn_for(p, D("0.6"))])
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "600", "6.50",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "600", "6.50", code="BLT-0840")]
+    )
     result = run(inv, ctx)
     assert codes(result) == {"PARTIAL_DELIVERY": "info"}
     assert result.blocking == []
@@ -82,20 +111,43 @@ def test_partial_delivery_is_info_only() -> None:
 def test_rejected_goods_billed() -> None:
     p = f.po()
     ctx = f.context(p, [f.grn_for(p, rejected={1: D("100")})])
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.50",
-                                code="BLT-0840")])
+    inv = f.invoice(
+        [f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.50", code="BLT-0840")]
+    )
     assert codes(run(inv, ctx)) == {"REJECTED_GOODS_BILLED": "major"}
 
 
 def test_tax_rate_mismatch() -> None:
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.50",
-                                rate="28", code="BLT-0840")])
+    inv = f.invoice(
+        [
+            f.inv_line(
+                1,
+                "Hex Bolt M8x40 Zinc Plated",
+                "73181500",
+                "1000",
+                "6.50",
+                rate="28",
+                code="BLT-0840",
+            )
+        ]
+    )
     assert codes(run(inv)) == {"TAX_RATE_MISMATCH": "major"}
 
 
 def test_tax_split_error_igst_on_intra_state() -> None:
-    inv = f.invoice([f.inv_line(1, "Hex Bolt M8x40 Zinc Plated", "73181500", "1000", "6.50",
-                                intra=False, code="BLT-0840")])
+    inv = f.invoice(
+        [
+            f.inv_line(
+                1,
+                "Hex Bolt M8x40 Zinc Plated",
+                "73181500",
+                "1000",
+                "6.50",
+                intra=False,
+                code="BLT-0840",
+            )
+        ]
+    )
     assert codes(run(inv)) == {"TAX_SPLIT_ERROR": "major"}
 
 
@@ -116,7 +168,9 @@ def test_arithmetic_minor_and_major() -> None:
 
 def test_arithmetic_round_off_limit() -> None:
     base = f.invoice()
-    bad = base.model_copy(update={"round_off": D("1.50"), "grand_total": base.grand_total + D("1.50")})
+    bad = base.model_copy(
+        update={"round_off": D("1.50"), "grand_total": base.grand_total + D("1.50")}
+    )
     assert "ARITHMETIC_ERROR" in codes(run(bad))
 
 
@@ -126,7 +180,7 @@ def test_qr_text_mismatch() -> None:
 
 
 def test_unmatched_line() -> None:
-    lines = f.invoice().lines + [f.inv_line(3, "Chrome Plated Exhaust Tip", "87089900", "5", "900")]
+    lines = [*f.invoice().lines, f.inv_line(3, "Chrome Plated Exhaust Tip", "87089900", "5", "900")]
     assert codes(run(f.invoice(lines))) == {"UNMATCHED_LINE": "major"}
 
 
@@ -135,8 +189,10 @@ def test_missing_grn() -> None:
 
 
 def test_missing_po_when_nothing_matches() -> None:
-    inv = f.invoice([f.inv_line(1, "Brake Disc Rotor 280mm", "87083000", "5", "1450", rate="28")],
-                    po_reference="PO-404")
+    inv = f.invoice(
+        [f.inv_line(1, "Brake Disc Rotor 280mm", "87083000", "5", "1450", rate="28")],
+        po_reference="PO-404",
+    )
     ctx = f.context(referenced_po_found=False, referenced_po_vendor_id=None)
     result = run(inv, ctx)
     assert codes(result) == {"MISSING_PO": "critical"}
@@ -144,8 +200,15 @@ def test_missing_po_when_nothing_matches() -> None:
 
 def test_missing_po_when_vendor_unknown() -> None:
     inv = f.invoice(po_reference=None)
-    ctx = f.context(v=f.vendor(), vendor=None, gstin_in_master=False, gstin_vendor_id=None,
-                    purchase_orders=[], grns=[], referenced_po_found=False)
+    ctx = f.context(
+        v=f.vendor(),
+        vendor=None,
+        gstin_in_master=False,
+        gstin_vendor_id=None,
+        purchase_orders=[],
+        grns=[],
+        referenced_po_found=False,
+    )
     assert codes(run(inv, ctx)) == {"VENDOR_MISMATCH": "critical", "MISSING_PO": "critical"}
 
 
@@ -202,8 +265,20 @@ def test_extraction_uncertain() -> None:
 
 
 def test_amount_above_cap() -> None:
-    p = f.po([PoLine(line_no=1, item_code="X-1", description="Gearbox", hsn_code="1234", uom="NOS",
-                     qty_ordered=D("1000"), unit_price=D("1000.00"), gst_rate=D("18"))])
+    p = f.po(
+        [
+            PoLine(
+                line_no=1,
+                item_code="X-1",
+                description="Gearbox",
+                hsn_code="1234",
+                uom="NOS",
+                qty_ordered=D("1000"),
+                unit_price=D("1000.00"),
+                gst_rate=D("18"),
+            )
+        ]
+    )
     inv = f.invoice([f.inv_line(1, "Gearbox", "1234", "1000", "1000.00", code="X-1")])
     assert codes(run(inv, f.context(p))) == {"AMOUNT_ABOVE_CAP": "critical"}
 
@@ -252,8 +327,13 @@ def test_human_override_wins() -> None:
 def test_memory_alias_matches_and_is_reported() -> None:
     inv = f.invoice([f.inv_line(1, "MS BLT 8x40 ZP", "73181500", "1000", "6.50")])
     assert codes(run(inv)) == {"MISSING_PO": "critical"}
-    mem = MemoryRef(id="12", kind="description_alias", scope="vendor", vendor_id="v1",
-                    content={"alias": "MS BLT 8x40 ZP", "item_code": "BLT-0840"})
+    mem = MemoryRef(
+        id="12",
+        kind="description_alias",
+        scope="vendor",
+        vendor_id="v1",
+        content={"alias": "MS BLT 8x40 ZP", "item_code": "BLT-0840"},
+    )
     result = run(inv, memory=[mem])
     assert codes(result) == {}
     assert result.line_matches[0].method == "memory"
@@ -261,14 +341,36 @@ def test_memory_alias_matches_and_is_reported() -> None:
 
 
 def test_tolerance_memory_only_tightens() -> None:
-    p = f.po([PoLine(line_no=1, item_code="X-1", description="Widget", hsn_code="1234",
-                     uom="NOS", qty_ordered=D("100"), unit_price=D("100.00"), gst_rate=D("18"))])
+    p = f.po(
+        [
+            PoLine(
+                line_no=1,
+                item_code="X-1",
+                description="Widget",
+                hsn_code="1234",
+                uom="NOS",
+                qty_ordered=D("100"),
+                unit_price=D("100.00"),
+                gst_rate=D("18"),
+            )
+        ]
+    )
     inv = f.invoice([f.inv_line(1, "Widget", "1234", "100", "101.50", code="X-1")])
-    loosen = MemoryRef(id="1", kind="tolerance_hint", scope="vendor", vendor_id="v1",
-                       content={"price_tolerance_pct": "10"})
+    loosen = MemoryRef(
+        id="1",
+        kind="tolerance_hint",
+        scope="vendor",
+        vendor_id="v1",
+        content={"price_tolerance_pct": "10"},
+    )
     assert codes(run(inv, f.context(p), memory=[loosen])) == {"PRICE_VARIANCE": "minor"}
-    tighten = MemoryRef(id="2", kind="tolerance_hint", scope="vendor", vendor_id="v1",
-                        content={"price_tolerance_pct": "1.0"})
+    tighten = MemoryRef(
+        id="2",
+        kind="tolerance_hint",
+        scope="vendor",
+        vendor_id="v1",
+        content={"price_tolerance_pct": "1.0"},
+    )
     assert codes(run(inv, f.context(p), memory=[tighten])) == {"PRICE_VARIANCE": "major"}
     big = f.invoice([f.inv_line(1, "Widget", "1234", "100", "150.00", code="X-1")])
     assert codes(run(big, f.context(p), memory=[loosen])) == {"PRICE_VARIANCE": "major"}

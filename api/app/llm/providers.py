@@ -42,8 +42,9 @@ def build_chat_model(settings: Settings, provider: str) -> Any:
         kwargs["api_key"] = settings.groq_api_key
     elif provider == "ollama":
         kwargs = {"base_url": settings.ollama_base_url}
-    return init_chat_model(model_name(settings, provider), model_provider=PROVIDER_MAP[provider],
-                           **kwargs)
+    return init_chat_model(
+        model_name(settings, provider), model_provider=PROVIDER_MAP[provider], **kwargs
+    )
 
 
 def structured(chat_model: Any, provider: str, schema: type[BaseModel]) -> Any:
@@ -58,7 +59,9 @@ def structured(chat_model: Any, provider: str, schema: type[BaseModel]) -> Any:
 
 def tracing_callbacks(settings: Settings) -> list[Any]:
     """Optional Langfuse callback handler when keys are configured."""
-    if not (settings.langfuse_host and settings.langfuse_public_key and settings.langfuse_secret_key):
+    if not (
+        settings.langfuse_host and settings.langfuse_public_key and settings.langfuse_secret_key
+    ):
         return []
     try:
         from langfuse.langchain import CallbackHandler

@@ -86,8 +86,13 @@ def run_intake(
         qr_issue = f"e-invoice QR could not be decoded: {exc}"
 
     extracted = extractor(mask(pdf.text))
-    out = IntakeOutput(extracted=extracted, raw_text=pdf.text, words=pdf.words,
-                       page_size=(pdf.width, pdf.height), qr=qr)
+    out = IntakeOutput(
+        extracted=extracted,
+        raw_text=pdf.text,
+        words=pdf.words,
+        page_size=(pdf.width, pdf.height),
+        qr=qr,
+    )
     if extracted is None:
         out.failure = "no supported layout recognised / extraction returned nothing"
         return out
@@ -95,8 +100,9 @@ def run_intake(
     extracted.bank_account_number = account
     extracted.bank_ifsc = ifsc
     if account:
-        extracted.field_meta["bank_account_number"] = FieldMeta(source="regex",
-                                                                confidence=Decimal("1.00"))
+        extracted.field_meta["bank_account_number"] = FieldMeta(
+            source="regex", confidence=Decimal("1.00")
+        )
     if ifsc:
         extracted.field_meta["bank_ifsc"] = FieldMeta(source="regex", confidence=Decimal("1.00"))
     if qr is not None:

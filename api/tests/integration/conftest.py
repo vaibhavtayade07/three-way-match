@@ -48,7 +48,8 @@ def clean_db(database: None) -> Iterator[None]:
 
     def wipe() -> None:
         with session_scope() as s:
-            s.execute(text("""
+            s.execute(
+                text("""
                 DELETE FROM erp.payment_status WHERE idempotency_key IN
                     (SELECT idempotency_key FROM erp.ap_ledger_entries WHERE case_id IS NOT NULL);
                 DELETE FROM erp.ap_ledger_entries WHERE case_id IS NOT NULL;
@@ -57,7 +58,9 @@ def clean_db(database: None) -> Iterator[None]:
                 DELETE FROM ap.writeups; DELETE FROM ap.exceptions; DELETE FROM ap.match_results;
                 DELETE FROM ap.extracted_invoices; DELETE FROM ap.cases; DELETE FROM ap.invoice_files;
                 UPDATE ap.agent_profile SET autonomy_level = 'L1';
-            """))
+            """)
+            )
+
     wipe()
     yield
     wipe()

@@ -19,8 +19,13 @@ def validate_pdf(data: bytes, content_type: str | None) -> None:
         raise InvalidUpload("empty file")
     if len(data) > MAX_BYTES:
         raise InvalidUpload("file larger than 10 MB")
-    if content_type not in (None, "", "application/pdf", "application/x-pdf",
-                            "application/octet-stream"):
+    if content_type not in (
+        None,
+        "",
+        "application/pdf",
+        "application/x-pdf",
+        "application/octet-stream",
+    ):
         raise InvalidUpload(f"unsupported content type {content_type}")
     if not data.startswith(PDF_MAGIC):
         raise InvalidUpload("not a PDF (magic bytes missing)")

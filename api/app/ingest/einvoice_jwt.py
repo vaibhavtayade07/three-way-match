@@ -51,8 +51,9 @@ def decode_einvoice(token: str, public_key_path: str | None) -> EInvoiceQr | Non
     verified = False
     if public_key_path and Path(public_key_path).exists():
         key = Path(public_key_path).read_bytes()
-        claims: dict[str, Any] = jwt.decode(token, key, algorithms=[header.get("alg", "RS256")],
-                                            options={"verify_aud": False})
+        claims: dict[str, Any] = jwt.decode(
+            token, key, algorithms=[header.get("alg", "RS256")], options={"verify_aud": False}
+        )
         verified = True
     else:
         claims = jwt.decode(token, options={"verify_signature": False})

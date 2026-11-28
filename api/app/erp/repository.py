@@ -34,19 +34,21 @@ class PostingOutcome:
 class ErpRepository(Protocol):
     """Read side used by Intake/Matcher; write side used only by the Executor."""
 
-    def context_for(self, invoice: ExtractedInvoice, exclude_case_id: str | None = None) -> ErpContext:
+    def context_for(
+        self, invoice: ExtractedInvoice, exclude_case_id: str | None = None
+    ) -> ErpContext:
         """Vendor, candidate POs, GRNs, already-invoiced quantities and prior invoices."""
         ...
 
-    def get_vendor(self, vendor_id: str) -> Vendor | None:
-        ...
+    def get_vendor(self, vendor_id: str) -> Vendor | None: ...
 
     def post_invoice(self, posting: LedgerPosting) -> PostingOutcome:
         """Insert a ledger entry; idempotent on ``posting.idempotency_key``."""
         ...
 
-    def set_payment_status(self, idempotency_key: str, status: str, due_date: date | None) -> None:
-        ...
+    def set_payment_status(
+        self, idempotency_key: str, status: str, due_date: date | None
+    ) -> None: ...
 
 
 def idempotency_key(vendor_id: str, invoice_number: str, invoice_date: date) -> str:

@@ -28,8 +28,10 @@ class PolicyProvider(Protocol):
 
 def file_policy_provider(path: str) -> PolicyProvider:
     """Reads the policy file on every call so the Executor re-check sees the current policy."""
+
     def provide() -> tuple[Policy, str]:
         return parse_policy(Path(path).read_text(encoding="utf-8"))
+
     return provide
 
 
@@ -48,8 +50,9 @@ class AgentDeps:
 Node = Callable[[CaseState], dict[str, Any]]
 
 
-def audited(deps: AgentDeps, name: str, fn: Callable[[CaseState], tuple[dict[str, Any], dict[str, Any]]]
-            ) -> Node:
+def audited(
+    deps: AgentDeps, name: str, fn: Callable[[CaseState], tuple[dict[str, Any], dict[str, Any]]]
+) -> Any:
     """Wrap a node: one audit event in, one out (with duration, model and a summary)."""
     actor = f"{AGENT_ID}/{name}"
 
@@ -61,17 +64,26 @@ def audited(deps: AgentDeps, name: str, fn: Callable[[CaseState], tuple[dict[str
         try:
             update, summary = fn(state)
         except Exception as exc:
-            deps.audit.record("agent.step.failed", actor, case_id,
-                              {"node": name, "error": type(exc).__name__, "detail": str(exc)[:300]})
+            deps.audit.record(
+                "agent.step.failed",
+                actor,
+                case_id,
+                {"node": name, "error": type(exc).__name__, "detail": str(exc)[:300]},
+            )
             raise
         llm_calls = deps.gateway.stats.calls - calls_before
-        deps.audit.record("agent.step.completed", actor, case_id, {
-            "node": name,
-            "duration_ms": int((time.perf_counter() - started) * 1000),
-            "model": deps.gateway.model if llm_calls else None,
-            "llm_calls": llm_calls,
-            "summary": summary,
-        })
+        deps.audit.record(
+            "agent.step.completed",
+            actor,
+            case_id,
+            {
+                "node": name,
+                "duration_ms": int((time.perf_counter() - started) * 1000),
+                "model": deps.gateway.model if llm_calls else None,
+                "llm_calls": llm_calls,
+                "summary": summary,
+            },
+        )
         return update
 
     node.__name__ = name

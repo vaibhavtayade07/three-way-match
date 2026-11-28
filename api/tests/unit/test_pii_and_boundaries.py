@@ -24,10 +24,10 @@ PII = {
     "person": "Rajesh Kumar",
 }
 FIXTURE = f"""Kulkarni Fasteners Pvt Ltd                  TAX INVOICE
-GSTIN: 27AAPCK1234K1Z5    PAN: {PII['pan']}       Invoice No: KF/26-27/0042
-Contact: {PII['person']}, Phone {PII['phone']}, Email {PII['email']}
-Alternate mobile {PII['phone_bare']}
-Bank: HDFC Bank, A/c No: {PII['bank']}, IFSC: {PII['ifsc']}
+GSTIN: 27AAPCK1234K1Z5    PAN: {PII["pan"]}       Invoice No: KF/26-27/0042
+Contact: {PII["person"]}, Phone {PII["phone"]}, Email {PII["email"]}
+Alternate mobile {PII["phone_bare"]}
+Bank: HDFC Bank, A/c No: {PII["bank"]}, IFSC: {PII["ifsc"]}
 1 BLT-0840 Hex Bolt M8x40 Zinc Plated 73181500 1000 NOS 6.50 6,500.00 18% 585.00 585.00 0.00 7,670.00
 Grand Total: 7,670.00
 """
@@ -60,8 +60,13 @@ def test_placeholders_are_stable_within_a_case() -> None:
 
 
 def test_masking_does_not_touch_totals_or_items() -> None:
-    masked = PiiGuard.create(False).session().mask(
-        "For X Ltd - Authorised Signatory\nTotal SGST: 28,831.61\nBall Bearing 6205 2RS 84821011")
+    masked = (
+        PiiGuard.create(False)
+        .session()
+        .mask(
+            "For X Ltd - Authorised Signatory\nTotal SGST: 28,831.61\nBall Bearing 6205 2RS 84821011"
+        )
+    )
     assert "Total SGST: 28,831.61" in masked and "84821011" in masked
 
 
@@ -77,9 +82,13 @@ def test_writer_and_disambiguation_prompts_are_masked(gateway: LlmGateway) -> No
 
 
 def test_llm_numbers_are_parsed_as_decimal_and_bad_output_is_rejected() -> None:
-    good = LlmExtraction(invoice_number="A1", invoice_date="2026-11-05",
-                         supplier_gstin="27AAPCK1234K1Z5", subtotal_taxable="1,000.00",
-                         grand_total="1180.00")
+    good = LlmExtraction(
+        invoice_number="A1",
+        invoice_date="2026-11-05",
+        supplier_gstin="27AAPCK1234K1Z5",
+        subtotal_taxable="1,000.00",
+        grand_total="1180.00",
+    )
     inv = to_extracted(good, "llm")
     assert inv is not None and inv.grand_total == Decimal("1180.00")
     assert inv.invoice_date == date(2026, 11, 5)
@@ -102,8 +111,13 @@ def test_provider_failure_falls_back_without_crashing(monkeypatch: pytest.Monkey
     assert writeup.generated_by == "fallback"
     assert gw.stats.failures == 6  # 3 attempts each for extraction and summary
     with pytest.raises(LlmError):
-        gw.llm_call(agent="x", prompt_name="write_case_summary", variables={"facts": ""},
-                    schema=LlmExtraction, case_id=None)
+        gw.llm_call(
+            agent="x",
+            prompt_name="write_case_summary",
+            variables={"facts": ""},
+            schema=LlmExtraction,
+            case_id=None,
+        )
 
 
 def _imports(path: Path) -> set[str]:
@@ -117,8 +131,16 @@ def _imports(path: Path) -> set[str]:
     return names
 
 
-PROVIDER_SDKS = ("anthropic", "langchain", "langchain_anthropic", "langchain_google_genai",
-                 "langchain_groq", "langchain_ollama", "openai", "google.generativeai")
+PROVIDER_SDKS = (
+    "anthropic",
+    "langchain",
+    "langchain_anthropic",
+    "langchain_google_genai",
+    "langchain_groq",
+    "langchain_ollama",
+    "openai",
+    "google.generativeai",
+)
 
 
 def test_only_llm_package_imports_provider_sdks() -> None:
@@ -137,11 +159,21 @@ def test_only_executor_writes_ledger_and_payment_status() -> None:
     for path in APP.rglob("*.py"):
         source = path.read_text(encoding="utf-8")
         rel = path.relative_to(APP).as_posix()
-        if rel in ("agents/executor.py", "erp/repository.py", "erp/sql_repo.py",
-                   "erp/memory_repo.py", "seed.py", "db/models.py"):
+        if rel in (
+            "agents/executor.py",
+            "erp/repository.py",
+            "erp/sql_repo.py",
+            "erp/memory_repo.py",
+            "seed.py",
+            "db/models.py",
+        ):
             continue
-        for needle in (".post_invoice(", ".set_payment_status(", "ErpLedgerEntry(",
-                       "ErpPaymentStatus("):
+        for needle in (
+            ".post_invoice(",
+            ".set_payment_status(",
+            "ErpLedgerEntry(",
+            "ErpPaymentStatus(",
+        ):
             if needle in source:
                 offenders.append(f"{rel}: {needle}")
     assert offenders == []

@@ -95,8 +95,14 @@ def highest_score_choice(line: InvoiceLine, candidates: Sequence[Candidate]) -> 
 def score_candidate(line: InvoiceLine, po_line: PoLine) -> Decimal:
     """0–100 score: 80% description similarity + 10 for equal HSN + up to 10 for price proximity."""
     ratio = Decimal(
-        str(round(fuzz.token_set_ratio(normalize_text(line.description),
-                                       normalize_text(po_line.description)), 2))
+        str(
+            round(
+                fuzz.token_set_ratio(
+                    normalize_text(line.description), normalize_text(po_line.description)
+                ),
+                2,
+            )
+        )
     )
     hsn_bonus = Decimal("10") if line.hsn_code == po_line.hsn_code else ZERO
     if po_line.unit_price > 0:
@@ -116,13 +122,18 @@ def candidate_pos(invoice: ExtractedInvoice, ctx: ErpContext) -> list[PurchaseOr
     if ctx.vendor is None:
         return []
     return sorted(
-        (po for po in ctx.purchase_orders
-         if po.vendor_id == ctx.vendor.id and po.status != "closed"),
+        (
+            po
+            for po in ctx.purchase_orders
+            if po.vendor_id == ctx.vendor.id and po.status != "closed"
+        ),
         key=lambda po: po.po_date,
     )
 
 
-def _alias_item_code(line: InvoiceLine, memory: Sequence[MemoryRef], vendor_id: str | None) -> tuple[str, str] | None:
+def _alias_item_code(
+    line: InvoiceLine, memory: Sequence[MemoryRef], vendor_id: str | None
+) -> tuple[str, str] | None:
     """Return (item_code, memory_id) if an active description_alias memory applies."""
     wanted = normalize_text(line.description)
     for mem in memory:
@@ -135,7 +146,9 @@ def _alias_item_code(line: InvoiceLine, memory: Sequence[MemoryRef], vendor_id: 
     return None
 
 
-def _grns_for(po_number: str, line_no: int, grns: Sequence[Grn]) -> list[tuple[Grn, Decimal, Decimal]]:
+def _grns_for(
+    po_number: str, line_no: int, grns: Sequence[Grn]
+) -> list[tuple[Grn, Decimal, Decimal]]:
     """(grn, accepted, rejected) for a PO line, oldest GRN first."""
     rows: list[tuple[Grn, Decimal, Decimal]] = []
     for grn in sorted((g for g in grns if g.po_number == po_number), key=lambda g: g.received_date):
@@ -173,7 +186,11 @@ def _select(
         hits = [c for c in candidates if c.line.item_code == code]
         if hits:
             applied.append(mem_id)
-            return _prefer(hits, line, ctx, ledger), "memory", f"description alias from memory #{mem_id}"
+            return (
+                _prefer(hits, line, ctx, ledger),
+                "memory",
+                f"description alias from memory #{mem_id}",
+            )
 
     if line.item_code:
         hits = [c for c in candidates if c.line.item_code == line.item_code]
@@ -200,12 +217,18 @@ def _select(
     return chosen, "llm", f"disambiguated ({choice.reason})"
 
 
-def _prefer(hits: list[Candidate], line: InvoiceLine, ctx: ErpContext, ledger: _Ledger) -> Candidate:
+def _prefer(
+    hits: list[Candidate], line: InvoiceLine, ctx: ErpContext, ledger: _Ledger
+) -> Candidate:
     """Tie-break: enough received qty, then best score (price proximity), oldest PO, line no."""
     return sorted(
         hits,
-        key=lambda c: (_available(c, ctx, ledger) < line.qty, -c.score, c.po_date_ord,
-                       c.line.line_no),
+        key=lambda c: (
+            _available(c, ctx, ledger) < line.qty,
+            -c.score,
+            c.po_date_ord,
+            c.line.line_no,
+        ),
     )[0]
 
 
@@ -251,8 +274,14 @@ def match_invoice(
             for pl in po.lines
         ]
         chosen, method, reason = _select(
-            line, candidates, ctx, ledger, memory, disambiguate,
-            by_override.get(line.line_no), applied,
+            line,
+            candidates,
+            ctx,
+            ledger,
+            memory,
+            disambiguate,
+            by_override.get(line.line_no),
+            applied,
         )
         lm = LineMatch(
             invoice_line_no=line.line_no,
@@ -260,7 +289,7 @@ def match_invoice(
             invoiced_qty=line.qty,
             invoice_price=line.unit_price,
             invoice_gst_rate=line.gst_rate,
-            method=method,  # type: ignore[arg-type]
+            method=method,
             reason=reason,
         )
         if chosen is None:
@@ -279,22 +308,28 @@ def match_invoice(
 
     unmatched = [lm for lm in line_matches if lm.status == "unmatched"]
     if line_matches and len(unmatched) == len(line_matches):
-        exceptions.append(ExceptionItem(
-            code=ExceptionCode.MISSING_PO,
-            severity="critical",
-            message="No purchase order could be found for this vendor and these lines.",
-            details={"po_reference": invoice.po_reference,
-                     "candidate_pos": [po.po_number for po in pos]},
-        ))
+        exceptions.append(
+            ExceptionItem(
+                code=ExceptionCode.MISSING_PO,
+                severity="critical",
+                message="No purchase order could be found for this vendor and these lines.",
+                details={
+                    "po_reference": invoice.po_reference,
+                    "candidate_pos": [po.po_number for po in pos],
+                },
+            )
+        )
     else:
         for lm in unmatched:
-            exceptions.append(ExceptionItem(
-                code=ExceptionCode.UNMATCHED_LINE,
-                severity="major",
-                line_no=lm.invoice_line_no,
-                message=f"Invoice line {lm.invoice_line_no} ('{lm.description}') matches no PO line.",
-                details={"reason": lm.reason or ""},
-            ))
+            exceptions.append(
+                ExceptionItem(
+                    code=ExceptionCode.UNMATCHED_LINE,
+                    severity="major",
+                    line_no=lm.invoice_line_no,
+                    message=f"Invoice line {lm.invoice_line_no} ('{lm.description}') matches no PO line.",
+                    details={"reason": lm.reason or ""},
+                )
+            )
 
     _set_line_status(line_matches, exceptions)
     return MatchResult(
@@ -325,44 +360,71 @@ def _evaluate_line(
     lm.grn_accepted, lm.grn_rejected, lm.already_invoiced = accepted, rejected, already
 
     if line.gst_rate != pl.gst_rate:
-        out.append(ExceptionItem(
-            code=ExceptionCode.TAX_RATE_MISMATCH, severity="major", line_no=line.line_no,
-            message=f"Line {line.line_no} charges GST {line.gst_rate}% but the PO says {pl.gst_rate}%.",
-            details={"invoice_rate": str(line.gst_rate), "po_rate": str(pl.gst_rate)},
-        ))
+        out.append(
+            ExceptionItem(
+                code=ExceptionCode.TAX_RATE_MISMATCH,
+                severity="major",
+                line_no=line.line_no,
+                message=f"Line {line.line_no} charges GST {line.gst_rate}% but the PO says {pl.gst_rate}%.",
+                details={"invoice_rate": str(line.gst_rate), "po_rate": str(pl.gst_rate)},
+            )
+        )
 
     if not grn_rows:
-        out.append(ExceptionItem(
-            code=ExceptionCode.MISSING_GRN, severity="major", line_no=line.line_no,
-            message=f"PO {cand.po_number} line {pl.line_no} has no goods receipt yet.",
-            details={"po_number": cand.po_number, "po_line_no": pl.line_no},
-        ))
+        out.append(
+            ExceptionItem(
+                code=ExceptionCode.MISSING_GRN,
+                severity="major",
+                line_no=line.line_no,
+                message=f"PO {cand.po_number} line {pl.line_no} has no goods receipt yet.",
+                details={"po_number": cand.po_number, "po_line_no": pl.line_no},
+            )
+        )
         return out
 
     if line.qty > available:
         if rejected > 0 and line.qty <= available + rejected:
-            out.append(ExceptionItem(
-                code=ExceptionCode.REJECTED_GOODS_BILLED, severity="major", line_no=line.line_no,
-                message=f"Line {line.line_no} bills {line.qty} but only {available} were accepted; "
-                f"{rejected} were rejected at receipt.",
-                details={"invoiced": str(line.qty), "available": str(available),
-                         "rejected": str(rejected)},
-            ))
+            out.append(
+                ExceptionItem(
+                    code=ExceptionCode.REJECTED_GOODS_BILLED,
+                    severity="major",
+                    line_no=line.line_no,
+                    message=f"Line {line.line_no} bills {line.qty} but only {available} were accepted; "
+                    f"{rejected} were rejected at receipt.",
+                    details={
+                        "invoiced": str(line.qty),
+                        "available": str(available),
+                        "rejected": str(rejected),
+                    },
+                )
+            )
         else:
-            out.append(ExceptionItem(
-                code=ExceptionCode.QTY_OVER_BILLED, severity="major", line_no=line.line_no,
-                message=f"Line {line.line_no} bills {line.qty} but only {available} are accepted "
-                "and not yet invoiced.",
-                details={"invoiced": str(line.qty), "available": str(available),
-                         "accepted": str(accepted), "already_invoiced": str(already)},
-            ))
+            out.append(
+                ExceptionItem(
+                    code=ExceptionCode.QTY_OVER_BILLED,
+                    severity="major",
+                    line_no=line.line_no,
+                    message=f"Line {line.line_no} bills {line.qty} but only {available} are accepted "
+                    "and not yet invoiced.",
+                    details={
+                        "invoiced": str(line.qty),
+                        "available": str(available),
+                        "accepted": str(accepted),
+                        "already_invoiced": str(already),
+                    },
+                )
+            )
     elif accepted < pl.qty_ordered:
-        out.append(ExceptionItem(
-            code=ExceptionCode.PARTIAL_DELIVERY, severity="info", line_no=line.line_no,
-            message=f"Partial delivery: {accepted} of {pl.qty_ordered} received; invoice matches "
-            "what was received.",
-            details={"accepted": str(accepted), "ordered": str(pl.qty_ordered)},
-        ))
+        out.append(
+            ExceptionItem(
+                code=ExceptionCode.PARTIAL_DELIVERY,
+                severity="info",
+                line_no=line.line_no,
+                message=f"Partial delivery: {accepted} of {pl.qty_ordered} received; invoice matches "
+                "what was received.",
+                details={"accepted": str(accepted), "ordered": str(pl.qty_ordered)},
+            )
+        )
 
     to_allocate = min(line.qty, max(available, ZERO))
     skip = already
@@ -374,8 +436,14 @@ def _evaluate_line(
             skip -= consumed
         take = min(usable, to_allocate)
         if take > 0:
-            lm.allocations.append(Allocation(po_number=cand.po_number, po_line_no=pl.line_no,
-                                             grn_number=grn.grn_number, qty=take))
+            lm.allocations.append(
+                Allocation(
+                    po_number=cand.po_number,
+                    po_line_no=pl.line_no,
+                    grn_number=grn.grn_number,
+                    qty=take,
+                )
+            )
             to_allocate -= take
     ledger.take(cand.key, line.qty)
     return out
@@ -412,11 +480,18 @@ def _price_exceptions(
     severity = "minor" if within else "major"
     return [
         ExceptionItem(
-            code=ExceptionCode.PRICE_VARIANCE, severity=severity, line_no=lm.invoice_line_no,
+            code=ExceptionCode.PRICE_VARIANCE,
+            severity=severity,
+            line_no=lm.invoice_line_no,
             message=f"Line {lm.invoice_line_no} price ₹{lm.invoice_price} vs PO ₹{lm.po_price} "
             f"({pct}%, impact ₹{impact}); tolerance {tol_pct}% / ₹{tol_abs} per invoice.",
-            details={"pct": str(pct), "impact": str(impact), "total_impact": str(total_impact),
-                     "tolerance_pct": str(tol_pct), "tolerance_abs": str(tol_abs)},
+            details={
+                "pct": str(pct),
+                "impact": str(impact),
+                "total_impact": str(total_impact),
+                "tolerance_pct": str(tol_pct),
+                "tolerance_abs": str(tol_abs),
+            },
         )
         for lm, pct, impact in hits
     ]

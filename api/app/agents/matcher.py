@@ -38,9 +38,14 @@ def make_matcher(deps: AgentDeps) -> Any:
             overrides = action.edits.line_overrides
         ctx = deps.repo.context_for(inv, exclude_case_id=case_id)
         memory = deps.memory.active_for(ctx.vendor.id if ctx.vendor else None)
-        match = match_invoice(inv, ctx, policy, memory=memory,
-                              disambiguate=deps.gateway.disambiguator(case_id),
-                              overrides=overrides)
+        match = match_invoice(
+            inv,
+            ctx,
+            policy,
+            memory=memory,
+            disambiguate=deps.gateway.disambiguator(case_id),
+            overrides=overrides,
+        )
         used = set(match.applied_memory_ids)
         applied = [m for m in state.get("applied_memory", []) if m.get("kind") == "extraction_hint"]
         applied += [m.model_dump(mode="json") for m in memory if m.id in used]
@@ -52,8 +57,15 @@ def make_matcher(deps: AgentDeps) -> Any:
             "exceptions": [f"{e.code.value}:{e.severity}" for e in match.exceptions],
             "memory_applied": sorted(used),
         }
-        return ({"match": dump(match), "extracted": dump(inv), "erp_context": dump(ctx),
-                 "applied_memory": applied}, summary)
+        return (
+            {
+                "match": dump(match),
+                "extracted": dump(inv),
+                "erp_context": dump(ctx),
+                "applied_memory": applied,
+            },
+            summary,
+        )
 
     return matcher
 

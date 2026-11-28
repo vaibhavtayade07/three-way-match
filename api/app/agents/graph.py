@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+from langchain_core.runnables import RunnableConfig
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
@@ -64,27 +65,43 @@ def _propose_memories(deps: AgentDeps, state: CaseState, action: HumanAction) ->
     vendor_id = ctx.vendor.id if ctx and ctx.vendor else None
     owner = deps.settings.agent_owner_email
     created: list[int] = []
-    po_lines = {(po.po_number, pl.line_no): pl for po in (ctx.purchase_orders if ctx else [])
-                for pl in po.lines}
+    po_lines = {
+        (po.po_number, pl.line_no): pl
+        for po in (ctx.purchase_orders if ctx else [])
+        for pl in po.lines
+    }
     for ov in action.edits.line_overrides:
-        line = next((ln for ln in (inv.lines if inv else []) if ln.line_no == ov.invoice_line_no),
-                    None)
+        line = next(
+            (ln for ln in (inv.lines if inv else []) if ln.line_no == ov.invoice_line_no), None
+        )
         pl = po_lines.get((ov.po_number, ov.po_line_no))
         if line is None or pl is None or vendor_id is None:
             continue
-        mid = deps.memory.propose(kind="description_alias", scope="vendor", vendor_id=vendor_id,
-                                  content={"alias": line.description, "item_code": pl.item_code},
-                                  case_id=state["case_id"], created_by=action.user_email,
-                                  owner=owner)
+        mid = deps.memory.propose(
+            kind="description_alias",
+            scope="vendor",
+            vendor_id=vendor_id,
+            content={"alias": line.description, "item_code": pl.item_code},
+            case_id=state["case_id"],
+            created_by=action.user_email,
+            owner=owner,
+        )
         if mid is not None:
             created.append(mid)
     for field_name, value in action.edits.field_overrides.items():
         mid = deps.memory.propose(
-            kind="extraction_hint", scope="vendor" if vendor_id else "global", vendor_id=vendor_id,
-            content={"field": field_name,
-                     "hint": f"A reviewer corrected '{field_name}' to '{value}' for this supplier; "
-                             "read this field carefully."},
-            case_id=state["case_id"], created_by=action.user_email, owner=owner)
+            kind="extraction_hint",
+            scope="vendor" if vendor_id else "global",
+            vendor_id=vendor_id,
+            content={
+                "field": field_name,
+                "hint": f"A reviewer corrected '{field_name}' to '{value}' for this supplier; "
+                "read this field carefully.",
+            },
+            case_id=state["case_id"],
+            created_by=action.user_email,
+            owner=owner,
+        )
         if mid is not None:
             created.append(mid)
     return created
@@ -97,23 +114,43 @@ def make_human_review(deps: AgentDeps) -> Any:
         match = get_model(state, "match", MatchResult)
         case = deps.store.get(case_id)
         if case is not None and case.status != "awaiting_approval":
-            reason = decision.reason if decision else "Extraction failed; the document needs a human."
+            reason = (
+                decision.reason if decision else "Extraction failed; the document needs a human."
+            )
             deps.store.set_status(case_id, "awaiting_approval", waiting_reason=reason)
-            deps.audit.record("case.awaiting_approval", f"{AGENT_ID}/policy", case_id, {
-                "required_approver_role": decision.required_approver_role if decision else "ap_owner",
-                "reason": reason,
-            })
-        raw = interrupt({
-            "case_id": case_id,
-            "decision": dump(decision),
-            "exceptions": [f"{e.code.value}:{e.severity}" for e in (match.exceptions if match else [])],
-        })
+            deps.audit.record(
+                "case.awaiting_approval",
+                f"{AGENT_ID}/policy",
+                case_id,
+                {
+                    "required_approver_role": decision.required_approver_role
+                    if decision
+                    else "ap_owner",
+                    "reason": reason,
+                },
+            )
+        raw = interrupt(
+            {
+                "case_id": case_id,
+                "decision": dump(decision),
+                "exceptions": [
+                    f"{e.code.value}:{e.severity}" for e in (match.exceptions if match else [])
+                ],
+            }
+        )
         action = HumanAction.model_validate(raw)
         deps.store.save_human_action(case_id, action)
-        deps.audit.record("human.action", action.user_email, case_id, {
-            "action": action.action, "role": action.user_role, "comment": action.comment,
-            "edits": action.edits.model_dump(mode="json") if action.edits else None,
-        })
+        deps.audit.record(
+            "human.action",
+            action.user_email,
+            case_id,
+            {
+                "action": action.action,
+                "role": action.user_role,
+                "comment": action.comment,
+                "edits": action.edits.model_dump(mode="json") if action.edits else None,
+            },
+        )
         if action.action == "approve":
             deps.store.set_status(case_id, "approved")
         proposed = _propose_memories(deps, state, action) if action.action == "edit" else []
@@ -121,8 +158,9 @@ def make_human_review(deps: AgentDeps) -> Any:
         if action.action == "edit":
             update.update({"decision": None, "writeup": None, "execution": None})
             if proposed:
-                deps.audit.record("memory.proposals_created", f"{AGENT_ID}", case_id,
-                                  {"memory_ids": proposed})
+                deps.audit.record(
+                    "memory.proposals_created", f"{AGENT_ID}", case_id, {"memory_ids": proposed}
+                )
         return update
 
     return human_review
@@ -145,8 +183,9 @@ def make_record(deps: AgentDeps) -> Any:
         else:
             status = "rejected" if action is not None else "failed"
         deps.store.set_status(case_id, status, error=error)
-        deps.audit.record("case.closed", f"{AGENT_ID}/record", case_id,
-                          {"status": status, "error": error})
+        deps.audit.record(
+            "case.closed", f"{AGENT_ID}/record", case_id, {"status": status, "error": error}
+        )
         return {}
 
     return record
@@ -184,7 +223,7 @@ class GraphRunner:
         self.graph = build_graph(deps).compile(checkpointer=checkpointer)
 
     @staticmethod
-    def config(case_id: str) -> dict[str, Any]:
+    def config(case_id: str) -> RunnableConfig:
         return {"configurable": {"thread_id": case_id}, "recursion_limit": 50}
 
     def _run(self, case_id: str, payload: Any) -> None:
@@ -192,19 +231,39 @@ class GraphRunner:
             self.graph.invoke(payload, self.config(case_id))
         except Exception as exc:
             log.exception("case %s failed", case_id)
-            self.deps.store.set_status(case_id, "failed", error=f"{type(exc).__name__}: {exc}"[:500])
-            self.deps.audit.record("case.failed", AGENT_ID, case_id,
-                                   {"error": type(exc).__name__, "detail": str(exc)[:300]})
+            self.deps.store.set_status(
+                case_id, "failed", error=f"{type(exc).__name__}: {exc}"[:500]
+            )
+            self.deps.audit.record(
+                "case.failed",
+                AGENT_ID,
+                case_id,
+                {"error": type(exc).__name__, "detail": str(exc)[:300]},
+            )
 
-    def start(self, case_id: str, invoice_file_id: str, autonomy_level: str, policy_hash: str) -> None:
-        self.deps.audit.record("case.started", AGENT_ID, case_id,
-                               {"autonomy_level": autonomy_level, "policy_hash": policy_hash})
+    def start(
+        self, case_id: str, invoice_file_id: str, autonomy_level: str, policy_hash: str
+    ) -> None:
+        self.deps.audit.record(
+            "case.started",
+            AGENT_ID,
+            case_id,
+            {"autonomy_level": autonomy_level, "policy_hash": policy_hash},
+        )
         initial: CaseState = {
-            "case_id": case_id, "invoice_file_id": invoice_file_id,
+            "case_id": case_id,
+            "invoice_file_id": invoice_file_id,
             "autonomy_level": autonomy_level,  # type: ignore[typeddict-item]
-            "policy_version_hash": policy_hash, "extracted": None, "erp_context": None,
-            "match": None, "applied_memory": [], "decision": None, "writeup": None,
-            "human_action": None, "execution": None, "errors": [],
+            "policy_version_hash": policy_hash,
+            "extracted": None,
+            "erp_context": None,
+            "match": None,
+            "applied_memory": [],
+            "decision": None,
+            "writeup": None,
+            "human_action": None,
+            "execution": None,
+            "errors": [],
         }
         self._run(case_id, initial)
 

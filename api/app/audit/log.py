@@ -48,15 +48,32 @@ def canonical_json(obj: Any) -> str:
     return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
-def compute_hash(prev_hash: str, ts: datetime, case_id: str | None, actor: str, event_type: str,
-                 payload: dict[str, Any]) -> str:
-    body = {"ts": ts.astimezone(UTC).isoformat(), "case_id": case_id, "actor": actor,
-            "event_type": event_type, "payload": payload, "prev_hash": prev_hash}
+def compute_hash(
+    prev_hash: str,
+    ts: datetime,
+    case_id: str | None,
+    actor: str,
+    event_type: str,
+    payload: dict[str, Any],
+) -> str:
+    body = {
+        "ts": ts.astimezone(UTC).isoformat(),
+        "case_id": case_id,
+        "actor": actor,
+        "event_type": event_type,
+        "payload": payload,
+        "prev_hash": prev_hash,
+    }
     return hashlib.sha256((prev_hash + canonical_json(body)).encode("utf-8")).hexdigest()
 
 
-def append_event(session: Session, event_type: str, actor: str, case_id: str | uuid.UUID | None = None,
-                 payload: dict[str, Any] | None = None) -> AuditEvent:
+def append_event(
+    session: Session,
+    event_type: str,
+    actor: str,
+    case_id: str | uuid.UUID | None = None,
+    payload: dict[str, Any] | None = None,
+) -> AuditEvent:
     """Append one event inside the caller's transaction."""
     session.execute(text("SELECT pg_advisory_xact_lock(:k)"), {"k": _LOCK_KEY})
     last = session.execute(
@@ -66,9 +83,15 @@ def append_event(session: Session, event_type: str, actor: str, case_id: str | u
     ts = datetime.now(UTC)
     clean = _jsonable(payload or {})
     cid = str(case_id) if case_id else None
-    event = AuditEvent(ts=ts, case_id=uuid.UUID(cid) if cid else None, actor=actor,
-                       event_type=event_type, payload=clean, prev_hash=prev,
-                       hash=compute_hash(prev, ts, cid, actor, event_type, clean))
+    event = AuditEvent(
+        ts=ts,
+        case_id=uuid.UUID(cid) if cid else None,
+        actor=actor,
+        event_type=event_type,
+        payload=clean,
+        prev_hash=prev,
+        hash=compute_hash(prev, ts, cid, actor, event_type, clean),
+    )
     session.add(event)
     session.flush()
     return event
@@ -77,8 +100,13 @@ def append_event(session: Session, event_type: str, actor: str, case_id: str | u
 class AuditLog:
     """Convenience wrapper that appends in its own short transaction."""
 
-    def record(self, event_type: str, actor: str, case_id: str | uuid.UUID | None = None,
-               payload: dict[str, Any] | None = None) -> None:
+    def record(
+        self,
+        event_type: str,
+        actor: str,
+        case_id: str | uuid.UUID | None = None,
+        payload: dict[str, Any] | None = None,
+    ) -> None:
         with session_scope() as session:
             append_event(session, event_type, actor, case_id, payload)
 
@@ -90,11 +118,24 @@ def verify_chain(session: Session) -> dict[str, Any]:
     rows = session.execute(select(AuditEvent).order_by(AuditEvent.id)).scalars()
     for ev in rows:
         count += 1
-        expected = compute_hash(prev, ev.ts, str(ev.case_id) if ev.case_id else None, ev.actor,
-                                ev.event_type, ev.payload)
+        expected = compute_hash(
+            prev,
+            ev.ts,
+            str(ev.case_id) if ev.case_id else None,
+            ev.actor,
+            ev.event_type,
+            ev.payload,
+        )
         if ev.prev_hash != prev or ev.hash != expected:
-            return {"ok": False, "events_checked": count, "first_break": {
-                "id": ev.id, "event_type": ev.event_type, "ts": ev.ts.isoformat(),
-                "reason": "prev_hash mismatch" if ev.prev_hash != prev else "hash mismatch"}}
+            return {
+                "ok": False,
+                "events_checked": count,
+                "first_break": {
+                    "id": ev.id,
+                    "event_type": ev.event_type,
+                    "ts": ev.ts.isoformat(),
+                    "reason": "prev_hash mismatch" if ev.prev_hash != prev else "hash mismatch",
+                },
+            }
         prev = ev.hash
     return {"ok": True, "events_checked": count, "first_break": None, "head": prev}

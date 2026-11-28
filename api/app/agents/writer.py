@@ -19,8 +19,13 @@ def make_writer(deps: AgentDeps) -> Any:
         vendor_name = ctx.vendor.legal_name if ctx and ctx.vendor else None
         writeup = deps.gateway.write_case(match, decision, inv, vendor_name, case_id)
         deps.store.save_writeup(case_id, writeup)
-        return ({"writeup": dump(writeup)},
-                {"generated_by": writeup.generated_by, "email_draft": writeup.email_draft is not None,
-                 "prompt_versions": writeup.prompt_versions})
+        return (
+            {"writeup": dump(writeup)},
+            {
+                "generated_by": writeup.generated_by,
+                "email_draft": writeup.email_draft is not None,
+                "prompt_versions": writeup.prompt_versions,
+            },
+        )
 
     return writer

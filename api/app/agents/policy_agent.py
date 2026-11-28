@@ -20,8 +20,14 @@ def make_policy(deps: AgentDeps) -> Any:
         assert match is not None
         decision = decide(match, policy, state["autonomy_level"], policy_hash, memory_refs(state))
         deps.store.save_decision(case_id, decision)
-        return ({"decision": dump(decision)},
-                {"outcome": decision.outcome.value, "auto_execute": decision.auto_execute,
-                 "rule": decision.rule, "required_approver_role": decision.required_approver_role})
+        return (
+            {"decision": dump(decision)},
+            {
+                "outcome": decision.outcome.value,
+                "auto_execute": decision.auto_execute,
+                "rule": decision.rule,
+                "required_approver_role": decision.required_approver_role,
+            },
+        )
 
     return policy_node

@@ -12,8 +12,14 @@ from app.ingest.pipeline import run_intake
 from app.schemas.models import ExceptionCode, ExceptionItem, ExtractedInvoice, MatchResult
 
 GSTIN_IN_TEXT = re.compile(r"\b\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]\b")
-BOX_FIELDS = ("invoice_number", "supplier_gstin", "po_reference", "grand_total",
-              "subtotal_taxable", "invoice_date")
+BOX_FIELDS = (
+    "invoice_number",
+    "supplier_gstin",
+    "po_reference",
+    "grand_total",
+    "subtotal_taxable",
+    "invoice_date",
+)
 
 
 def _extraction_hints(deps: AgentDeps, raw_text: str) -> tuple[list[str], list[dict[str, Any]]]:
@@ -37,8 +43,7 @@ def _extraction_hints(deps: AgentDeps, raw_text: str) -> tuple[list[str], list[d
     return hints, applied
 
 
-def _boxes(words: list[WordBox], inv: ExtractedInvoice,
-           page: tuple[Any, Any]) -> dict[str, Any]:
+def _boxes(words: list[WordBox], inv: ExtractedInvoice, page: tuple[Any, Any]) -> dict[str, Any]:
     from app.domain.money import format_inr
 
     found: dict[str, Any] = {"page_width": page[0], "page_height": page[1], "fields": {}}
@@ -49,8 +54,9 @@ def _boxes(words: list[WordBox], inv: ExtractedInvoice,
         text = format_inr(value) if name in ("grand_total", "subtotal_taxable") else str(value)
         hits = find_boxes(words, text)
         if hits:
-            found["fields"][name] = [{k: w[k] for k in ("page", "x0", "top", "x1", "bottom")}
-                                     for w in hits]
+            found["fields"][name] = [
+                {k: w[k] for k in ("page", "x0", "top", "x1", "bottom")} for w in hits
+            ]
     return found
 
 
@@ -76,29 +82,54 @@ def make_intake(deps: AgentDeps) -> Any:
         except Exception:
             hints, applied = [], []
 
-        out = run_intake(pdf, extractor, session.mask, deps.settings.einvoice_public_key_path,
-                         policy.min_extraction_confidence)
+        out = run_intake(
+            pdf,
+            extractor,
+            session.mask,
+            deps.settings.einvoice_public_key_path,
+            policy.min_extraction_confidence,
+        )
         inv = out.extracted
         if inv is None:
             failure = out.failure or "extraction failed"
-            match = MatchResult(exceptions=[ExceptionItem(
-                code=ExceptionCode.EXTRACTION_UNCERTAIN, severity="critical",
-                message="The invoice could not be read: " + failure)])
+            match = MatchResult(
+                exceptions=[
+                    ExceptionItem(
+                        code=ExceptionCode.EXTRACTION_UNCERTAIN,
+                        severity="critical",
+                        message="The invoice could not be read: " + failure,
+                    )
+                ]
+            )
             deps.store.save_extracted(case_id, None, {})
             deps.store.save_match(case_id, match)
-            return ({"extracted": None, "erp_context": None, "match": dump(match),
-                     "applied_memory": applied, "errors": [*state.get("errors", []), failure]},
-                    {"result": "failed", "reason": failure, "pii_masked": session.masked_count})
+            return (
+                {
+                    "extracted": None,
+                    "erp_context": None,
+                    "match": dump(match),
+                    "applied_memory": applied,
+                    "errors": [*state.get("errors", []), failure],
+                },
+                {"result": "failed", "reason": failure, "pii_masked": session.masked_count},
+            )
 
         ctx = deps.repo.context_for(inv, exclude_case_id=case_id)
         deps.store.save_extracted(case_id, inv, _boxes(out.words, inv, out.page_size))
         summary = {
-            "template": inv.template, "qr": inv.qr_present, "qr_verified": inv.qr_verified,
-            "lines": len(inv.lines), "validation_issues": len(inv.validation_issues),
-            "vendor_found": ctx.vendor is not None, "candidate_pos": len(ctx.purchase_orders),
-            "pii_masked": session.masked_count, "hints_applied": [m["id"] for m in applied],
+            "template": inv.template,
+            "qr": inv.qr_present,
+            "qr_verified": inv.qr_verified,
+            "lines": len(inv.lines),
+            "validation_issues": len(inv.validation_issues),
+            "vendor_found": ctx.vendor is not None,
+            "candidate_pos": len(ctx.purchase_orders),
+            "pii_masked": session.masked_count,
+            "hints_applied": [m["id"] for m in applied],
         }
-        return ({"extracted": dump(inv), "erp_context": dump(ctx), "applied_memory": applied},
-                summary)
+        return (
+            {"extracted": dump(inv), "erp_context": dump(ctx), "applied_memory": applied},
+            summary,
+        )
 
     return intake

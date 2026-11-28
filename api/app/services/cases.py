@@ -38,12 +38,23 @@ def _uuid(value: str | uuid.UUID) -> uuid.UUID:
 
 
 class CaseStore:
-    def create(self, invoice_file_id: str, user_id: str, autonomy_level: str, policy_hash: str,
-               duplicate_file: bool) -> str:
+    def create(
+        self,
+        invoice_file_id: str,
+        user_id: str,
+        autonomy_level: str,
+        policy_hash: str,
+        duplicate_file: bool,
+    ) -> str:
         with session_scope() as s:
-            case = Case(invoice_file_id=_uuid(invoice_file_id), created_by=_uuid(user_id),
-                        autonomy_level_at_run=autonomy_level, policy_version_hash=policy_hash,
-                        duplicate_file=duplicate_file, status="received")
+            case = Case(
+                invoice_file_id=_uuid(invoice_file_id),
+                created_by=_uuid(user_id),
+                autonomy_level_at_run=autonomy_level,
+                policy_version_hash=policy_hash,
+                duplicate_file=duplicate_file,
+                status="received",
+            )
             s.add(case)
             s.flush()
             return str(case.id)
@@ -71,8 +82,9 @@ class CaseStore:
             if status in TERMINAL and case.closed_at is None:
                 case.closed_at = datetime.now(UTC)
 
-    def save_extracted(self, case_id: str, extracted: ExtractedInvoice | None,
-                       boxes: dict[str, Any]) -> None:
+    def save_extracted(
+        self, case_id: str, extracted: ExtractedInvoice | None, boxes: dict[str, Any]
+    ) -> None:
         with session_scope() as s:
             cid = _uuid(case_id)
             row = s.get(ExtractedInvoiceRow, cid)
@@ -98,9 +110,16 @@ class CaseStore:
                 row.data = data
             s.execute(delete(ExceptionRow).where(ExceptionRow.case_id == cid))
             for e in match.exceptions:
-                s.add(ExceptionRow(case_id=cid, code=e.code.value, severity=e.severity,
-                                   line_no=e.line_no, message=e.message,
-                                   details=_json(e.details)))
+                s.add(
+                    ExceptionRow(
+                        case_id=cid,
+                        code=e.code.value,
+                        severity=e.severity,
+                        line_no=e.line_no,
+                        message=e.message,
+                        details=_json(e.details),
+                    )
+                )
             case = s.get(Case, cid)
             if case is not None:
                 case.vendor_id = _uuid(match.vendor_id) if match.vendor_id else None
@@ -131,12 +150,19 @@ class CaseStore:
     def save_human_action(self, case_id: str, action: HumanAction) -> None:
         with session_scope() as s:
             user = s.execute(select(User).where(User.email == action.user_email)).scalar_one()
-            s.add(HumanActionRow(case_id=_uuid(case_id), user_id=user.id, action=action.action,
-                                 comment=action.comment,
-                                 edits=action.edits.model_dump(mode="json") if action.edits else None))
+            s.add(
+                HumanActionRow(
+                    case_id=_uuid(case_id),
+                    user_id=user.id,
+                    action=action.action,
+                    comment=action.comment,
+                    edits=action.edits.model_dump(mode="json") if action.edits else None,
+                )
+            )
 
-    def save_execution(self, case_id: str, execution: ExecutionResult,
-                       match: MatchResult | None) -> None:
+    def save_execution(
+        self, case_id: str, execution: ExecutionResult, match: MatchResult | None
+    ) -> None:
         with session_scope() as s:
             cid = _uuid(case_id)
             case = s.get(Case, cid)
@@ -146,9 +172,16 @@ class CaseStore:
                 s.execute(delete(InvoiceLineAllocation).where(InvoiceLineAllocation.case_id == cid))
                 for lm in match.line_matches:
                     for a in lm.allocations:
-                        s.add(InvoiceLineAllocation(case_id=cid, invoice_line_no=lm.invoice_line_no,
-                                                    po_number=a.po_number, po_line_no=a.po_line_no,
-                                                    grn_number=a.grn_number, qty=a.qty))
+                        s.add(
+                            InvoiceLineAllocation(
+                                case_id=cid,
+                                invoice_line_no=lm.invoice_line_no,
+                                po_number=a.po_number,
+                                po_line_no=a.po_line_no,
+                                grn_number=a.grn_number,
+                                qty=a.qty,
+                            )
+                        )
 
 
 def _json(value: Any) -> Any:

@@ -92,7 +92,9 @@ class ErpGrn(Base):
     po_number: Mapped[str] = mapped_column(ForeignKey("erp.purchase_orders.po_number"), index=True)
     received_date: Mapped[date] = mapped_column(Date)
     warehouse: Mapped[str] = mapped_column(String(40))
-    lines: Mapped[list[ErpGrnLine]] = relationship(order_by="ErpGrnLine.po_line_no", lazy="selectin")
+    lines: Mapped[list[ErpGrnLine]] = relationship(
+        order_by="ErpGrnLine.po_line_no", lazy="selectin"
+    )
 
 
 class ErpGrnLine(Base):
@@ -132,11 +134,13 @@ class ErpPaymentStatus(Base):
     __table_args__ = {"schema": "erp"}
 
     idempotency_key: Mapped[str] = mapped_column(
-        ForeignKey("erp.ap_ledger_entries.idempotency_key"), primary_key=True)
+        ForeignKey("erp.ap_ledger_entries.idempotency_key"), primary_key=True
+    )
     status: Mapped[str] = mapped_column(String(10))  # held | released
     due_date: Mapped[date | None] = mapped_column(Date, nullable=True)
-    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(),
-                                                 onupdate=func.now())
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
+    )
 
 
 # ============================================================================ ap
@@ -163,8 +167,9 @@ class AgentProfile(Base):
     description: Mapped[str] = mapped_column(Text)
     owner_user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("ap.users.id"))
     autonomy_level: Mapped[str] = mapped_column(String(2), default="L1")
-    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(),
-                                                 onupdate=func.now())
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
+    )
 
 
 class InvoiceFile(Base):
@@ -177,7 +182,9 @@ class InvoiceFile(Base):
     storage_path: Mapped[str] = mapped_column(String(500))
     size_bytes: Mapped[int] = mapped_column(Integer)
     uploaded_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("ap.users.id"))
-    uploaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    uploaded_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
 
 
 class Case(Base):
@@ -185,7 +192,9 @@ class Case(Base):
     __table_args__ = {"schema": "ap"}
 
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=_uuid)
-    invoice_file_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("ap.invoice_files.id"), index=True)
+    invoice_file_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("ap.invoice_files.id"), index=True
+    )
     status: Mapped[str] = mapped_column(String(30), index=True, default="received")
     autonomy_level_at_run: Mapped[str] = mapped_column(String(2))
     policy_version_hash: Mapped[str] = mapped_column(String(64))
@@ -193,7 +202,9 @@ class Case(Base):
     decision_json: Mapped[dict[str, Any] | None] = mapped_column(JSONB, nullable=True)
     execution_json: Mapped[dict[str, Any] | None] = mapped_column(JSONB, nullable=True)
     grand_total: Mapped[Decimal | None] = mapped_column(MONEY, nullable=True)
-    vendor_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), nullable=True, index=True)
+    vendor_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), nullable=True, index=True
+    )
     invoice_number: Mapped[str | None] = mapped_column(String(60), nullable=True)
     invoice_date: Mapped[date | None] = mapped_column(Date, nullable=True)
     max_severity: Mapped[str | None] = mapped_column(String(10), nullable=True)
@@ -201,10 +212,12 @@ class Case(Base):
     duplicate_file: Mapped[bool] = mapped_column(Boolean, default=False)
     error: Mapped[str | None] = mapped_column(Text, nullable=True)
     created_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("ap.users.id"))
-    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(),
-                                                 index=True)
-    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(),
-                                                 onupdate=func.now())
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True
+    )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
+    )
     decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     closed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
@@ -283,10 +296,14 @@ class AgentMemory(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     scope: Mapped[str] = mapped_column(String(10))
-    vendor_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), nullable=True, index=True)
+    vendor_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), nullable=True, index=True
+    )
     kind: Mapped[str] = mapped_column(String(30))
     content: Mapped[dict[str, Any]] = mapped_column(JSONB)
-    created_from_case_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), nullable=True)
+    created_from_case_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), nullable=True
+    )
     created_by: Mapped[str] = mapped_column(String(200))
     owner: Mapped[str] = mapped_column(String(200))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

@@ -41,7 +41,9 @@ def test_vendor_gstins_have_valid_checksums() -> None:
 @pytest.mark.parametrize("stem", ["001_clean", "002_clean", "003_clean", "004_clean"])
 def test_each_layout_parses_and_reconciles(stem: str) -> None:
     pdf = (GOLDEN / "invoices" / f"{stem}.pdf").read_bytes()
-    out = run_intake(pdf, parse_known_template, lambda s: s, KEY, __import__("decimal").Decimal("0.85"))
+    out = run_intake(
+        pdf, parse_known_template, lambda s: s, KEY, __import__("decimal").Decimal("0.85")
+    )
     assert out.extracted is not None
     assert out.extracted.validation_issues == []
     truth = json.loads((GOLDEN / "invoices" / f"{stem}.truth.json").read_text())
@@ -62,9 +64,23 @@ def test_tampered_qr_signature_is_rejected(tmp_path: Path) -> None:
     from cryptography.hazmat.primitives.asymmetric import rsa
 
     other = rsa.generate_private_key(public_exponent=65537, key_size=2048)
-    token = jwt.encode({"data": json.dumps({"SellerGstin": "x", "BuyerGstin": "y", "DocNo": "1",
-                                            "DocDt": "01/01/2026", "TotInvVal": "1",
-                                            "ItemCnt": 1, "Irn": "z"})}, other, algorithm="RS256")
+    token = jwt.encode(
+        {
+            "data": json.dumps(
+                {
+                    "SellerGstin": "x",
+                    "BuyerGstin": "y",
+                    "DocNo": "1",
+                    "DocDt": "01/01/2026",
+                    "TotInvVal": "1",
+                    "ItemCnt": 1,
+                    "Irn": "z",
+                }
+            )
+        },
+        other,
+        algorithm="RS256",
+    )
     with pytest.raises(jwt.InvalidSignatureError):
         decode_einvoice(token, KEY)
     unverified = decode_einvoice(token, None)

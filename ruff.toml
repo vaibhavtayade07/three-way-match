@@ -1,0 +1,8 @@
+extend = "api/pyproject.toml"
+
+[lint.per-file-ignores]
+"scripts/**" = ["S105", "S106", "S603", "S607", "BLE001"]
+"api/tests/**" = ["S105", "S106", "S108"]
+
+[format]
+exclude = ["*.md"]
