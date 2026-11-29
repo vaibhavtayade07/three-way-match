@@ -59,6 +59,16 @@ def test_qr_is_decoded_and_verified() -> None:
     assert qr is not None and qr.verified
 
 
+def test_qr_decode_is_safe_across_worker_threads() -> None:
+    """Regression: parallel PDFium use segfaulted the API when several invoices ran at once."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    pdfs = [p.read_bytes() for p in sorted((GOLDEN / "invoices").glob("*.pdf"))[:12]]
+    expected = [decode_qr_texts(b) for b in pdfs]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        assert list(pool.map(decode_qr_texts, pdfs)) == expected
+
+
 def test_tampered_qr_signature_is_rejected(tmp_path: Path) -> None:
     import jwt
     from cryptography.hazmat.primitives.asymmetric import rsa

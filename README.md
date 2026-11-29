@@ -27,7 +27,7 @@ decides how much they may do alone, approves exceptions and answers for the outc
 ## Quick start (no API key needed)
 
 ```bash
-git clone <this repo> three-way-match && cd three-way-match
+git clone https://github.com/vaibhavtayade07/three-way-match.git && cd three-way-match
 docker compose up --build
 ```
 

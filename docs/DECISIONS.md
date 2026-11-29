@@ -164,3 +164,10 @@ At 1280 px the three-panel case view needs the space; the sidebar shows icons on
 
 New installations start at L1 (Suggest): every case waits for a human. The owner raises it in
 the UI, with an audited reason. This is the conservative default for a system that moves money.
+
+## D-020 PDFium calls are serialised with a process-wide lock
+
+Cases run on a 4-thread worker pool, and PDFium (via `pypdfium2`) is not thread-safe: two
+invoices rendered at once segfaulted the API process. `app/ingest/qr.py` holds one lock while
+it opens and renders pages; QR decoding (zxing-cpp) runs outside the lock. Rendering is a small
+share of case time, so the lock costs little throughput.
