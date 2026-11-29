@@ -6,9 +6,9 @@ audit trail, PII masking, governed memory and a measured evaluation suite.**
 
 ## Demo video
 
-[![Watch the 30-second demo](docs/demo-thumb.png)](docs/demo.mp4)
+https://github.com/user-attachments/assets/98158cc5-ea99-47cc-9ea7-077b15ed8a5c
 
-**[▶ Watch the demo (30 s, MP4)](docs/demo.mp4)** — click the image or link; GitHub plays it in the browser.
+30-second demo. Full-quality file: [`docs/demo.mp4`](docs/demo.mp4).
 
 ![Case view](docs/case-view.png)
 
