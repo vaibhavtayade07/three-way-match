@@ -53,8 +53,10 @@ def validate_extraction(
     if not invoice.lines:
         issues.append("no invoice lines were extracted")
 
+    # SPEC §7: confidence gates the REQUIRED fields (and every line). Optional fields such as
+    # tax totals are still checked by grounding and arithmetic below.
     for name, meta in invoice.field_meta.items():
-        if meta.confidence < min_confidence:
+        if name in REQUIRED_HEADER_FIELDS and meta.confidence < min_confidence:
             issues.append(f"field '{name}' confidence {meta.confidence} < {min_confidence}")
     for line in invoice.lines:
         if line.confidence < min_confidence:

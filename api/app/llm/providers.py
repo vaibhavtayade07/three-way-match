@@ -20,7 +20,7 @@ def model_name(settings: Settings, provider: str) -> str:
     return {
         "anthropic": settings.anthropic_model or "claude-sonnet-5-5",
         "gemini": settings.gemini_model or "gemini-flash-latest",
-        "groq": settings.groq_model or "llama-3.3-70b-versatile",
+        "groq": settings.groq_model or "openai/gpt-oss-120b",
         "ollama": settings.ollama_model or "llama3.1:8b",
     }.get(provider, "unknown")
 
@@ -53,7 +53,9 @@ def structured(chat_model: Any, provider: str, schema: type[BaseModel]) -> Any:
     Anthropic uses native JSON-schema structured outputs: current Claude models reject a forced
     ``tool_choice``, which LangChain's default function-calling mode would send.
     """
-    method = "json_schema" if provider in ("anthropic", "ollama") else "function_calling"
+    # Groq's gpt-oss models sometimes answer in prose when a tool call is forced; JSON-schema
+    # mode constrains the output instead.
+    method = "json_schema" if provider in ("anthropic", "ollama", "groq") else "function_calling"
     return chat_model.with_structured_output(schema, method=method, include_raw=True)
 
 

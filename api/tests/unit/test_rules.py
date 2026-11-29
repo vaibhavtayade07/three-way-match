@@ -379,3 +379,25 @@ def test_tolerance_memory_only_tightens() -> None:
 def test_field_meta_is_kept() -> None:
     inv = f.invoice(field_meta={"invoice_number": FieldMeta(source="qr", confidence=D("1"))})
     assert run(inv).exceptions == []
+
+
+def test_confidence_gate_covers_required_fields_and_lines() -> None:
+    from app.domain.validation import validate_extraction
+
+    low = FieldMeta(source="llm", confidence=D("0.5"))
+    optional_low = f.invoice(field_meta={"cgst_total": low})
+    assert validate_extraction(optional_low, None, D("0.85")) == []
+    required_low = f.invoice(field_meta={"grand_total": low})
+    assert validate_extraction(required_low, None, D("0.85")) == [
+        "field 'grand_total' confidence 0.5 < 0.85"
+    ]
+    line_low = f.invoice()
+    line_low.lines[0].confidence = D("0.5")
+    assert any("line 1 confidence" in i for i in validate_extraction(line_low, None, D("0.85")))
+
+
+def test_llm_rate_strings_with_percent_are_parsed() -> None:
+    from app.llm.gateway import _dec
+
+    assert _dec("18%") == D("18")
+    assert _dec(" 5 % ") == D("5")

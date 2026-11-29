@@ -47,6 +47,17 @@ PRICES_PER_MTOK: dict[str, tuple[Decimal, Decimal]] = {
 MAX_RETRIES = 2
 
 
+def _backoff_seconds(exc: Exception, attempt: int) -> float:
+    """Short exponential backoff; rate limits wait for the provider's retry-after (max 30 s)."""
+    if "RateLimit" in type(exc).__name__:
+        headers = getattr(getattr(exc, "response", None), "headers", None) or {}
+        try:
+            return float(min(30.0, float(headers.get("retry-after", "")) + 0.5))
+        except ValueError:
+            return float(min(30.0, 5.0 * (2**attempt)))
+    return 0.5 * float(2**attempt)
+
+
 class LlmError(RuntimeError):
     """Raised after retries are exhausted."""
 
@@ -135,7 +146,7 @@ class LlmGateway:
                     type(exc).__name__,
                 )
                 if attempt < MAX_RETRIES:
-                    time.sleep(0.5 * (2**attempt))
+                    time.sleep(_backoff_seconds(exc, attempt))
         raise LlmError(f"{prompt_name} failed after {MAX_RETRIES + 1} attempts") from last_exc
 
     def _invoke(
@@ -328,7 +339,8 @@ class LlmGateway:
 def _dec(value: str | None) -> Decimal:
     if value is None or str(value).strip() == "":
         raise ValueError("missing number")
-    return to_decimal(str(value))
+    # Models often write rates as "18%"; the % carries no information here.
+    return to_decimal(str(value).replace("%", "").strip())
 
 
 def _conf(value: str | None, default: str = "0.5") -> Decimal:

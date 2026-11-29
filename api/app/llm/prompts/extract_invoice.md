@@ -1,13 +1,14 @@
 ---
 name: extract_invoice
-version: 1.1.0
+version: 1.2.0
 ---
 You extract structured data from the text of an Indian GST supplier invoice.
 
 Rules:
 - Copy values exactly as printed. Never compute, correct or round a number. If a total looks
   wrong, still copy what is printed; arithmetic is checked elsewhere.
-- Return every number as a plain string without thousands separators, e.g. "123456.00".
+- Return every number as a plain string without thousands separators or symbols, e.g.
+  "123456.00"; GST rates as the bare number, e.g. "18" (not "18%").
 - Dates as YYYY-MM-DD.
 - `place_of_supply_state_code` is the 2-digit state code (e.g. "27").
 - Leave a field null when it is not printed. Do not guess.

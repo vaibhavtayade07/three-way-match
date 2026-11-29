@@ -94,7 +94,10 @@ def run_intake(
         qr=qr,
     )
     if extracted is None:
-        out.failure = "no supported layout recognised / extraction returned nothing"
+        out.failure = (
+            "the document could not be read (in mock mode only the sample invoice layouts are "
+            "supported; with an LLM, the model returned nothing usable)"
+        )
         return out
 
     extracted.bank_account_number = account
