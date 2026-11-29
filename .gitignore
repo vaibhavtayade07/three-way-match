@@ -34,3 +34,6 @@ data/eval/*.tmp.json
 .DS_Store
 Thumbs.db
 graphify-out/
+
+# separate video project
+video/
