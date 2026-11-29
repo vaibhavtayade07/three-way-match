@@ -3,3 +3,4 @@
 *.png binary
 *.pem text eol=lf
 *.ps1 text eol=crlf
+*.mp4 binary

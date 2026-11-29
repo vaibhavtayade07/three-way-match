@@ -4,7 +4,11 @@
 receipts before anyone gets paid — with a named human owner, an autonomy dial, an append-only
 audit trail, PII masking, governed memory and a measured evaluation suite.**
 
-> Demo video (2–3 min): _to be recorded — see "Demo script" below._
+## Demo video
+
+[![Watch the 30-second demo](docs/demo-thumb.png)](docs/demo.mp4)
+
+**[▶ Watch the demo (30 s, MP4)](docs/demo.mp4)** — click the image or link; GitHub plays it in the browser.
 
 ![Case view](docs/case-view.png)
 
@@ -36,6 +40,10 @@ API docs: <http://localhost:8000/api/docs>.
 
 Everything runs in **mock mode** by default: deterministic extraction and Jinja2 write-ups, no
 network calls.
+
+> **Windows tip:** if pages feel slow at `localhost`, open <http://127.0.0.1:3000> instead.
+> Docker publishes ports on IPv4 only, and Windows tries IPv6 (`::1`) first for `localhost`,
+> which adds a delay to new connections.
 
 ## Run with a real LLM
 
@@ -127,6 +135,10 @@ make test-web                # Playwright smoke: login → upload → approve fr
 ```
 
 On Windows without `make`, run the commands inside the `Makefile` directly.
+
+**Page speed:** `make dev-web` compiles each page the first time you open it (~0.4 s per page,
+more on slower disks), then ~0.1 s. The production build (`docker compose up`, or
+`cd web && npm run build && npm start`) switches pages in under 70 ms — use it for demos.
 
 ## Demo script
 
